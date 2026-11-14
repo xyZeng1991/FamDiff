@@ -1,0 +1,196 @@
+{
+ "date": "2026-11-01 02:54:52",
+ "db_n": 8308,
+ "arms": {
+  "famdiff_label_B1": {
+   "n": 1587,
+   "heavy_median": 26.0,
+   "nn_median": 0.1935483870967742,
+   "nn_iqr": [
+    0.16666666666666666,
+    0.22641509433962265
+   ],
+   "nn_ge_0.45": 0.001890359168241966,
+   "nn_ge_0.55": 0.0,
+   "motif_frac": {
+    "aminopyrimidine-like": 0.006931316950220542,
+    "quinazoline": 0.001260239445494644,
+    "indazole": 0.001890359168241966,
+    "aminopyridine": 0.01575299306868305,
+    "pyrazolopyrimidine": 0.0
+   },
+   "motif_any_frac": 0.0258349086326402
+  },
+  "famdiff_add_v1": {
+   "n": 1581,
+   "heavy_median": 24.0,
+   "nn_median": 0.18072289156626506,
+   "nn_iqr": [
+    0.15841584158415842,
+    0.21359223300970873
+   ],
+   "nn_ge_0.45": 0.001265022137887413,
+   "nn_ge_0.55": 0.0006325110689437065,
+   "motif_frac": {
+    "aminopyrimidine-like": 0.001265022137887413,
+    "quinazoline": 0.0,
+    "indazole": 0.0,
+    "aminopyridine": 0.010120177103099304,
+    "pyrazolopyrimidine": 0.0
+   },
+   "motif_any_frac": 0.011385199240986717
+  },
+  "famdiff_film_v2": {
+   "n": 1585,
+   "heavy_median": 24.0,
+   "nn_median": 0.18691588785046728,
+   "nn_iqr": [
+    0.16455696202531644,
+    0.21875
+   ],
+   "nn_ge_0.45": 0.0012618296529968455,
+   "nn_ge_0.55": 0.0006309148264984228,
+   "motif_frac": {
+    "aminopyrimidine-like": 0.00946372239747634,
+    "quinazoline": 0.0018927444794952682,
+    "indazole": 0.0012618296529968455,
+    "aminopyridine": 0.013249211356466877,
+    "pyrazolopyrimidine": 0.0
+   },
+   "motif_any_frac": 0.025236593059936908
+  },
+  "famdiff_ctx_v3": {
+   "n": 1588,
+   "heavy_median": 24.0,
+   "nn_median": 0.18292682926829268,
+   "nn_iqr": [
+    0.1602830188679245,
+    0.21382783882783882
+   ],
+   "nn_ge_0.45": 0.001889168765743073,
+   "nn_ge_0.55": 0.0,
+   "motif_frac": {
+    "aminopyrimidine-like": 0.0012594458438287153,
+    "quinazoline": 0.0025188916876574307,
+    "indazole": 0.0,
+    "aminopyridine": 0.004408060453400504,
+    "pyrazolopyrimidine": 0.0
+   },
+   "motif_any_frac": 0.007556675062972292
+  },
+  "base_seed2022": {
+   "n": 3045,
+   "heavy_median": 23.0,
+   "nn_median": 0.1782178217821782,
+   "nn_iqr": [
+    0.15476190476190477,
+    0.21052631578947367
+   ],
+   "nn_ge_0.45": 0.0,
+   "nn_ge_0.55": 0.0,
+   "motif_frac": {
+    "aminopyrimidine-like": 0.003940886699507389,
+    "quinazoline": 0.0009852216748768472,
+    "indazole": 0.0009852216748768472,
+    "aminopyridine": 0.009195402298850575,
+    "pyrazolopyrimidine": 0.0
+   },
+   "motif_any_frac": 0.01444991789819376
+  },
+  "base_seed2023": {
+   "n": 3010,
+   "heavy_median": 24.0,
+   "nn_median": 0.17757009345794392,
+   "nn_iqr": [
+    0.15555555555555556,
+    0.2117081447963801
+   ],
+   "nn_ge_0.45": 0.0016611295681063123,
+   "nn_ge_0.55": 0.0003322259136212625,
+   "motif_frac": {
+    "aminopyrimidine-like": 0.006312292358803987,
+    "quinazoline": 0.000664451827242525,
+    "indazole": 0.0,
+    "aminopyridine": 0.008637873754152824,
+    "pyrazolopyrimidine": 0.0
+   },
+   "motif_any_frac": 0.015614617940199336
+  },
+  "pemigatinib": {
+   "n": 1,
+   "heavy_median": 35.0,
+   "nn_median": 1.0,
+   "nn_iqr": [
+    1.0,
+    1.0
+   ],
+   "nn_ge_0.45": 1.0,
+   "nn_ge_0.55": 1.0,
+   "motif_frac": {
+    "aminopyrimidine-like": 0.0,
+    "quinazoline": 0.0,
+    "indazole": 0.0,
+    "aminopyridine": 0.0,
+    "pyrazolopyrimidine": 0.0
+   },
+   "motif_any_frac": 0.0
+  },
+  "erdafitinib": {
+   "n": 1,
+   "heavy_median": 33.0,
+   "nn_median": 1.0,
+   "nn_iqr": [
+    1.0,
+    1.0
+   ],
+   "nn_ge_0.45": 1.0,
+   "nn_ge_0.55": 1.0,
+   "motif_frac": {
+    "aminopyrimidine-like": 0.0,
+    "quinazoline": 0.0,
+    "indazole": 0.0,
+    "aminopyridine": 0.0,
+    "pyrazolopyrimidine": 0.0
+   },
+   "motif_any_frac": 0.0
+  },
+  "futibatinib": {
+   "n": 1,
+   "heavy_median": 31.0,
+   "nn_median": 1.0,
+   "nn_iqr": [
+    1.0,
+    1.0
+   ],
+   "nn_ge_0.45": 1.0,
+   "nn_ge_0.55": 1.0,
+   "motif_frac": {
+    "aminopyrimidine-like": 1.0,
+    "quinazoline": 0.0,
+    "indazole": 0.0,
+    "aminopyridine": 0.0,
+    "pyrazolopyrimidine": 1.0
+   },
+   "motif_any_frac": 1.0
+  },
+  "lirafugratinib": {
+   "n": 1,
+   "heavy_median": 38.0,
+   "nn_median": 1.0,
+   "nn_iqr": [
+    1.0,
+    1.0
+   ],
+   "nn_ge_0.45": 1.0,
+   "nn_ge_0.55": 1.0,
+   "motif_frac": {
+    "aminopyrimidine-like": 1.0,
+    "quinazoline": 0.0,
+    "indazole": 0.0,
+    "aminopyridine": 0.0,
+    "pyrazolopyrimidine": 0.0
+   },
+   "motif_any_frac": 1.0
+  }
+ }
+}

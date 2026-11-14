@@ -1,0 +1,18 @@
+ligands: ['pemigatinib', 'erdafitinib', 'futibatinib', 'lirafugratinib']
+pemigatinib FGFR1 dock_e=-6.851 minimize=-6.818
+erdafitinib FGFR1 dock_e=-7.269 minimize=-7.241
+futibatinib FGFR1 dock_e=-7.401 minimize=-7.377
+lirafugratinib FGFR1 dock_e=-8.545 minimize=-8.480
+pemigatinib FGFR2 dock_e=-7.584 minimize=-7.562
+erdafitinib FGFR2 dock_e=-8.422 minimize=-8.423
+futibatinib FGFR2 dock_e=-8.534 minimize=-8.458
+lirafugratinib FGFR2 dock_e=-10.093 minimize=-10.072
+pemigatinib FGFR3 dock_e=-7.969 minimize=-7.912
+erdafitinib FGFR3 dock_e=-9.197 minimize=-9.055
+futibatinib FGFR3 dock_e=-8.263 minimize=-8.171
+lirafugratinib FGFR3 dock_e=-10.252 minimize=-10.195
+pemigatinib FGFR4 dock_e=-7.496 minimize=-7.454
+erdafitinib FGFR4 dock_e=-7.231 minimize=-7.157
+futibatinib FGFR4 dock_e=-7.143 minimize=-7.133
+lirafugratinib FGFR4 dock_e=-8.131 minimize=-8.092
+REFDRUG DONE

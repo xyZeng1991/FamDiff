@@ -1,0 +1,40 @@
+[seq normal/FGFR1 c3] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq normal/FGFR1 c3] total_mine=248 docked=71 todo=177 stuck_blacklist=0
+[seq normal/FGFR1 c3] 10/177 elapsed=1111s rate=0.01/s
+[seq normal/FGFR1 c3] 20/177 elapsed=1251s rate=0.02/s
+[seq normal/FGFR1 c3] 30/177 elapsed=1467s rate=0.02/s
+[seq normal/FGFR1 c3] 40/177 elapsed=1625s rate=0.02/s
+[seq normal/FGFR1 c3] 50/177 elapsed=1686s rate=0.03/s
+[seq normal/FGFR1 c3] 60/177 elapsed=1750s rate=0.03/s
+[seq normal/FGFR1 c3] 70/177 elapsed=2083s rate=0.03/s
+[seq normal/FGFR1 c3] 80/177 elapsed=2577s rate=0.03/s
+[seq normal/FGFR1 c3] 90/177 elapsed=3029s rate=0.03/s
+[seq normal/FGFR1 c3] 100/177 elapsed=3258s rate=0.03/s
+[seq normal/FGFR1 c3] 110/177 elapsed=3450s rate=0.03/s
+[seq normal/FGFR1 c3] 120/177 elapsed=3734s rate=0.03/s
+[seq normal/FGFR1 c3] 130/177 elapsed=3909s rate=0.03/s
+[seq normal/FGFR1 c3] 140/177 elapsed=4081s rate=0.03/s
+[seq normal/FGFR1 c3] 150/177 elapsed=4314s rate=0.03/s
+[seq normal/FGFR1 c3] 160/177 elapsed=4470s rate=0.04/s
+[seq normal/FGFR1 c3] 170/177 elapsed=4774s rate=0.04/s
+[seq normal/FGFR1 c3] total_mine=269 docked=248 todo=21 stuck_blacklist=0
+[seq normal/FGFR1 c3] 10/21 elapsed=121s rate=0.08/s
+[seq normal/FGFR1 c3] 20/21 elapsed=507s rate=0.04/s
+[seq normal/FGFR1 c3] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c3] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c3] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c3] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c3] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c3] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c3] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c3] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c3] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c3] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c3] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c3] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c3] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c3] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c3] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c3] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c3] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c3] total_mine=269 docked=269 todo=0 stuck_blacklist=0

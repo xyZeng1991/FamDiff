@@ -1,0 +1,13 @@
+[dock-panel] r1 p012 FGFR1 s1/5: 20 todo (20 mine)
+[dock-panel] r1 p012 FGFR1 s1 10/20 elapsed=186s rate=0.054/s
+[dock-panel] r1 p012 FGFR1 s1 20/20 elapsed=284s rate=0.070/s
+[dock-panel] r1 p012 FGFR2 s1/5: 20 todo (20 mine)
+[dock-panel] r1 p012 FGFR2 s1 10/20 elapsed=137s rate=0.073/s
+[dock-panel] r1 p012 FGFR2 s1 20/20 elapsed=237s rate=0.084/s
+[dock-panel] r1 p012 FGFR3 s1/5: 20 todo (20 mine)
+[dock-panel] r1 p012 FGFR3 s1 10/20 elapsed=134s rate=0.075/s
+[dock-panel] r1 p012 FGFR3 s1 20/20 elapsed=208s rate=0.096/s
+[dock-panel] r1 p012 FGFR4 s1/5: 20 todo (20 mine)
+[dock-panel] r1 p012 FGFR4 s1 10/20 elapsed=104s rate=0.096/s
+[dock-panel] r1 p012 FGFR4 s1 20/20 elapsed=169s rate=0.119/s
+[dock-panel] DONE r1 p012 s1

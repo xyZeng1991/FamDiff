@@ -1,0 +1,138 @@
+# fgfr2_model/configs/train_contrastive_v4_b1_s2021.yml
+#
+# STATUS (v4_b1, 2026-10-04)
+# works: 继承 v2 yml 全部已验证字段（09-02 run 129k + v2 正式 134k 双实证）；
+#   v4_b1 机制段（family_emb 零初始化加法注入 + family_idx 透传）经
+#   test_v4_cpu 本地断言（恒等起步逐位一致/旋钮连通/梯度到达）
+# known issues: B=2 下 K=min(infonce_k,B-1)=1（InfoNCE 每样本仅 1 个置换负列，
+#   对比信号弱于 v2 的 B=4/K=3——16G 显存起步约束的代价，OOM 兜底再降半则 K=0
+#   InfoNCE auto-skipped); adjust anno_csv path to the local dataset layout
+# assumption: batch 2 x accum 4 fits in 16 GB VRAM;
+#   family_knob_div 增长判据（v3 旋钮同刻度：末值>5×首值且>0.1Å）
+# 运行环境：targetdiff conda + FGFR2_VENDOR_ROOT 指向纯 torch knn 回退版 vendor 树
+#   （vendor_shadow_armB；纯 knn 语义，与生成/采样期一致; torch_scatter/lmdb must be installed)
+#
+# path overrides (only the entries below differ from the vendor defaults):
+# Erratum: header notes below record the planned 2 x 4 recipe; the executed
+# recipe is batch 4 x accum 2 (same effective batch 8 and K=1), matching the
+# E-series pre-registrations and the values in this file.
+#
+#   data.path   → data/crossdocked_v1.1_rmsd1.0_pocket10
+#                 （vendor pl_pair_dataset 约定：processed = <path>_processed_final.lmdb）
+#   data.split  → data/split_v4b1_g5_s20260921.pt（G5 cluster split 转换件，
+#                 三断言 PASS：train=132240 含 FGFR 654=357+290+0+7，test=33390 FGFR=0）
+#   anno_csv    → anno/anno_master.csv（G5 冻结）
+#   neg_lmdb    → data/p2_neg_staging/raw_processed_final.lmdb（集群取回，
+#                 sha256 d235ce33…861e3，857 条）
+#   neg_labels  → data/p2_neg_staging/raw/neg_labels.json（991 条 F1:981/
+#                 F4:9/F3:1；注意 v2 旧版代码按位置装载——实际生效全 F1）
+#
+# 用途：B1 显式家族标签条件微调（v4_b1 = v2 机制 + family_emb）s2021 配置。
+#   相对 v2（train_contrastive_v2_s2021.yml）的差异——单变量对照：
+#     condition.version: 4      v2 机制不改动 + family_emb 零初始化加法注入
+#                                （c = cond_mlp(e+−e−) + family_emb(family_idx)，
+#                                进 FiLM 前；起步恒等=与 v2 逐位一致）
+#     condition.anno_csv        家族标注源（G5 冻结 anno_master.csv，
+#                                protein_filename join；unknown 兜底计数暴露）
+#     train.batch_size: 4       (batch 8 OOMed previously;
+#     train.n_acc_batch: 2        有效 batch 保持 8）
+#     train.knob_diag_freq: 1000  B1 family-knob diagnostics (targeted monitoring;
+#                                 knob_mode=family 置换 family_idx 本身）
+#   其余（数据/模型/优化器/λ_neg 调度 0→0.1@5k/FiLM+差分编码+置换 InfoNCE）与
+#   v2 完全一致。注意：机制变了，fresh 训练不 resume（勿用 --resume 指向 v1/v2/v3
+#   run 目录）；微调起点 = warm_start_from_vendor.py 产出的 warm ckpt。
+#   开训前置换门禁：先跑 check_fgfr_train_support.py（train 侧 FGFR 支持度）。
+
+data:
+  name: pl
+  path: data/crossdocked_v1.1_rmsd1.0_pocket10   # 主训练 lmdb（166500，FGFR 已剔除）；vendor 拼接 <path>_processed_final.lmdb
+  split: data/split_v4b1_g5_s20260921.pt          # G5 cluster split（Day B 2026-10-05 转换，门禁 PASS train FGFR=654）
+  transform:
+    ligand_atom_mode: add_aromatic
+    random_rot: False
+
+model:
+  model_mean_type: C0
+  beta_schedule: sigmoid
+  beta_start: 1.e-7
+  beta_end: 2.e-3
+  v_beta_schedule: cosine
+  v_beta_s: 0.01
+  num_diffusion_timesteps: 1000
+  loss_v_weight: 100.
+  sample_time_method: symmetric
+  time_emb_dim: 0
+  time_emb_mode: simple
+  center_pos_mode: protein
+  node_indicator: True
+  model_type: uni_o2
+  num_blocks: 1
+  num_layers: 9
+  hidden_dim: 128
+  n_heads: 16
+  edge_feat_dim: 4
+  num_r_gaussian: 20
+  knn: 32
+  num_node_types: 8
+  act_fn: relu
+  norm: True
+  cutoff_mode: knn
+  ew_net_type: global
+  num_x2h: 1
+  num_h2x: 1
+  r_max: 10.
+  x2h_out_fc: False
+  sync_twoup: False
+  # 口袋 encoder（vendor EGNN 复用，update_x=False——本包 ContrastiveScoreModel 读取）
+  pocket_encoder:
+    num_layers: 3
+    hidden_dim: 128
+    k: 16
+    edge_feat_dim: 4
+    num_r_gaussian: 20
+    act_fn: relu
+    norm: True
+
+condition:
+  mode: contrastive          # contrastive | naive（臂 C 开关，P2 §4）
+  version: 4                 # v4_b1：v2 机制 + 显式家族 emb（v3=负口袋进图 FAIL；v2/v1 见各自 yml）
+  anno_csv: anno/anno_master.csv   # family annotation source (G5 frozen artifact;
+                             # Day B 落位；或 env FGFR2_ANNO_CSV；缺文件 ctor 硬失败）
+  neg_lmdb: data/p2_neg_staging/raw_processed_final.lmdb  # Day B 集群取回（857 条）
+  neg_labels: data/p2_neg_staging/raw/neg_labels.json   # 991 条（F1:981/F4:9/F3:1）
+  neg_weight_F1: 2.0         # 困难负样本：FGFR1 采样权重 ×2（P2 §3.2）
+  lambda_neg: 0.1            # warmup 终值（v2 保留调度：0 → 0.1）
+  warmup_iters: 5000
+  margin: 1.0                # 仅 v1 路径读取（兼容保留）
+  infonce_k: 1               # 置换负条件数 K 上限（B=2 → 实际 K=min(3,1)=1）
+  infonce_tau: 1.0           # InfoNCE 温度
+  max_neg_prot_atoms: null   # null → env P2MOL_MAX_PROT_ATOMS 或 3500（防御性截断）
+  energy_head:
+    input: cond_ligand       # z = MLP([c; ligand_embed])；'cond' 则仅 c
+    hidden_dim: 128
+    num_layers: 2
+
+train:
+  seed: 2021
+  batch_size: 4              # conservative start (batch 8 OOMed previously);
+                             # 训练循环一次 OOM 自动降半（再降 B=1 时 InfoNCE 自动 K=0 跳过）
+  num_workers: 4
+  n_acc_batch: 2             # 梯度累积 ×2：保持有效 batch 8（与 v2 一致）
+  max_iters: 1000000
+  val_freq: 10000
+  ckpt_freq: 2000            # latest.pt 保存频率（墙钟断点续训）
+  knob_diag_freq: 1000       # B1 family-knob diagnostic frequency
+  knob_mode: family          # family（默认：置换 family_idx）| neg（v3 负条件旋钮，对照用）
+  pos_noise_std: 0.1
+  max_grad_norm: 8.0
+  optimizer:
+    type: adam
+    lr: 5.e-4
+    weight_decay: 0
+    beta1: 0.95
+    beta2: 0.999
+  scheduler:
+    type: plateau
+    factor: 0.6
+    patience: 10
+    min_lr: 1.e-6

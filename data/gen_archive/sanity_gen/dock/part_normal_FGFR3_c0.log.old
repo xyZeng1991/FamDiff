@@ -1,0 +1,29 @@
+[seq normal/FGFR3 c0] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c0] total_mine=355 docked=106 todo=249 stuck_blacklist=0
+[seq normal/FGFR3 c0] 10/249 elapsed=160s rate=0.06/s
+[seq normal/FGFR3 c0] 20/249 elapsed=252s rate=0.08/s
+[seq normal/FGFR3 c0] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c0] total_mine=372 docked=129 todo=243 stuck_blacklist=0
+[seq normal/FGFR3 c0] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c0] total_mine=372 docked=131 todo=241 stuck_blacklist=0
+[seq normal/FGFR3 c0] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c0] total_mine=385 docked=132 todo=253 stuck_blacklist=0
+[seq normal/FGFR3 c0] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c0] total_mine=403 docked=138 todo=265 stuck_blacklist=0
+[seq normal/FGFR3 c0] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c0] total_mine=403 docked=140 todo=263 stuck_blacklist=0
+[seq normal/FGFR3 c0] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c0] total_mine=419 docked=144 todo=275 stuck_blacklist=0
+[seq normal/FGFR3 c0] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c0] total_mine=435 docked=147 todo=288 stuck_blacklist=0
+[seq normal/FGFR3 c0] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c0] total_mine=435 docked=147 todo=288 stuck_blacklist=1
+[seq normal/FGFR3 c0] 10/287 elapsed=61s rate=0.17/s
+[seq normal/FGFR3 c0] 20/287 elapsed=103s rate=0.19/s
+[seq normal/FGFR3 c0] 30/287 elapsed=242s rate=0.12/s
+[seq normal/FGFR3 c0] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c0] total_mine=454 docked=181 todo=273 stuck_blacklist=0
+[seq normal/FGFR3 c0] 10/273 elapsed=214s rate=0.05/s
+[seq normal/FGFR3 c0] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c0] total_mine=454 docked=191 todo=263 stuck_blacklist=0
+[seq normal/FGFR3 c0] 10/263 elapsed=157s rate=0.06/s

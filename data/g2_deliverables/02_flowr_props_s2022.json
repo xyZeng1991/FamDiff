@@ -1,0 +1,22 @@
+{
+  "seed": "2022",
+  "n_pockets_with_sdf": 96,
+  "n_mols": 5439,
+  "validity": 0.9827,
+  "n_valid": 5345,
+  "unique_smiles": 5137,
+  "unique_pct_of_valid": 0.9611,
+  "qed_mean": 0.5152,
+  "sa_mean": 4.4789,
+  "diversity_mean": 0.1015,
+  "n_pockets_div": 96,
+  "口径": {
+    "validity": "RDKit MolFromMolFile(sanitize=True) 成功率, 分母=全部 SDF",
+    "unique": "canonical SMILES 去重数 / valid 数",
+    "qed": "rdkit QED.qed, valid 分子上均值",
+    "sa": "Ertl sascore (rdkit Contrib SA_Score), valid 分子上均值, 越小越好",
+    "diversity": "pocket 内 Morgan(r=2,2048bit) pairwise Tanimoto 均值, 再对 pocket 均值; 每 pocket valid 上限 500"
+  },
+  "elapsed_seconds": 15.1,
+  "done_at": "2026-08-28 07:27:19"
+}

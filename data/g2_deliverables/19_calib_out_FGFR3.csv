@@ -1,0 +1,16 @@
+ligand,receptor,dock_e,score,minimize
+lirafugratinib,FGFR3,-10.507,-10.507,-10.470
+futibatinib,FGFR3,-8.568,-8.569,-8.513
+pemigatinib,FGFR3,-8.359,-8.358,-8.341
+erdafitinib,FGFR3,-9.179,-9.180,-9.135
+infigratinib,FGFR3,-9.708,-9.706,-9.668
+AZD4547,FGFR3,-10.034,-10.033,-9.989
+rogaratinib,FGFR3,-8.706,-8.703,-8.658
+dovitinib,FGFR3,-9.605,-9.605,-9.566
+fisogatinib,FGFR3,-9.696,-9.695,-9.590
+ponatinib,FGFR3,-10.603,-10.605,-10.570
+LY2874455,FGFR3,-8.632,-8.632,-8.612
+Debio 1347,FGFR3,-9.836,-9.836,-9.817
+ASP5878,FGFR3,-8.223,-8.223,-8.205
+H3B-6527,FGFR3,-8.885,-8.884,-8.860
+PD173074,FGFR3,-8.010,-8.010,-7.978

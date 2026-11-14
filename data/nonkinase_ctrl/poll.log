@@ -1,0 +1,8 @@
+Fri Oct 30 20:20:13 CST 2026 local GPU node reachable
+deployed pid=3612279
+Fri Oct 30 23:00:14 CST 2026 refdrug job fired
+Fri Oct 30 23:00:16 CST 2026 refdrug results pulled (4 files)
+Sun Nov  1 05:22:55 CST 2026 vinardo chain fired
+Sun Nov  1 05:22:56 CST 2026 vinardo results pulled (3 files)
+Mon Nov  2 19:26:10 CST 2026 baseline-kde fired
+Tue Nov  3 21:33:44 CST 2026 baseline-kde results pulled (manual, watcher missed during network outage)

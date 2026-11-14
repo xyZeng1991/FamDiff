@@ -1,0 +1,188 @@
+{
+ "arm": "B (sampling-side guidance, two-round selection)",
+ "ckpt": "data/vendor/targetdiff/logs_diffusion_full/training_fgfr2_full_2026_08_23__14_55_45_fgfr2_full_s2021/checkpoints/380000.pt",
+ "calib": "embedded_fallback",
+ "protocol": {
+  "score_col": "minimize",
+  "exhaustiveness": 4,
+  "note": "global dock ex=4 -> best pose -> score -> optimize; mu/sigma calibrated at ex=8 (deviation recorded)",
+  "sel_norm_def": "z_FGFR2 - z_X, X in {FGFR1,FGFR3,FGFR4}; z=(minimize-mu)/sigma; scalar=mean over X; lower = more FGFR2-selective"
+ },
+ "sampling": {
+  "seed_r1": 2021,
+  "seed_r2": 3021,
+  "n_generated": {
+   "r1": 3200,
+   "r2": 3200
+  },
+  "n_valid": {
+   "r1": 3016,
+   "r2": 3022
+  },
+  "validity_rate": {
+   "r1": 0.9425,
+   "r2": 0.944375
+  },
+  "n_guided_delivered": 1600,
+  "n_control_delivered": 1600
+ },
+ "groups": {
+  "guided": {
+   "n_mols_panel_complete": 1599,
+   "n_pockets": 32,
+   "sel_scalar_mean": 0.611599813933337,
+   "sel_scalar_std": 0.7377674750665866,
+   "sel_scalar_median": 0.614663909888108,
+   "sel_scalar_p10": -0.33122984767370167,
+   "per_isoform": {
+    "FGFR1": {
+     "mean": 1.0134293627739746,
+     "std": 0.8605031549531836,
+     "n": 1599
+    },
+    "FGFR3": {
+     "mean": 0.12977240448186292,
+     "std": 0.8488144786480858,
+     "n": 1599
+    },
+    "FGFR4": {
+     "mean": 0.6915976745441734,
+     "std": 1.339056630431225,
+     "n": 1599
+    }
+   },
+   "pocket_mean_scalar": {
+    "0": 1.1054698580158469,
+    "1": 0.6765066636462671,
+    "2": 0.8565083891065096,
+    "3": 0.2753869138795198,
+    "4": 0.41965478449639176,
+    "5": 0.3002914526229822,
+    "6": 0.8520910067376475,
+    "7": -0.08366030130902208,
+    "8": 0.5346449880365441,
+    "9": 0.6130665483040244,
+    "10": 0.474321610540517,
+    "11": 1.05275713472509,
+    "12": 0.9867591018771728,
+    "13": 0.24444682270568685,
+    "14": 0.1979610811741506,
+    "15": 0.7526180234959453,
+    "16": 0.7900003684993322,
+    "17": 0.444739721821621,
+    "18": 0.42612321772746514,
+    "19": 0.7781319125016813,
+    "20": 1.020395687783382,
+    "21": 0.6635226076350509,
+    "22": 0.7229312089865292,
+    "23": 0.3795345039235407,
+    "24": 0.9393677005276873,
+    "25": 0.20078155142287735,
+    "26": 0.967131021550383,
+    "27": 1.3495053462468123,
+    "28": 0.69174495553039,
+    "29": 0.11478246288081458,
+    "30": 0.5733457883206873,
+    "31": 0.2650900230995237
+   }
+  },
+  "control": {
+   "n_mols_panel_complete": 1600,
+   "n_pockets": 32,
+   "sel_scalar_mean": 0.567388161108488,
+   "sel_scalar_std": 0.9794634236653542,
+   "sel_scalar_median": 0.6341945910425841,
+   "sel_scalar_p10": -0.3737217739682948,
+   "per_isoform": {
+    "FGFR1": {
+     "mean": 0.7115126450118693,
+     "std": 2.0789201655780594,
+     "n": 1600
+    },
+    "FGFR3": {
+     "mean": 0.14669999362073047,
+     "std": 0.9304822711723305,
+     "n": 1600
+    },
+    "FGFR4": {
+     "mean": 0.8439518446928644,
+     "std": 1.358397953046298,
+     "n": 1600
+    }
+   },
+   "pocket_mean_scalar": {
+    "0": 0.7222785815312354,
+    "1": 0.6687347962778829,
+    "2": 1.2087625581777202,
+    "3": 0.4929050153894226,
+    "4": 0.6132658610737671,
+    "5": 0.41510917203685294,
+    "6": 0.6678711037003917,
+    "7": -0.047599512289729536,
+    "8": -0.09251888529327919,
+    "9": 0.6632393545656344,
+    "10": 0.5659553197387673,
+    "11": 0.889977932177766,
+    "12": 1.1178549458548108,
+    "13": 0.39690578880609956,
+    "14": 0.21975308444541722,
+    "15": 0.703990435515392,
+    "16": -0.8781139629369311,
+    "17": 0.31578593831221785,
+    "18": 0.6335311956117368,
+    "19": 0.5958749906795554,
+    "20": 1.2407159259242335,
+    "21": 0.8046231453926819,
+    "22": 0.76853909446974,
+    "23": 0.4869556375883365,
+    "24": 0.8665234704790911,
+    "25": 0.529255257588001,
+    "26": 0.8757173572409452,
+    "27": 1.2299764099829162,
+    "28": -0.10827324131531547,
+    "29": 0.2178946020852982,
+    "30": 0.7926830562668346,
+    "31": 0.5782467263941248
+   }
+  }
+ },
+ "tests": {
+  "n_pocket_pairs": 32,
+  "scalar_pocket_paired": {
+   "diff_mean": 0.0446728437825448,
+   "diff_std": 0.3834292054600763,
+   "cohen_d_paired": 0.11650871437646983,
+   "p_signflip_perm": 0.5807419258074192
+  },
+  "FGFR1": {
+   "guided_mean": 1.0134293627739746,
+   "control_mean": 0.7115126450118693,
+   "diff_molecule_mean": 0.30191671776210527,
+   "diff_pocket_mean": 0.30225155806651866,
+   "p_signflip_perm_pocket": 0.16928307169283072,
+   "p_mannwhitney_molecule": 0.393640724437162
+  },
+  "FGFR3": {
+   "guided_mean": 0.12977240448186292,
+   "control_mean": 0.14669999362073047,
+   "diff_molecule_mean": -0.01692758913886755,
+   "diff_pocket_mean": -0.016757014670040427,
+   "p_signflip_perm_pocket": 0.6393360663933607,
+   "p_mannwhitney_molecule": 0.2742905805710293
+  },
+  "FGFR4": {
+   "guided_mean": 0.6915976745441734,
+   "control_mean": 0.8439518446928644,
+   "diff_molecule_mean": -0.15235417014869101,
+   "diff_pocket_mean": -0.15147601204884378,
+   "p_signflip_perm_pocket": 0.019698030196980302,
+   "p_mannwhitney_molecule": 0.0037842399292229434
+  }
+ },
+ "deviations": [
+  "round-2 = pool-similarity rerank (selection-style guidance), not reverse-process conditioning",
+  "panel exhaustiveness 4 (calib/sanity protocol = 8); same protocol for both arms -> paired comparison internally valid",
+  "single sampling seed pair (r1/r2) - first-batch preview; 3-seed expansion pending",
+  "environment incident (resolved): pyg_lib/torch_cluster installed into targetdiff env on 08-28 silently changed knn_graph semantics (loop=False) vs the training/G2-era pure-torch fallback (loop=True), producing 100% fragmentary molecules; arm B restores G2-era semantics via vendor_shadow_armB (pure fallback forced; vendor tree and shared env untouched); post-fix validity ~95% matches G2"
+ ]
+}

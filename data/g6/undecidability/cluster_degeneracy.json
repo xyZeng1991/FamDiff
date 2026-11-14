@@ -1,0 +1,89 @@
+{
+  "qualifier": "CrossDocked2020 + no-leak cluster-level split (easy-cluster 30% id)",
+  "fgfr_total_instances": 654,
+  "fgfr_by_label": {
+    "FGFR1": 357,
+    "FGFR2": 290,
+    "FGFR4": 7
+  },
+  "fgfr_clusters": 1,
+  "fgfr_cluster_ids": [
+    "P11362"
+  ],
+  "fgfr3_instances": 0,
+  "fgfr4_instances": 7,
+  "layer2_claim": "All 654 FGFR1/2/4 instances fall in ONE sequence cluster; FGFR3 has 0 instances. Any legal cluster-level split puts the whole cluster on one side => FGFR subtype test support is structurally 0. Cluster bootstrap with G_c=1 carries no cross-cluster variance information.",
+  "per_seed_test_support": {
+    "20260921": {
+      "test": {
+        "non_kinase": 29271,
+        "non_rtk_kinase": 3090,
+        "other_rtk": 1029
+      },
+      "train": {
+        "non_kinase": 108698,
+        "non_rtk_kinase": 20958,
+        "other_rtk": 1930,
+        "FGFR1": 357,
+        "FGFR2": 290,
+        "FGFR4": 7
+      },
+      "test_fgfr_like": {},
+      "test_clusters_total": 300,
+      "test_fgfr_clusters": 0
+    },
+    "20260922": {
+      "test": {
+        "non_kinase": 27390,
+        "non_rtk_kinase": 2728,
+        "other_rtk": 433
+      },
+      "train": {
+        "non_kinase": 110579,
+        "non_rtk_kinase": 21320,
+        "other_rtk": 2526,
+        "FGFR1": 357,
+        "FGFR2": 290,
+        "FGFR4": 7
+      },
+      "test_fgfr_like": {},
+      "test_clusters_total": 300,
+      "test_fgfr_clusters": 0
+    },
+    "20260923": {
+      "test": {
+        "non_kinase": 21986,
+        "non_rtk_kinase": 5008,
+        "other_rtk": 915
+      },
+      "train": {
+        "non_kinase": 115983,
+        "non_rtk_kinase": 19040,
+        "other_rtk": 2044,
+        "FGFR1": 357,
+        "FGFR2": 290,
+        "FGFR4": 7
+      },
+      "test_fgfr_like": {},
+      "test_clusters_total": 300,
+      "test_fgfr_clusters": 0
+    }
+  },
+  "layer3_mde": {
+    "p0": 0.5,
+    "p1": 0.75,
+    "delta": 0.25,
+    "alpha": 0.05,
+    "power": 0.8,
+    "n_per_class_normal_approx": 58,
+    "n_total_two_class": 116
+  },
+  "mde_vs_available": {
+    "fgfr4_n_total": 7,
+    "fgfr4_n_test_observed": 0,
+    "fgfr3_n_total": 0,
+    "fgfr_pairwise_effective_test_clusters": 0,
+    "required_n_per_class_for_delta_0.25": 58,
+    "ratio_note": "required n_per_class ≫ available; FGFR4 test support = 0 under the protocol => detection of ΔBA=0.25 is structurally impossible, not merely underpowered"
+  }
+}

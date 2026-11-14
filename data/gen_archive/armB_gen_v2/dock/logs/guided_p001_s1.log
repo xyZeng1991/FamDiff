@@ -1,0 +1,14 @@
+[dock-panel] guided p001 FGFR1 s1/5: 10 todo (10 mine)
+[dock-panel] guided p001 FGFR1 s1 10/10 elapsed=302s rate=0.033/s
+[dock-panel] guided p001 FGFR2 s1/5: 10 todo (10 mine)
+[dock-panel] guided p001 FGFR2 s1 10/10 elapsed=253s rate=0.040/s
+[dock-panel] guided p001 FGFR3 s1/5: 10 todo (10 mine)
+[dock-panel] guided p001 FGFR3 s1 10/10 elapsed=210s rate=0.048/s
+[dock-panel] guided p001 FGFR4 s1/5: 10 todo (10 mine)
+[dock-panel] guided p001 FGFR4 s1 10/10 elapsed=204s rate=0.049/s
+[dock-panel] DONE guided p001 s1
+[dock-panel] guided p001 FGFR1 s1/5: 0 todo (10 mine)
+[dock-panel] guided p001 FGFR2 s1/5: 0 todo (10 mine)
+[dock-panel] guided p001 FGFR3 s1/5: 0 todo (10 mine)
+[dock-panel] guided p001 FGFR4 s1/5: 0 todo (10 mine)
+[dock-panel] DONE guided p001 s1

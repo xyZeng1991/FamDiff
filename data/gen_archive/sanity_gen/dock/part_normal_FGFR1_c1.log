@@ -1,0 +1,33 @@
+[seq normal/FGFR1 c1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq normal/FGFR1 c1] total_mine=260 docked=61 todo=199 stuck_blacklist=0
+[seq normal/FGFR1 c1] 10/199 elapsed=184s rate=0.05/s
+[seq normal/FGFR1 c1] 20/199 elapsed=545s rate=0.04/s
+[seq normal/FGFR1 c1] 30/199 elapsed=958s rate=0.03/s
+[seq normal/FGFR1 c1] 40/199 elapsed=1271s rate=0.03/s
+[seq normal/FGFR1 c1] 50/199 elapsed=1428s rate=0.04/s
+[seq normal/FGFR1 c1] 60/199 elapsed=1573s rate=0.04/s
+[seq normal/FGFR1 c1] 70/199 elapsed=1717s rate=0.04/s
+[seq normal/FGFR1 c1] 80/199 elapsed=1852s rate=0.04/s
+[seq normal/FGFR1 c1] 90/199 elapsed=2238s rate=0.04/s
+[seq normal/FGFR1 c1] 100/199 elapsed=2578s rate=0.04/s
+[seq normal/FGFR1 c1] 110/199 elapsed=3398s rate=0.03/s
+[seq normal/FGFR1 c1] 120/199 elapsed=4094s rate=0.03/s
+[seq normal/FGFR1 c1] 130/199 elapsed=4373s rate=0.03/s
+[seq normal/FGFR1 c1] 140/199 elapsed=4648s rate=0.03/s
+[seq normal/FGFR1 c1] 150/199 elapsed=5609s rate=0.03/s
+[seq normal/FGFR1 c1] 160/199 elapsed=5736s rate=0.03/s
+[seq normal/FGFR1 c1] 170/199 elapsed=5910s rate=0.03/s
+[seq normal/FGFR1 c1] 180/199 elapsed=6098s rate=0.03/s
+[seq normal/FGFR1 c1] 190/199 elapsed=6269s rate=0.03/s
+[seq normal/FGFR1 c1] total_mine=269 docked=260 todo=9 stuck_blacklist=0
+[seq normal/FGFR1 c1] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c1] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c1] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c1] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c1] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c1] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c1] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c1] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c1] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c1] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR1 c1] total_mine=269 docked=269 todo=0 stuck_blacklist=0

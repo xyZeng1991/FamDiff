@@ -1,0 +1,50 @@
+{
+ "2021": {
+  "n_all": 9511,
+  "n_chem": 9511,
+  "unique_smiles": 9172,
+  "n_pockets": 93,
+  "mol_stable": 0.4467,
+  "atm_stable": 0.9493,
+  "complete": 0.9517,
+  "recon": 0.9942,
+  "qed": 0.5043,
+  "sa": 0.6224,
+  "logp": 1.2137,
+  "lipinski": 4.5706,
+  "ring_num": null,
+  "atom_num": null
+ },
+ "2022": {
+  "n_all": 9553,
+  "n_chem": 9553,
+  "unique_smiles": 9203,
+  "n_pockets": 93,
+  "mol_stable": 0.4293,
+  "atm_stable": 0.9428,
+  "complete": 0.9558,
+  "recon": 0.9939,
+  "qed": 0.4938,
+  "sa": 0.6203,
+  "logp": 1.1578,
+  "lipinski": 4.4906,
+  "ring_num": null,
+  "atom_num": null
+ },
+ "2023": {
+  "n_all": 9327,
+  "n_chem": 9327,
+  "unique_smiles": 8988,
+  "n_pockets": 93,
+  "mol_stable": 0.4287,
+  "atm_stable": 0.9417,
+  "complete": 0.9344,
+  "recon": 0.9848,
+  "qed": 0.4718,
+  "sa": 0.6075,
+  "logp": 0.6592,
+  "lipinski": 4.3523,
+  "ring_num": null,
+  "atom_num": null
+ }
+}

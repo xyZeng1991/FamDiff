@@ -1,0 +1,181 @@
+{
+ "diffsbdd": {
+  "n_mols": 300,
+  "raw": {
+   "n": 293,
+   "n_pass": 196,
+   "timeouts": [
+    "diffsbdd#006",
+    "diffsbdd#017",
+    "diffsbdd#021",
+    "diffsbdd#034",
+    "diffsbdd#058",
+    "diffsbdd#075",
+    "diffsbdd#296"
+   ],
+   "errors": [],
+   "per_check_fails": {
+    "inchi_convertible": 11,
+    "bond_lengths": 62,
+    "bond_angles": 62,
+    "internal_steric_clash": 20,
+    "double_bond_flatness": 2
+   }
+  },
+  "relaxed": {
+   "n": 296,
+   "n_pass": 272,
+   "timeouts": [
+    "diffsbdd#006",
+    "diffsbdd#058",
+    "diffsbdd#075",
+    "diffsbdd#296"
+   ],
+   "errors": [],
+   "per_check_fails": {
+    "inchi_convertible": 11,
+    "bond_lengths": 10,
+    "bond_angles": 7,
+    "internal_steric_clash": 6,
+    "non-aromatic_ring_non-flatness": 1
+   }
+  }
+ },
+ "molcraft": {
+  "n_mols": 300,
+  "raw": {
+   "n": 299,
+   "n_pass": 255,
+   "timeouts": [
+    "molcraft#290"
+   ],
+   "errors": [],
+   "per_check_fails": {
+    "all_atoms_connected": 7,
+    "bond_angles": 12,
+    "internal_steric_clash": 9,
+    "non-aromatic_ring_non-flatness": 18
+   }
+  },
+  "relaxed": {
+   "n": 299,
+   "n_pass": 268,
+   "timeouts": [
+    "molcraft#290"
+   ],
+   "errors": [],
+   "per_check_fails": {
+    "all_atoms_connected": 7,
+    "internal_steric_clash": 12,
+    "non-aromatic_ring_non-flatness": 15
+   }
+  }
+ },
+ "p2mol": {
+  "n_mols": 300,
+  "raw": {
+   "n": 300,
+   "n_pass": 208,
+   "timeouts": [],
+   "errors": [],
+   "per_check_fails": {
+    "bond_lengths": 71,
+    "bond_angles": 10,
+    "internal_steric_clash": 12,
+    "non-aromatic_ring_non-flatness": 9,
+    "double_bond_flatness": 4
+   }
+  },
+  "relaxed": {
+   "n": 300,
+   "n_pass": 259,
+   "timeouts": [],
+   "errors": [],
+   "per_check_fails": {
+    "internal_steric_clash": 3,
+    "non-aromatic_ring_non-flatness": 37,
+    "double_bond_flatness": 1
+   }
+  },
+  "note": "fixed concatenation (no $$$$ in source files)"
+ },
+ "flowr": {
+  "n_mols": 299,
+  "raw": {
+   "n": 293,
+   "n_pass": 48,
+   "timeouts": [
+    "flowr#035",
+    "flowr#046",
+    "flowr#052",
+    "flowr#196",
+    "flowr#244",
+    "flowr#269"
+   ],
+   "errors": [],
+   "per_check_fails": {
+    "all_atoms_connected": 63,
+    "bond_lengths": 226,
+    "bond_angles": 157,
+    "internal_steric_clash": 30,
+    "aromatic_ring_flatness": 5,
+    "non-aromatic_ring_non-flatness": 4,
+    "double_bond_flatness": 20
+   }
+  },
+  "relaxed": {
+   "n": 294,
+   "n_pass": 212,
+   "timeouts": [
+    "flowr#035",
+    "flowr#046",
+    "flowr#052",
+    "flowr#244",
+    "flowr#269"
+   ],
+   "errors": [],
+   "per_check_fails": {
+    "all_atoms_connected": 64,
+    "bond_lengths": 5,
+    "bond_angles": 6,
+    "internal_steric_clash": 29,
+    "aromatic_ring_flatness": 2,
+    "non-aromatic_ring_non-flatness": 1,
+    "double_bond_flatness": 6
+   }
+  }
+ },
+ "armC_pool": {
+  "n_mols": 300,
+  "raw": {
+   "n": 298,
+   "n_pass": 171,
+   "timeouts": [
+    "armCpool#098",
+    "armCpool#103"
+   ],
+   "errors": [],
+   "per_check_fails": {
+    "bond_lengths": 5,
+    "bond_angles": 88,
+    "internal_steric_clash": 29,
+    "non-aromatic_ring_non-flatness": 29
+   }
+  },
+  "relaxed": {
+   "n": 298,
+   "n_pass": 261,
+   "timeouts": [
+    "armCpool#098",
+    "armCpool#103"
+   ],
+   "errors": [],
+   "per_check_fails": {
+    "bond_angles": 3,
+    "internal_steric_clash": 11,
+    "non-aromatic_ring_non-flatness": 25
+   }
+  },
+  "note": "deterministic stride sample of full pool (3 seeds)"
+ }
+}

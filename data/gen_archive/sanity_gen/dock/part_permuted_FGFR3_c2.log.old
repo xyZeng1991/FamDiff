@@ -1,0 +1,32 @@
+[seq permuted/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq permuted/FGFR3 c2] total_mine=337 docked=24 todo=313 stuck_blacklist=0
+[seq permuted/FGFR3 c2] 10/313 elapsed=181s rate=0.06/s
+[seq permuted/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq permuted/FGFR3 c2] total_mine=337 docked=40 todo=297 stuck_blacklist=0
+[seq permuted/FGFR3 c2] 10/297 elapsed=204s rate=0.05/s
+[seq permuted/FGFR3 c2] 20/297 elapsed=250s rate=0.08/s
+[seq permuted/FGFR3 c2] 30/297 elapsed=318s rate=0.09/s
+[seq permuted/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq permuted/FGFR3 c2] total_mine=350 docked=71 todo=279 stuck_blacklist=0
+[seq permuted/FGFR3 c2] 10/279 elapsed=106s rate=0.09/s
+[seq permuted/FGFR3 c2] 20/279 elapsed=157s rate=0.13/s
+[seq permuted/FGFR3 c2] 30/279 elapsed=215s rate=0.14/s
+[seq permuted/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq permuted/FGFR3 c2] total_mine=369 docked=106 todo=263 stuck_blacklist=0
+[seq permuted/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq permuted/FGFR3 c2] total_mine=369 docked=114 todo=255 stuck_blacklist=0
+[seq permuted/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq permuted/FGFR3 c2] total_mine=379 docked=114 todo=265 stuck_blacklist=1
+[seq permuted/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq permuted/FGFR3 c2] total_mine=379 docked=119 todo=260 stuck_blacklist=0
+[seq permuted/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq permuted/FGFR3 c2] total_mine=396 docked=119 todo=277 stuck_blacklist=1
+[seq permuted/FGFR3 c2] 10/276 elapsed=142s rate=0.07/s
+[seq permuted/FGFR3 c2] 20/276 elapsed=278s rate=0.07/s
+[seq permuted/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq permuted/FGFR3 c2] total_mine=413 docked=142 todo=271 stuck_blacklist=0
+[seq permuted/FGFR3 c2] 10/271 elapsed=199s rate=0.05/s
+[seq permuted/FGFR3 c2] 20/271 elapsed=330s rate=0.06/s
+[seq permuted/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq permuted/FGFR3 c2] total_mine=432 docked=166 todo=266 stuck_blacklist=0
+[seq permuted/FGFR3 c2] 10/266 elapsed=223s rate=0.04/s

@@ -1,0 +1,28 @@
+[seq permuted/FGFR2 c2] box ctr=[21.55, 38.4, 18.25] size=[17.5, 20.9, 13.8]
+[seq permuted/FGFR2 c2] total_mine=337 docked=30 todo=307 stuck_blacklist=0
+[seq permuted/FGFR2 c2] 10/307 elapsed=195s rate=0.05/s
+[seq permuted/FGFR2 c2] box ctr=[21.55, 38.4, 18.25] size=[17.5, 20.9, 13.8]
+[seq permuted/FGFR2 c2] total_mine=337 docked=42 todo=295 stuck_blacklist=0
+[seq permuted/FGFR2 c2] box ctr=[21.55, 38.4, 18.25] size=[17.5, 20.9, 13.8]
+[seq permuted/FGFR2 c2] total_mine=350 docked=48 todo=302 stuck_blacklist=0
+[seq permuted/FGFR2 c2] 10/302 elapsed=78s rate=0.13/s
+[seq permuted/FGFR2 c2] 20/302 elapsed=142s rate=0.14/s
+[seq permuted/FGFR2 c2] 30/302 elapsed=237s rate=0.13/s
+[seq permuted/FGFR2 c2] 40/302 elapsed=318s rate=0.13/s
+[seq permuted/FGFR2 c2] box ctr=[21.55, 38.4, 18.25] size=[17.5, 20.9, 13.8]
+[seq permuted/FGFR2 c2] total_mine=369 docked=92 todo=277 stuck_blacklist=0
+[seq permuted/FGFR2 c2] 10/277 elapsed=74s rate=0.13/s
+[seq permuted/FGFR2 c2] box ctr=[21.55, 38.4, 18.25] size=[17.5, 20.9, 13.8]
+[seq permuted/FGFR2 c2] total_mine=369 docked=110 todo=259 stuck_blacklist=0
+[seq permuted/FGFR2 c2] box ctr=[21.55, 38.4, 18.25] size=[17.5, 20.9, 13.8]
+[seq permuted/FGFR2 c2] total_mine=379 docked=114 todo=265 stuck_blacklist=0
+[seq permuted/FGFR2 c2] box ctr=[21.55, 38.4, 18.25] size=[17.5, 20.9, 13.8]
+[seq permuted/FGFR2 c2] total_mine=379 docked=115 todo=264 stuck_blacklist=0
+[seq permuted/FGFR2 c2] box ctr=[21.55, 38.4, 18.25] size=[17.5, 20.9, 13.8]
+[seq permuted/FGFR2 c2] total_mine=396 docked=119 todo=277 stuck_blacklist=0
+[seq permuted/FGFR2 c2] box ctr=[21.55, 38.4, 18.25] size=[17.5, 20.9, 13.8]
+[seq permuted/FGFR2 c2] total_mine=413 docked=119 todo=294 stuck_blacklist=1
+[seq permuted/FGFR2 c2] 10/293 elapsed=161s rate=0.06/s
+[seq permuted/FGFR2 c2] box ctr=[21.55, 38.4, 18.25] size=[17.5, 20.9, 13.8]
+[seq permuted/FGFR2 c2] total_mine=413 docked=137 todo=276 stuck_blacklist=0
+[seq permuted/FGFR2 c2] 10/276 elapsed=255s rate=0.04/s

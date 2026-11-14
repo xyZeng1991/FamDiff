@@ -1,0 +1,12 @@
+{
+ "pockets": [
+  29,
+  30,
+  31
+ ],
+ "num_mols": 100,
+ "num_final": 50,
+ "exhaustiveness": 4,
+ "elapsed_s": 10839.885912656784,
+ "ts": 1788582112.031281
+}

@@ -1,0 +1,32 @@
+{
+  "verdict": "FAIL",
+  "p_global": 0.44485551444855514,
+  "alpha": 0.05,
+  "n_common_ligands": 1408,
+  "n_complete_pairs": 1408,
+  "n_incomplete_skipped": 0,
+  "n_perm": 10000,
+  "calib": "data/calib/16_calib_result.json",
+  "permutation": "family_idx (B1: same pocket, permuted explicit family label)",
+  "per_isoform": {
+    "FGFR1": {
+      "sel_norm_normal_mean": 0.9702019928679068,
+      "sel_norm_permuted_mean": 0.9614592665530369,
+      "diff_mean": 0.008742726314869735,
+      "p_paired_perm": 0.771022897710229
+    },
+    "FGFR3": {
+      "sel_norm_normal_mean": 0.22933746264440336,
+      "sel_norm_permuted_mean": 0.21717926092308112,
+      "diff_mean": 0.012158201721322233,
+      "p_paired_perm": 0.6687331266873313
+    },
+    "FGFR4": {
+      "sel_norm_normal_mean": 1.1294145236123387,
+      "sel_norm_permuted_mean": 1.1067354837585688,
+      "diff_mean": 0.02267903985376988,
+      "p_paired_perm": 0.5605439456054394
+    }
+  },
+  "note": "FAIL -> explicit family conditioning is ineffective: stop and report; fall back to the registered arm-C baseline; no further runs on this configuration."
+}

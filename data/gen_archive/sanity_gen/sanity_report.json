@@ -1,0 +1,31 @@
+{
+  "verdict": "FAIL",
+  "p_global": 0.5527447255274472,
+  "alpha": 0.05,
+  "n_common_ligands": 1431,
+  "n_complete_pairs": 1408,
+  "n_incomplete_skipped": 23,
+  "n_perm": 10000,
+  "calib": "/dev/shm/calib/calib_result.json",
+  "per_isoform": {
+    "FGFR1": {
+      "sel_norm_normal_mean": 0.9841880788075518,
+      "sel_norm_permuted_mean": 0.9767648010198012,
+      "diff_mean": 0.007423277787750804,
+      "p_paired_perm": 0.39086091390860916
+    },
+    "FGFR3": {
+      "sel_norm_normal_mean": 0.21741623094535995,
+      "sel_norm_permuted_mean": 0.20907263332436263,
+      "diff_mean": 0.008343597620997309,
+      "p_paired_perm": 0.39956004399560047
+    },
+    "FGFR4": {
+      "sel_norm_normal_mean": 0.7671034260472211,
+      "sel_norm_permuted_mean": 0.7730479630926617,
+      "diff_mean": -0.00594453704544043,
+      "p_paired_perm": 0.5413458654134586
+    }
+  },
+  "note": "FAIL -> negative-pocket conditioning is ineffective: stop and report; fall back to the registered baseline arm; no further runs on this configuration."
+}

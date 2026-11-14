@@ -1,0 +1,34 @@
+[seq permuted/FGFR1 c0] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c0] total_mine=286 docked=0 todo=286 stuck_blacklist=0
+[seq permuted/FGFR1 c0] 10/286 elapsed=2707s rate=0.00/s
+[seq permuted/FGFR1 c0] 20/286 elapsed=2891s rate=0.01/s
+[seq permuted/FGFR1 c0] 30/286 elapsed=3134s rate=0.01/s
+[seq permuted/FGFR1 c0] 40/286 elapsed=3332s rate=0.01/s
+[seq permuted/FGFR1 c0] 50/286 elapsed=3435s rate=0.01/s
+[seq permuted/FGFR1 c0] 60/286 elapsed=3725s rate=0.02/s
+[seq permuted/FGFR1 c0] 70/286 elapsed=4668s rate=0.01/s
+[seq permuted/FGFR1 c0] 80/286 elapsed=4959s rate=0.02/s
+[seq permuted/FGFR1 c0] 90/286 elapsed=5066s rate=0.02/s
+[seq permuted/FGFR1 c0] 100/286 elapsed=5359s rate=0.02/s
+[seq permuted/FGFR1 c0] 110/286 elapsed=5580s rate=0.02/s
+[seq permuted/FGFR1 c0] 120/286 elapsed=6271s rate=0.02/s
+[seq permuted/FGFR1 c0] 130/286 elapsed=6316s rate=0.02/s
+[seq permuted/FGFR1 c0] 140/286 elapsed=6429s rate=0.02/s
+[seq permuted/FGFR1 c0] 150/286 elapsed=6712s rate=0.02/s
+[seq permuted/FGFR1 c0] 160/286 elapsed=7031s rate=0.02/s
+[seq permuted/FGFR1 c0] 170/286 elapsed=7543s rate=0.02/s
+[seq permuted/FGFR1 c0] 180/286 elapsed=7890s rate=0.02/s
+[seq permuted/FGFR1 c0] 190/286 elapsed=8169s rate=0.02/s
+[seq permuted/FGFR1 c0] 200/286 elapsed=8508s rate=0.02/s
+[seq permuted/FGFR1 c0] 210/286 elapsed=8616s rate=0.02/s
+[seq permuted/FGFR1 c0] 220/286 elapsed=8791s rate=0.03/s
+[seq permuted/FGFR1 c0] 230/286 elapsed=8885s rate=0.03/s
+[seq permuted/FGFR1 c0] 240/286 elapsed=9079s rate=0.03/s
+[seq permuted/FGFR1 c0] 250/286 elapsed=9329s rate=0.03/s
+[seq permuted/FGFR1 c0] 260/286 elapsed=9499s rate=0.03/s
+[seq permuted/FGFR1 c0] 270/286 elapsed=9652s rate=0.03/s
+[seq permuted/FGFR1 c0] 280/286 elapsed=9752s rate=0.03/s
+[seq permuted/FGFR1 c0] total_mine=286 docked=286 todo=0 stuck_blacklist=0
+[seq permuted/FGFR1 c0] total_mine=286 docked=286 todo=0 stuck_blacklist=0
+[seq permuted/FGFR1 c0] total_mine=286 docked=286 todo=0 stuck_blacklist=0
+=== SEQ_DONE permuted/FGFR1 c0 ===

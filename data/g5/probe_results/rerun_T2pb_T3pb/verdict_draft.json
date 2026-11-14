@@ -1,0 +1,17 @@
+{
+ "DRAFT": true,
+ "overall": null,
+ "per_model": {},
+ "t1_summary": {},
+ "t2_summary": {},
+ "t3_note": "T3/T3p 为归因对照(方案 §5 / 修订5 R5-3), 不参与 §1 判决门槛; T3 可分/不可分的叙事含义见方案 §6 情形A分支。",
+ "revision_note": "修订5 口径: T1p={other_rtk, non_rtk_kinase, non_kinase}(R5-1); T2p/T3p=非FGFR RTK 家族判别, R5-2 机械执行严格口径 0/4 HALT, 等方案层裁定; R5-4: FGFR 亚型结构性不可评估(654 实例单 cluster, FGFR3 零实例, FGFR4 n=7), 仅作结论记录独立条目, 禁止表述为『表示层面判别失败』。",
+ "revision_note_r6": "修订6(第二轮定稿裁定): T2''=二分类{TK, ST_KINASE}(R6-1, 标签表 t2_labels.csv 已冻结消费, EXCLUDED 实例按表排除); 门槛=盲区 CI上界<0.55 / 可分 CI下界>0.65(R6-2, 先于真实运行预注册); T3''=3 维理化描述子, pid 不用(R6-3); T4 挂 T1' 类(R6-4); 三层坍缩=数据层结论, 仅作结论记录数据层条目, 不作表示层结论引用(R6-5)。",
+ "task_keys": {
+  "t1": "T1",
+  "t2": "T2pb",
+  "criteria_block": "t2p"
+ },
+ "delta_expected_note": "Δ=T1−T2 预期 >40pp(方案 §1), 仅为预期, 非判决门槛。",
+ "disclaimer": "DRAFT 结论仅按冻结常量机械落判, 仅供复核方复核, 非最终结论。"
+}

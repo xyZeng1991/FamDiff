@@ -1,0 +1,28 @@
+[seq permuted/FGFR1 c2] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c2] total_mine=337 docked=24 todo=313 stuck_blacklist=0
+[seq permuted/FGFR1 c2] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c2] total_mine=337 docked=30 todo=307 stuck_blacklist=0
+[seq permuted/FGFR1 c2] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c2] total_mine=350 docked=35 todo=315 stuck_blacklist=0
+[seq permuted/FGFR1 c2] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c2] total_mine=350 docked=38 todo=312 stuck_blacklist=0
+[seq permuted/FGFR1 c2] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c2] total_mine=369 docked=46 todo=323 stuck_blacklist=0
+[seq permuted/FGFR1 c2] 10/323 elapsed=164s rate=0.06/s
+[seq permuted/FGFR1 c2] 20/323 elapsed=211s rate=0.09/s
+[seq permuted/FGFR1 c2] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c2] total_mine=369 docked=74 todo=295 stuck_blacklist=0
+[seq permuted/FGFR1 c2] 10/295 elapsed=114s rate=0.09/s
+[seq permuted/FGFR1 c2] 20/295 elapsed=162s rate=0.12/s
+[seq permuted/FGFR1 c2] 30/295 elapsed=251s rate=0.12/s
+[seq permuted/FGFR1 c2] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c2] total_mine=379 docked=111 todo=268 stuck_blacklist=0
+[seq permuted/FGFR1 c2] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c2] total_mine=396 docked=114 todo=282 stuck_blacklist=0
+[seq permuted/FGFR1 c2] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c2] total_mine=396 docked=115 todo=281 stuck_blacklist=0
+[seq permuted/FGFR1 c2] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c2] total_mine=413 docked=119 todo=294 stuck_blacklist=0
+[seq permuted/FGFR1 c2] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c2] total_mine=432 docked=119 todo=313 stuck_blacklist=1
+[seq permuted/FGFR1 c2] 10/312 elapsed=181s rate=0.06/s

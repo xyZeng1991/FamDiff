@@ -1,0 +1,20 @@
+{
+  "caliber": "class-coarsening of T1p dump predict_proba; zero refit; empirical H + raw error Fano (K=2)",
+  "rows": [
+    {
+      "source": "proba_logistic_s20260921.npz",
+      "task": "T_chem_kinase_vs_non",
+      "H_Y_bits": 0.5389433891950398,
+      "CE_bits": 0.13457362494027506,
+      "fano_H_ub_bits": 0.18748089342060903,
+      "I_L_tight": 0.4043697642547648,
+      "I_L_over_H": 0.7503010007391078,
+      "error_rate": 0.02863132674453429,
+      "acc": 0.9713686732554657,
+      "balanced_acc": 0.9442418230841445,
+      "recall_non_kinase": 0.9802534932185439,
+      "recall_kinase": 0.9082301529497451,
+      "n": 33390
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "checks": [
+    {
+      "name": "向量+旁列装载(含标注注入)",
+      "pass": true,
+      "detail": "X=(166500, 256) float32; 注入=True from=data/g5/anno/anno_master.csv cols=['cluster_id', 'family_label', 'uniprot']"
+    },
+    {
+      "name": "向量全有限(主+全原子)",
+      "pass": true,
+      "detail": "np.isfinite.all"
+    },
+    {
+      "name": "D2 sidecar 标注列空置率(报告项)",
+      "pass": true,
+      "detail": "empty={'uniprot': 166500, 'family_label': 166500, 'cluster_id': 166500} -> 注入自 anno_master.csv"
+    },
+    {
+      "name": "idx(slot)唯一且覆盖行数",
+      "pass": true,
+      "detail": "rows=166500"
+    },
+    {
+      "name": "protein_filename 唯一",
+      "pass": true,
+      "detail": "唯一"
+    },
+    {
+      "name": "n_atoms 口径差异(sidecar vs anno, 报告项, 不参与计算)",
+      "pass": true,
+      "detail": "equal_rate=0.0000"
+    },
+    {
+      "name": "descriptors 3 维理化列经映射后齐备且全有限(T3pb)",
+      "pass": true,
+      "detail": "rows=166500"
+    },
+    {
+      "name": "descriptors pid 空置率(报告项, R6-3 T2'' 不用 pid)",
+      "pass": true,
+      "detail": "empty={'pid_FGFR1': 166500, 'pid_FGFR2': 166500, 'pid_FGFR3': 166500, 'pid_FGFR4': 166500}"
+    },
+    {
+      "name": "四任务 x 三种子 train/test 支持数 == 冻结参照",
+      "pass": true,
+      "detail": "全部一致"
+    }
+  ],
+  "fail": 0,
+  "supports": {
+    "T1p_20260921": {
+      "train": {
+        "other_rtk": 1930,
+        "non_rtk_kinase": 20958,
+        "non_kinase": 108698
+      },
+      "test": {
+        "other_rtk": 1029,
+        "non_rtk_kinase": 3090,
+        "non_kinase": 29271
+      }
+    },
+    "T4_20260921": {
+      "train": {
+        "other_rtk": 1930,
+        "non_rtk_kinase": 20958,
+        "non_kinase": 108698
+      },
+      "test": {
+        "other_rtk": 1029,
+        "non_rtk_kinase": 3090,
+        "non_kinase": 29271
+      }
+    },
+    "T2pb_20260921": {
+      "train": {
+        "TK": 7183,
+        "ST_KINASE": 16359
+      },
+      "test": {
+        "TK": 1736,
+        "ST_KINASE": 2383
+      }
+    },
+    "T3pb_20260921": {
+      "train": {
+        "TK": 7183,
+        "ST_KINASE": 16359
+      },
+      "test": {
+        "TK": 1736,
+        "ST_KINASE": 2383
+      }
+    },
+    "T1p_20260922": {
+      "train": {
+        "other_rtk": 2526,
+        "non_rtk_kinase": 21320,
+        "non_kinase": 110579
+      },
+      "test": {
+        "other_rtk": 433,
+        "non_rtk_kinase": 2728,
+        "non_kinase": 27390
+      }
+    },
+    "T4_20260922": {
+      "train": {
+        "other_rtk": 2526,
+        "non_rtk_kinase": 21320,
+        "non_kinase": 110579
+      },
+      "test": {
+        "other_rtk": 433,
+        "non_rtk_kinase": 2728,
+        "non_kinase": 27390
+      }
+    },
+    "T2pb_20260922": {
+      "train": {
+        "TK": 7007,
+        "ST_KINASE": 17493
+      },
+      "test": {
+        "TK": 1912,
+        "ST_KINASE": 1249
+      }
+    },
+    "T3pb_20260922": {
+      "train": {
+        "TK": 7007,
+        "ST_KINASE": 17493
+      },
+      "test": {
+        "TK": 1912,
+        "ST_KINASE": 1249
+      }
+    },
+    "T1p_20260923": {
+      "train": {
+        "other_rtk": 2044,
+        "non_rtk_kinase": 19040,
+        "non_kinase": 115983
+      },
+      "test": {
+        "other_rtk": 915,
+        "non_rtk_kinase": 5008,
+        "non_kinase": 21986
+      }
+    },
+    "T4_20260923": {
+      "train": {
+        "other_rtk": 2044,
+        "non_rtk_kinase": 19040,
+        "non_kinase": 115983
+      },
+      "test": {
+        "other_rtk": 915,
+        "non_rtk_kinase": 5008,
+        "non_kinase": 21986
+      }
+    },
+    "T2pb_20260923": {
+      "train": {
+        "TK": 6577,
+        "ST_KINASE": 15161
+      },
+      "test": {
+        "TK": 2342,
+        "ST_KINASE": 3581
+      }
+    },
+    "T3pb_20260923": {
+      "train": {
+        "TK": 6577,
+        "ST_KINASE": 15161
+      },
+      "test": {
+        "TK": 2342,
+        "ST_KINASE": 3581
+      }
+    }
+  },
+  "expected_t1p": {
+    "20260921": {
+      "train": {
+        "other_rtk": 1930,
+        "non_rtk_kinase": 20958,
+        "non_kinase": 108698
+      },
+      "test": {
+        "other_rtk": 1029,
+        "non_rtk_kinase": 3090,
+        "non_kinase": 29271
+      }
+    },
+    "20260922": {
+      "train": {
+        "other_rtk": 2526,
+        "non_rtk_kinase": 21320,
+        "non_kinase": 110579
+      },
+      "test": {
+        "other_rtk": 433,
+        "non_rtk_kinase": 2728,
+        "non_kinase": 27390
+      }
+    },
+    "20260923": {
+      "train": {
+        "other_rtk": 2044,
+        "non_rtk_kinase": 19040,
+        "non_kinase": 115983
+      },
+      "test": {
+        "other_rtk": 915,
+        "non_rtk_kinase": 5008,
+        "non_kinase": 21986
+      }
+    }
+  },
+  "expected_t2pb": {
+    "20260921": {
+      "train": {
+        "TK": 7183,
+        "ST_KINASE": 16359
+      },
+      "test": {
+        "TK": 1736,
+        "ST_KINASE": 2383
+      }
+    },
+    "20260922": {
+      "train": {
+        "TK": 7007,
+        "ST_KINASE": 17493
+      },
+      "test": {
+        "TK": 1912,
+        "ST_KINASE": 1249
+      }
+    },
+    "20260923": {
+      "train": {
+        "TK": 6577,
+        "ST_KINASE": 15161
+      },
+      "test": {
+        "TK": 2342,
+        "ST_KINASE": 3581
+      }
+    }
+  },
+  "load_notes": {
+    "annotation_injected": true,
+    "annotation_from": "data/g5/anno/anno_master.csv",
+    "injected_cols": [
+      "cluster_id",
+      "family_label",
+      "uniprot"
+    ],
+    "remaining_empty_labels": {
+      "uniprot": 280,
+      "family_label": 835,
+      "cluster_id": 870
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "qualifier": "CrossDocked2020 + no-leak cluster-level split (easy-cluster 30% id)",
+  "layer1_cp_n7_best_width": 0.4096163972250034,
+  "layer1_cp_n7_best_ci": [
+    0.5903836027749966,
+    1.0
+  ],
+  "layer1_note": "n=7 best-case (k=7) CP CI still spans weak→perfect",
+  "layer2_G_c": 1,
+  "layer2_fgfr3_n": 0,
+  "layer2_fgfr4_n": 7,
+  "layer3_mde_n_per_class_delta_0.25": 58,
+  "layer3_available_fgfr4": 7,
+  "verdict_draft": "UNDECIDABLE under this dataset + no-leak protocol: CP width lower bound covers the full meaningful effect range; G_c=1 degenerates cluster bootstrap; MDE n ≫ available (test=0)."
+}

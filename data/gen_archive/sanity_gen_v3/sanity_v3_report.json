@@ -1,0 +1,31 @@
+{
+  "verdict": "FAIL",
+  "p_global": 0.9576042395760423,
+  "alpha": 0.05,
+  "n_common_ligands": 1467,
+  "n_complete_pairs": 1464,
+  "n_incomplete_skipped": 3,
+  "n_perm": 10000,
+  "calib": "data/armB_gen/calib/calib_result.json",
+  "per_isoform": {
+    "FGFR1": {
+      "sel_norm_normal_mean": 1.0529269005391853,
+      "sel_norm_permuted_mean": 1.0068951739977299,
+      "diff_mean": 0.04603172654145553,
+      "p_paired_perm": 0.0750924907509249
+    },
+    "FGFR3": {
+      "sel_norm_normal_mean": 0.13315151621655125,
+      "sel_norm_permuted_mean": 0.16457262710034842,
+      "diff_mean": -0.03142111088379719,
+      "p_paired_perm": 0.22327767223277672
+    },
+    "FGFR4": {
+      "sel_norm_normal_mean": 0.8777703763333701,
+      "sel_norm_permuted_mean": 0.8897590764869061,
+      "diff_mean": -0.011988700153535908,
+      "p_paired_perm": 0.7093290670932907
+    }
+  },
+  "note": "FAIL -> comparison arm is ineffective: fall back to the registered baseline arm; no further runs on this configuration."
+}

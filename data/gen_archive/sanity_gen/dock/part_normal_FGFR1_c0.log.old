@@ -1,0 +1,31 @@
+[seq normal/FGFR1 c0] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq normal/FGFR1 c0] total_mine=355 docked=27 todo=328 stuck_blacklist=0
+[seq normal/FGFR1 c0] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq normal/FGFR1 c0] total_mine=372 docked=32 todo=340 stuck_blacklist=0
+[seq normal/FGFR1 c0] 10/340 elapsed=129s rate=0.08/s
+[seq normal/FGFR1 c0] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq normal/FGFR1 c0] total_mine=372 docked=51 todo=321 stuck_blacklist=0
+[seq normal/FGFR1 c0] 10/321 elapsed=130s rate=0.08/s
+[seq normal/FGFR1 c0] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq normal/FGFR1 c0] total_mine=372 docked=62 todo=310 stuck_blacklist=0
+[seq normal/FGFR1 c0] 10/310 elapsed=74s rate=0.13/s
+[seq normal/FGFR1 c0] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq normal/FGFR1 c0] total_mine=385 docked=81 todo=304 stuck_blacklist=0
+[seq normal/FGFR1 c0] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq normal/FGFR1 c0] total_mine=403 docked=81 todo=322 stuck_blacklist=1
+[seq normal/FGFR1 c0] 10/321 elapsed=113s rate=0.09/s
+[seq normal/FGFR1 c0] 20/321 elapsed=189s rate=0.11/s
+[seq normal/FGFR1 c0] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq normal/FGFR1 c0] total_mine=403 docked=107 todo=296 stuck_blacklist=0
+[seq normal/FGFR1 c0] 10/296 elapsed=172s rate=0.06/s
+[seq normal/FGFR1 c0] 20/296 elapsed=270s rate=0.07/s
+[seq normal/FGFR1 c0] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq normal/FGFR1 c0] total_mine=419 docked=128 todo=291 stuck_blacklist=0
+[seq normal/FGFR1 c0] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq normal/FGFR1 c0] total_mine=435 docked=129 todo=306 stuck_blacklist=0
+[seq normal/FGFR1 c0] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq normal/FGFR1 c0] total_mine=435 docked=131 todo=304 stuck_blacklist=0
+[seq normal/FGFR1 c0] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq normal/FGFR1 c0] total_mine=454 docked=131 todo=323 stuck_blacklist=1
+[seq normal/FGFR1 c0] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq normal/FGFR1 c0] total_mine=454 docked=140 todo=314 stuck_blacklist=0

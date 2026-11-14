@@ -1,0 +1,53 @@
+[shard permuted/FGFR3] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[shard permuted/FGFR3] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard permuted/FGFR3] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[shard permuted/FGFR3] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard permuted/FGFR3] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[shard permuted/FGFR3] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard permuted/FGFR3] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[shard permuted/FGFR3] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard permuted/FGFR3] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[shard permuted/FGFR3] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard permuted/FGFR3] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[shard permuted/FGFR3] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard permuted/FGFR3] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[shard permuted/FGFR3] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard permuted/FGFR3] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[shard permuted/FGFR3] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard permuted/FGFR3] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[shard permuted/FGFR3] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard permuted/FGFR3] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[shard permuted/FGFR3] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard permuted/FGFR3] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[shard permuted/FGFR3] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard permuted/FGFR3] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[shard permuted/FGFR3] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard permuted/FGFR3] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[shard permuted/FGFR3] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard permuted/FGFR3] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[shard permuted/FGFR3] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard permuted/FGFR3] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[shard permuted/FGFR3] total=50 already_docked=0 todo=50 unreadable_sdf_records=0
+[shard permuted/FGFR3] 20/50 elapsed=137s rate=0.15/s eta=206s
+[shard permuted/FGFR3] 40/50 elapsed=265s rate=0.15/s eta=66s
+[shard permuted/FGFR3] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[shard permuted/FGFR3] total=593 already_docked=47 todo=546 unreadable_sdf_records=0
+[shard permuted/FGFR3] watchdog: no result for 1500s (5/6 in slice), restarting pool
+[shard permuted/FGFR3] 20/546 elapsed=1725s rate=0.01/s restarts=1
+[shard permuted/FGFR3] watchdog: no result for 1500s (5/6 in slice), restarting pool
+/dev/shm/envs/dock/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 18 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

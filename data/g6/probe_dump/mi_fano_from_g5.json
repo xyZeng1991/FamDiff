@@ -1,0 +1,523 @@
+{
+  "caliber": "Fano I_L = H(Y) - h(e) - e*log2(K-1) from G5 confusion_test; no CE (no proba); trivial ub I<=H(Y)",
+  "rows": [
+    {
+      "H_Y_bits": 0.638987275008337,
+      "error_rate": 0.045642407906558824,
+      "K": 3,
+      "fano_H_ub_bits": 0.31323196125230024,
+      "I_L_from_Fano": 0.3257553137560367,
+      "I_trivial_ub": 0.638987275008337,
+      "I_L_over_H": 0.5097993755067917,
+      "n": 33390,
+      "support": [
+        1029,
+        3090,
+        29271
+      ],
+      "task": "T1p",
+      "model": "logistic",
+      "seed": 20260921,
+      "g5_balanced_acc": 0.747203057681896,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.539513858592272,
+      "error_rate": 0.07269811135478377,
+      "K": 3,
+      "fano_H_ub_bits": 0.44861086026349134,
+      "I_L_from_Fano": 0.09090299832878063,
+      "I_trivial_ub": 0.539513858592272,
+      "I_L_over_H": 0.1684905714303049,
+      "n": 30551,
+      "support": [
+        433,
+        2728,
+        27390
+      ],
+      "task": "T1p",
+      "model": "logistic",
+      "seed": 20260922,
+      "g5_balanced_acc": 0.7178280257038484,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.8774954656228706,
+      "error_rate": 0.04987638396216276,
+      "K": 3,
+      "fano_H_ub_bits": 0.33574799686833323,
+      "I_L_from_Fano": 0.5417474687545374,
+      "I_trivial_ub": 0.8774954656228706,
+      "I_L_over_H": 0.6173792230025827,
+      "n": 27909,
+      "support": [
+        915,
+        5008,
+        21986
+      ],
+      "task": "T1p",
+      "model": "logistic",
+      "seed": 20260923,
+      "g5_balanced_acc": 0.7999090919674167,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.638987275008337,
+      "error_rate": 0.02174303683737644,
+      "K": 3,
+      "fano_H_ub_bits": 0.17286146022609203,
+      "I_L_from_Fano": 0.4661258147822449,
+      "I_trivial_ub": 0.638987275008337,
+      "I_L_over_H": 0.7294758957072554,
+      "n": 33390,
+      "support": [
+        1029,
+        3090,
+        29271
+      ],
+      "task": "T1p",
+      "model": "mlp",
+      "seed": 20260921,
+      "g5_balanced_acc": 0.8186655977644363,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.539513858592272,
+      "error_rate": 0.06507151975385417,
+      "K": 3,
+      "fano_H_ub_bits": 0.4123278446599274,
+      "I_L_from_Fano": 0.12718601393234458,
+      "I_trivial_ub": 0.539513858592272,
+      "I_L_over_H": 0.2357418848594641,
+      "n": 30551,
+      "support": [
+        433,
+        2728,
+        27390
+      ],
+      "task": "T1p",
+      "model": "mlp",
+      "seed": 20260922,
+      "g5_balanced_acc": 0.6199527362042655,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.8774954656228706,
+      "error_rate": 0.0416353147730123,
+      "K": 3,
+      "fano_H_ub_bits": 0.2913757676116674,
+      "I_L_from_Fano": 0.5861196980112032,
+      "I_trivial_ub": 0.8774954656228706,
+      "I_L_over_H": 0.6679461273286001,
+      "n": 27909,
+      "support": [
+        915,
+        5008,
+        21986
+      ],
+      "task": "T1p",
+      "model": "mlp",
+      "seed": 20260923,
+      "g5_balanced_acc": 0.7467380966490428,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.982128148337295,
+      "error_rate": 0.12163146394756008,
+      "K": 2,
+      "fano_H_ub_bits": 0.5340323469463221,
+      "I_L_from_Fano": 0.44809580139097294,
+      "I_trivial_ub": 0.982128148337295,
+      "I_L_over_H": 0.45624983068612973,
+      "n": 4119,
+      "support": [
+        1736,
+        2383
+      ],
+      "task": "T2pb",
+      "model": "logistic",
+      "seed": 20260921,
+      "g5_balanced_acc": 0.8787714339861268,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.9680292929802562,
+      "error_rate": 0.1841189496994622,
+      "K": 2,
+      "fano_H_ub_bits": 0.6890053443869394,
+      "I_L_from_Fano": 0.2790239485933168,
+      "I_trivial_ub": 0.9680292929802562,
+      "I_L_over_H": 0.2882391582741161,
+      "n": 3161,
+      "support": [
+        1912,
+        1249
+      ],
+      "task": "T2pb",
+      "model": "logistic",
+      "seed": 20260922,
+      "g5_balanced_acc": 0.7994960822214257,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.9682008231021666,
+      "error_rate": 0.17288536214756034,
+      "K": 2,
+      "fano_H_ub_bits": 0.6642628938053502,
+      "I_L_from_Fano": 0.3039379292968164,
+      "I_trivial_ub": 0.9682008231021666,
+      "I_L_over_H": 0.31392033764543104,
+      "n": 5923,
+      "support": [
+        2342,
+        3581
+      ],
+      "task": "T2pb",
+      "model": "logistic",
+      "seed": 20260923,
+      "g5_balanced_acc": 0.8422497902035866,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.982128148337295,
+      "error_rate": 0.2952172857489682,
+      "K": 2,
+      "fano_H_ub_bits": 0.8753657313017118,
+      "I_L_from_Fano": 0.1067624170355832,
+      "I_trivial_ub": 0.982128148337295,
+      "I_L_over_H": 0.10870517988546387,
+      "n": 4119,
+      "support": [
+        1736,
+        2383
+      ],
+      "task": "T2pb",
+      "model": "mlp",
+      "seed": 20260921,
+      "g5_balanced_acc": 0.6676771283148105,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.9680292929802562,
+      "error_rate": 0.18949699462195513,
+      "K": 2,
+      "fano_H_ub_bits": 0.7004180249105786,
+      "I_L_from_Fano": 0.2676112680696776,
+      "I_trivial_ub": 0.9680292929802562,
+      "I_L_over_H": 0.276449555824687,
+      "n": 3161,
+      "support": [
+        1912,
+        1249
+      ],
+      "task": "T2pb",
+      "model": "mlp",
+      "seed": 20260922,
+      "g5_balanced_acc": 0.7957445454271367,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.9682008231021666,
+      "error_rate": 0.18352186392031067,
+      "K": 2,
+      "fano_H_ub_bits": 0.6877212574987895,
+      "I_L_from_Fano": 0.28047956560337706,
+      "I_trivial_ub": 0.9682008231021666,
+      "I_L_over_H": 0.28969151741134214,
+      "n": 5923,
+      "support": [
+        2342,
+        3581
+      ],
+      "task": "T2pb",
+      "model": "mlp",
+      "seed": 20260923,
+      "g5_balanced_acc": 0.8255496022155073,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.982128148337295,
+      "error_rate": 0.4042243262927895,
+      "K": 2,
+      "fano_H_ub_bits": 0.973368094099653,
+      "I_L_from_Fano": 0.008760054237642034,
+      "I_trivial_ub": 0.982128148337295,
+      "I_L_over_H": 0.008919461531035911,
+      "n": 4119,
+      "support": [
+        1736,
+        2383
+      ],
+      "task": "T3pb",
+      "model": "logistic",
+      "seed": 20260921,
+      "g5_balanced_acc": 0.6256267996619681,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.9680292929802562,
+      "error_rate": 0.3207845618475166,
+      "K": 2,
+      "fano_H_ub_bits": 0.9052325999455699,
+      "I_L_from_Fano": 0.06279669303468627,
+      "I_trivial_ub": 0.9680292929802562,
+      "I_L_over_H": 0.06487065369825236,
+      "n": 3161,
+      "support": [
+        1912,
+        1249
+      ],
+      "task": "T3pb",
+      "model": "logistic",
+      "seed": 20260922,
+      "g5_balanced_acc": 0.6570968071528352,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.9682008231021666,
+      "error_rate": 0.36890089481681576,
+      "K": 2,
+      "fano_H_ub_bits": 0.9498244306486039,
+      "I_L_from_Fano": 0.018376392453562707,
+      "I_trivial_ub": 0.9682008231021666,
+      "I_L_over_H": 0.018979938887764808,
+      "n": 5923,
+      "support": [
+        2342,
+        3581
+      ],
+      "task": "T3pb",
+      "model": "logistic",
+      "seed": 20260923,
+      "g5_balanced_acc": 0.5986690000431636,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.982128148337295,
+      "error_rate": 0.34304442825928627,
+      "K": 2,
+      "fano_H_ub_bits": 0.927702262117986,
+      "I_L_from_Fano": 0.054425886219308994,
+      "I_trivial_ub": 0.982128148337295,
+      "I_L_over_H": 0.05541627771431856,
+      "n": 4119,
+      "support": [
+        1736,
+        2383
+      ],
+      "task": "T3pb",
+      "model": "mlp",
+      "seed": 20260921,
+      "g5_balanced_acc": 0.6309564097456832,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.9680292929802562,
+      "error_rate": 0.554887693767795,
+      "K": 2,
+      "fano_H_ub_bits": 0.9912897603562975,
+      "I_L_from_Fano": -0.02326046737604126,
+      "I_trivial_ub": 0.9680292929802562,
+      "I_L_over_H": -0.02402868130615101,
+      "n": 3161,
+      "support": [
+        1912,
+        1249
+      ],
+      "task": "T3pb",
+      "model": "mlp",
+      "seed": 20260922,
+      "g5_balanced_acc": 0.5242438720851158,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.9682008231021666,
+      "error_rate": 0.41043390173898364,
+      "K": 2,
+      "fano_H_ub_bits": 0.9767277453109795,
+      "I_L_from_Fano": -0.008526922208812904,
+      "I_trivial_ub": 0.9682008231021666,
+      "I_L_over_H": -0.008806976822734146,
+      "n": 5923,
+      "support": [
+        2342,
+        3581
+      ],
+      "task": "T3pb",
+      "model": "mlp",
+      "seed": 20260923,
+      "g5_balanced_acc": 0.5129096634171573,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.638987275008337,
+      "error_rate": 0.043006888289907175,
+      "K": 3,
+      "fano_H_ub_bits": 0.29891963585079584,
+      "I_L_from_Fano": 0.3400676391575411,
+      "I_trivial_ub": 0.638987275008337,
+      "I_L_over_H": 0.5321978268708155,
+      "n": 33390,
+      "support": [
+        1029,
+        3090,
+        29271
+      ],
+      "task": "T4",
+      "model": "logistic",
+      "seed": 20260921,
+      "g5_balanced_acc": 0.777786232735549,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.539513858592272,
+      "error_rate": 0.07007953913128862,
+      "K": 3,
+      "fano_H_ub_bits": 0.43629994439435926,
+      "I_L_from_Fano": 0.1032139141979127,
+      "I_trivial_ub": 0.539513858592272,
+      "I_L_over_H": 0.19130910643745816,
+      "n": 30551,
+      "support": [
+        433,
+        2728,
+        27390
+      ],
+      "task": "T4",
+      "model": "logistic",
+      "seed": 20260922,
+      "g5_balanced_acc": 0.6759977400430444,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.8774954656228706,
+      "error_rate": 0.04915976925006271,
+      "K": 3,
+      "fano_H_ub_bits": 0.3319767083508565,
+      "I_L_from_Fano": 0.5455187572720142,
+      "I_trivial_ub": 0.8774954656228706,
+      "I_L_over_H": 0.6216770099031678,
+      "n": 27909,
+      "support": [
+        915,
+        5008,
+        21986
+      ],
+      "task": "T4",
+      "model": "logistic",
+      "seed": 20260923,
+      "g5_balanced_acc": 0.841103416783087,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.638987275008337,
+      "error_rate": 0.017999401018268912,
+      "K": 3,
+      "fano_H_ub_bits": 0.1480547912652558,
+      "I_L_from_Fano": 0.4909324837430812,
+      "I_trivial_ub": 0.638987275008337,
+      "I_L_over_H": 0.7682977469882728,
+      "n": 33390,
+      "support": [
+        1029,
+        3090,
+        29271
+      ],
+      "task": "T4",
+      "model": "mlp",
+      "seed": 20260921,
+      "g5_balanced_acc": 0.8414852305309516,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.539513858592272,
+      "error_rate": 0.06530064482341003,
+      "K": 3,
+      "fano_H_ub_bits": 0.413437278345663,
+      "I_L_from_Fano": 0.12607658024660895,
+      "I_trivial_ub": 0.539513858592272,
+      "I_L_over_H": 0.23368552677325957,
+      "n": 30551,
+      "support": [
+        433,
+        2728,
+        27390
+      ],
+      "task": "T4",
+      "model": "mlp",
+      "seed": 20260922,
+      "g5_balanced_acc": 0.6215904073764031,
+      "source": "G5 confusion_test → Fano I_L"
+    },
+    {
+      "H_Y_bits": 0.8774954656228706,
+      "error_rate": 0.045612526425167554,
+      "K": 3,
+      "fano_H_ub_bits": 0.3130710023198591,
+      "I_L_from_Fano": 0.5644244633030115,
+      "I_trivial_ub": 0.8774954656228706,
+      "I_L_over_H": 0.6432220853726776,
+      "n": 27909,
+      "support": [
+        915,
+        5008,
+        21986
+      ],
+      "task": "T4",
+      "model": "mlp",
+      "seed": 20260923,
+      "g5_balanced_acc": 0.7311868677700798,
+      "source": "G5 confusion_test → Fano I_L"
+    }
+  ],
+  "summary": {
+    "T1p/logistic": {
+      "I_L_Fano_mean": 0.31946859361311825,
+      "I_L_Fano_min": 0.09090299832878063,
+      "I_L_Fano_max": 0.5417474687545374,
+      "H_mean": 0.6853321997411599,
+      "I_L_over_H_mean": 0.43188972331322645
+    },
+    "T1p/mlp": {
+      "I_L_Fano_mean": 0.39314384224193094,
+      "I_L_Fano_min": 0.12718601393234458,
+      "I_L_Fano_max": 0.5861196980112032,
+      "H_mean": 0.6853321997411599,
+      "I_L_over_H_mean": 0.5443879692984398
+    },
+    "T2pb/logistic": {
+      "I_L_Fano_mean": 0.34368589309370207,
+      "I_L_Fano_min": 0.2790239485933168,
+      "I_L_Fano_max": 0.44809580139097294,
+      "H_mean": 0.9727860881399059,
+      "I_L_over_H_mean": 0.352803108868559
+    },
+    "T2pb/mlp": {
+      "I_L_Fano_mean": 0.21828441690287928,
+      "I_L_Fano_min": 0.1067624170355832,
+      "I_L_Fano_max": 0.28047956560337706,
+      "H_mean": 0.9727860881399059,
+      "I_L_over_H_mean": 0.22494875104049764
+    }
+  },
+  "chem_binary_from_dump": {
+    "caliber": "class-coarsening of T1p dump predict_proba; zero refit; empirical H + raw error Fano (K=2)",
+    "rows": [
+      {
+        "source": "proba_logistic_s20260921.npz",
+        "task": "T_chem_kinase_vs_non",
+        "H_Y_bits": 0.5389433891950398,
+        "CE_bits": 0.13457362494027506,
+        "fano_H_ub_bits": 0.18748089342060903,
+        "I_L_tight": 0.4043697642547648,
+        "I_L_over_H": 0.7503010007391078,
+        "error_rate": 0.02863132674453429,
+        "acc": 0.9713686732554657,
+        "balanced_acc": 0.9442418230841445,
+        "recall_non_kinase": 0.9802534932185439,
+        "recall_kinase": 0.9082301529497451,
+        "n": 33390
+      }
+    ]
+  }
+}

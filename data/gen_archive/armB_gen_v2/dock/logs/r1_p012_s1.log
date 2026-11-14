@@ -1,0 +1,38 @@
+[dock-panel] r1 p012 FGFR1 s1/5: 20 todo (20 mine)
+Traceback (most recent call last):
+  File "/data/run01/$USER/fgfr2_model/guided_sampling.py", line 1019, in <module>
+    main()
+  File "/data/run01/$USER/fgfr2_model/guided_sampling.py", line 1014, in main
+    rc = args.func(args)
+         ^^^^^^^^^^^^^^^
+  File "/data/run01/$USER/fgfr2_model/guided_sampling.py", line 448, in cmd_dock_panel
+    v.set_receptor(rigid_pdbqt_filename=rec_pdbqt)
+  File "/dev/shm/envs/dock/lib/python3.11/site-packages/vina/vina.py", line 157, in set_receptor
+    self._vina.set_receptor(rigid_pdbqt_filename)
+  File "/dev/shm/envs/dock/lib/python3.11/site-packages/vina/vina_wrapper.py", line 704, in set_receptor
+    return _vina_wrapper.Vina_set_receptor(self, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 
+
+PDBQT parsing error: Unknown or inappropriate tag found in rigid receptor.
+ > 
+Additional information:
+Wrong number or type of arguments for overloaded function 'Vina_set_receptor'.
+  Possible C/C++ prototypes are:
+    Vina::set_receptor(std::string const &,std::string const &)
+    Vina::set_receptor(std::string const &)
+    Vina::set_receptor()
+
+[dock-panel] r1 p012 FGFR1 s1/5: 20 todo (20 mine)
+[dock-panel] r1 p012 FGFR1 s1 10/20 elapsed=56s rate=0.179/s
+[dock-panel] r1 p012 FGFR1 s1 20/20 elapsed=96s rate=0.208/s
+[dock-panel] r1 p012 FGFR2 s1/5: 20 todo (20 mine)
+[dock-panel] r1 p012 FGFR2 s1 10/20 elapsed=52s rate=0.192/s
+[dock-panel] r1 p012 FGFR2 s1 20/20 elapsed=91s rate=0.219/s
+[dock-panel] r1 p012 FGFR3 s1/5: 20 todo (20 mine)
+[dock-panel] r1 p012 FGFR3 s1 10/20 elapsed=51s rate=0.194/s
+[dock-panel] r1 p012 FGFR3 s1 20/20 elapsed=88s rate=0.227/s
+[dock-panel] r1 p012 FGFR4 s1/5: 20 todo (20 mine)
+[dock-panel] r1 p012 FGFR4 s1 10/20 elapsed=55s rate=0.182/s
+[dock-panel] r1 p012 FGFR4 s1 20/20 elapsed=92s rate=0.217/s
+[dock-panel] DONE r1 p012 s1

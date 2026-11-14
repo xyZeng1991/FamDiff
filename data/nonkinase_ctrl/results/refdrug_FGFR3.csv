@@ -1,0 +1,5 @@
+ligand,receptor,dock_e,score,minimize
+pemigatinib,FGFR3,-7.969,-7.968,-7.912
+erdafitinib,FGFR3,-9.197,-9.196,-9.055
+futibatinib,FGFR3,-8.263,-8.261,-8.171
+lirafugratinib,FGFR3,-10.252,-10.253,-10.195

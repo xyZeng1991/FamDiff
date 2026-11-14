@@ -1,0 +1,37 @@
+{
+ "overall": "pipeline_failed_T1",
+ "per_model": {
+  "logistic": {
+   "DRAFT": true,
+   "verdict": "pipeline_failed_T1",
+   "rule": "H1",
+   "criteria_block": "t2p",
+   "narrative": "T1 balanced acc 低于 0.80 门槛(方案 §1 H1): 表示/探针管线本身有问题, 先修管线再谈判别任务; 本次判决不适用。",
+   "inputs": {
+    "t1_acc_mean": 0.7549800584510536,
+    "t2_ci_low": 0.6316352698157931,
+    "t2_ci_high": 0.9358904347966917
+   },
+   "disclaimer": "DRAFT 结论仅按冻结常量机械落判, 仅供复核方复核, 非最终结论。"
+  },
+  "mlp": {
+   "DRAFT": true,
+   "verdict": "pipeline_failed_T1",
+   "rule": "H1",
+   "criteria_block": "t2p",
+   "narrative": "T1 balanced acc 低于 0.80 门槛(方案 §1 H1): 表示/探针管线本身有问题, 先修管线再谈判别任务; 本次判决不适用。",
+   "inputs": {
+    "t1_acc_mean": 0.7284521435392483,
+    "t2_ci_low": 0.5922027375094728,
+    "t2_ci_high": 0.9036568012155589
+   },
+   "disclaimer": "DRAFT 结论仅按冻结常量机械落判, 仅供复核方复核, 非最终结论。"
+  }
+ },
+ "task_keys": {
+  "t1": "T1p",
+  "t2": "T2pb",
+  "criteria_block": "t2p"
+ },
+ "rerun_note": "2026-09-22 T2pb 特征错接修复后重算: 仅 tasks.T2pb/T3pb、delta、verdict、d4(T2pb/T3pb) 更新; T1p/T4 原读数逐位未动(T1p 预测确定性重建并断言一致)。"
+}

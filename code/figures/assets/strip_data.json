@@ -1,0 +1,317 @@
+{
+ "strip": [
+  {
+   "num": 485,
+   "one": "K",
+   "three": "LYS",
+   "others": {
+    "FGFR1": "K",
+    "FGFR3": "K",
+    "FGFR4": "K"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 486,
+   "one": "P",
+   "three": "PRO",
+   "others": {
+    "FGFR1": "P",
+    "FGFR3": "P",
+    "FGFR4": "P"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 487,
+   "one": "L",
+   "three": "LEU",
+   "others": {
+    "FGFR1": "L",
+    "FGFR3": "L",
+    "FGFR4": "L"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 488,
+   "one": "G",
+   "three": "GLY",
+   "others": {
+    "FGFR1": "G",
+    "FGFR3": "G",
+    "FGFR4": "G"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 489,
+   "one": "E",
+   "three": "GLU",
+   "others": {
+    "FGFR1": "E",
+    "FGFR3": "E",
+    "FGFR4": "E"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 490,
+   "one": "G",
+   "three": "GLY",
+   "others": {
+    "FGFR1": "G",
+    "FGFR3": "G",
+    "FGFR4": "G"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 491,
+   "one": "C",
+   "three": "CYS",
+   "others": {
+    "FGFR1": "C",
+    "FGFR3": "C",
+    "FGFR4": "C"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 495,
+   "one": "V",
+   "three": "VAL",
+   "others": {
+    "FGFR1": "V",
+    "FGFR3": "V",
+    "FGFR4": "V"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 515,
+   "one": "A",
+   "three": "ALA",
+   "others": {
+    "FGFR1": "A",
+    "FGFR3": "A",
+    "FGFR4": "A"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 517,
+   "one": "K",
+   "three": "LYS",
+   "others": {
+    "FGFR1": "K",
+    "FGFR3": "K",
+    "FGFR4": "K"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 548,
+   "one": "I",
+   "three": "ILE",
+   "others": {
+    "FGFR1": "I",
+    "FGFR3": "I",
+    "FGFR4": "I"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 549,
+   "one": "N",
+   "three": "ASN",
+   "others": {
+    "FGFR1": "N",
+    "FGFR3": "N",
+    "FGFR4": "N"
+   },
+   "conserved": true,
+   "in_pocket_set": false
+  },
+  {
+   "num": 564,
+   "one": "V",
+   "three": "VAL",
+   "others": {
+    "FGFR1": "V",
+    "FGFR3": "V",
+    "FGFR4": "V"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 565,
+   "one": "E",
+   "three": "GLU",
+   "others": {
+    "FGFR1": "E",
+    "FGFR3": "E",
+    "FGFR4": "E"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 566,
+   "one": "Y",
+   "three": "TYR",
+   "others": {
+    "FGFR1": "Y",
+    "FGFR3": "Y",
+    "FGFR4": "C"
+   },
+   "conserved": false,
+   "in_pocket_set": true
+  },
+  {
+   "num": 567,
+   "one": "A",
+   "three": "ALA",
+   "others": {
+    "FGFR1": "A",
+    "FGFR3": "A",
+    "FGFR4": "A"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 568,
+   "one": "S",
+   "three": "SER",
+   "others": {
+    "FGFR1": "S",
+    "FGFR3": "A",
+    "FGFR4": "A"
+   },
+   "conserved": false,
+   "in_pocket_set": true
+  },
+  {
+   "num": 569,
+   "one": "K",
+   "three": "LYS",
+   "others": {
+    "FGFR1": "K",
+    "FGFR3": "K",
+    "FGFR4": "K"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 570,
+   "one": "G",
+   "three": "GLY",
+   "others": {
+    "FGFR1": "G",
+    "FGFR3": "G",
+    "FGFR4": "G"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 571,
+   "one": "N",
+   "three": "ASN",
+   "others": {
+    "FGFR1": "N",
+    "FGFR3": "N",
+    "FGFR4": "N"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 574,
+   "one": "E",
+   "three": "GLU",
+   "others": {
+    "FGFR1": "E",
+    "FGFR3": "E",
+    "FGFR4": "E"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 630,
+   "one": "R",
+   "three": "ARG",
+   "others": {
+    "FGFR1": "R",
+    "FGFR3": "R",
+    "FGFR4": "R"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 631,
+   "one": "N",
+   "three": "ASN",
+   "others": {
+    "FGFR1": "N",
+    "FGFR3": "N",
+    "FGFR4": "N"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 633,
+   "one": "L",
+   "three": "LEU",
+   "others": {
+    "FGFR1": "L",
+    "FGFR3": "L",
+    "FGFR4": "L"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 643,
+   "one": "A",
+   "three": "ALA",
+   "others": {
+    "FGFR1": "A",
+    "FGFR3": "A",
+    "FGFR4": "A"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  },
+  {
+   "num": 644,
+   "one": "D",
+   "three": "ASP",
+   "others": {
+    "FGFR1": "D",
+    "FGFR3": "D",
+    "FGFR4": "D"
+   },
+   "conserved": true,
+   "in_pocket_set": true
+  }
+ ],
+ "identity_pct": 92.3
+}

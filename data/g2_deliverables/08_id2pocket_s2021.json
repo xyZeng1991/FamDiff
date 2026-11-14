@@ -1,0 +1,214 @@
+{
+ "0": [
+  "SPIN1_HUMAN_48_262_pep_0/4mzg_B_rec.pdb",
+  "SPIN1_HUMAN_48_262_pep_0/4mzg_B_rec_4mzg_mrd_lig_tt_docked_2.sdf"
+ ],
+ "1": [
+  "GSK3B_HUMAN_31_387_0/5oy4_A_rec.pdb",
+  "GSK3B_HUMAN_31_387_0/5oy4_A_rec_3du8_553_lig_tt_min_0.sdf"
+ ],
+ "2": [
+  "HINT1_HUMAN_2_126_0/5i2e_A_rec.pdb",
+  "HINT1_HUMAN_2_126_0/5i2e_A_rec_5kma_777_lig_tt_docked_0.sdf"
+ ],
+ "3": [
+  "HS90A_HUMAN_7_233_0/2bz5_A_rec.pdb",
+  "HS90A_HUMAN_7_233_0/2bz5_A_rec_2xhr_c0p_lig_tt_min_0.sdf"
+ ],
+ "4": [
+  "TNKS2_HUMAN_948_1162_0/5fpg_A_rec.pdb",
+  "TNKS2_HUMAN_948_1162_0/5fpg_A_rec_4l31_f08_lig_tt_min_0.sdf"
+ ],
+ "5": [
+  "MMP3_HUMAN_101_270_0/1g49_B_rec.pdb",
+  "MMP3_HUMAN_101_270_0/1g49_B_rec_3ohl_ohl_lig_tt_min_0.sdf"
+ ],
+ "6": [
+  "CBPB1_PIG_192_416_0/2pj6_A_rec.pdb",
+  "CBPB1_PIG_192_416_0/2pj6_A_rec_2pj7_235_lig_tt_docked_0.sdf"
+ ],
+ "7": [
+  "MMP3_HUMAN_101_270_0/1b8y_A_rec.pdb",
+  "MMP3_HUMAN_101_270_0/1b8y_A_rec_1bqo_n25_lig_tt_docked_0.sdf"
+ ],
+ "8": [
+  "RXRA_HUMAN_222_461_ligBind_0/5ec9_A_rec.pdb",
+  "RXRA_HUMAN_222_461_ligBind_0/5ec9_A_rec_5mku_j57_lig_tt_min_0.sdf"
+ ],
+ "9": [
+  "EPHB4_HUMAN_598_896_0/3zew_A_rec.pdb",
+  "EPHB4_HUMAN_598_896_0/3zew_A_rec_3zew_stu_lig_tt_min_0.sdf"
+ ],
+ "10": [
+  "ITK_HUMAN_353_620_0/3v5l_D_rec.pdb",
+  "ITK_HUMAN_353_620_0/3v5l_D_rec_4pqn_2w6_lig_tt_min_0.sdf"
+ ],
+ "11": [
+  "MET_HUMAN_1048_1351_0/3i5n_A_rec.pdb",
+  "MET_HUMAN_1048_1351_0/3i5n_A_rec_5eyd_5t1_lig_tt_docked_0.sdf"
+ ],
+ "12": [
+  "THBG_HUMAN_33_415_0/2xn5_A_rec.pdb",
+  "THBG_HUMAN_33_415_0/2xn5_A_rec_2xn5_fun_lig_tt_min_0.sdf"
+ ],
+ "13": [
+  "DHI1_HUMAN_22_291_0/2rbe_C_rec.pdb",
+  "DHI1_HUMAN_22_291_0/2rbe_C_rec_4k1l_sff_lig_tt_min_0.sdf"
+ ],
+ "14": [
+  "GSK3B_HUMAN_31_387_0/5k5n_A_rec.pdb",
+  "GSK3B_HUMAN_31_387_0/5k5n_A_rec_4ptc_2we_lig_tt_min_0.sdf"
+ ],
+ "15": [
+  "BRAF_HUMAN_439_724_0/3psb_A_rec.pdb",
+  "BRAF_HUMAN_439_724_0/3psb_A_rec_3psb_sm6_lig_tt_min_0.sdf"
+ ],
+ "16": [
+  "ACK1_HUMAN_113_392_0/1u54_B_rec.pdb",
+  "ACK1_HUMAN_113_392_0/1u54_B_rec_4ewh_t77_lig_tt_min_0.sdf"
+ ],
+ "17": [
+  "POL_HV1B1_501_599_0/4i8z_A_rec.pdb",
+  "POL_HV1B1_501_599_0/4i8z_A_rec_3o9d_k19_lig_tt_docked_1.sdf"
+ ],
+ "18": [
+  "HS90A_HUMAN_7_233_0/4xit_A_rec.pdb",
+  "HS90A_HUMAN_7_233_0/4xit_A_rec_5j82_6gv_lig_tt_min_0.sdf"
+ ],
+ "19": [
+  "ELAS_PSEAE_198_498_0/1u4g_A_rec.pdb",
+  "ELAS_PSEAE_198_498_0/1u4g_A_rec_1u4g_hpi_lig_tt_min_0.sdf"
+ ],
+ "20": [
+  "PTP_PORGI_37_732_0/2z3z_A_rec.pdb",
+  "PTP_PORGI_37_732_0/2z3z_A_rec_2eep_aio_lig_tt_min_0.sdf"
+ ],
+ "21": [
+  "VDR_HUMAN_119_426_0/1rjk_A_rec.pdb",
+  "VDR_HUMAN_119_426_0/1rjk_A_rec_1rjk_vdz_lig_tt_docked_0.sdf"
+ ],
+ "22": [
+  "BRAF_HUMAN_439_724_0/4g9c_A_rec.pdb",
+  "BRAF_HUMAN_439_724_0/4g9c_A_rec_6b8u_8en_lig_tt_min_0.sdf"
+ ],
+ "23": [
+  "PPIF_HUMAN_43_207_0/4j58_A_rec.pdb",
+  "PPIF_HUMAN_43_207_0/4j58_A_rec_4j5a_67z_lig_tt_min_0.sdf"
+ ],
+ "24": [
+  "RXRA_HUMAN_222_461_ligBind_0/1xls_B_rec.pdb",
+  "RXRA_HUMAN_222_461_ligBind_0/1xls_B_rec_1fm6_9cr_lig_tt_docked_0.sdf"
+ ],
+ "25": [
+  "PDE10_HUMAN_439_773_0/4wn1_A_rec.pdb",
+  "PDE10_HUMAN_439_773_0/4wn1_A_rec_4ys7_4gk_lig_tt_docked_2.sdf"
+ ],
+ "26": [
+  "TGFR1_HUMAN_199_503_0/4x0m_A_rec.pdb",
+  "TGFR1_HUMAN_199_503_0/4x0m_A_rec_4x2j_3wn_lig_tt_docked_0.sdf"
+ ],
+ "27": [
+  "POL_HV1B1_501_599_0/2qi4_A_rec.pdb",
+  "POL_HV1B1_501_599_0/2qi4_A_rec_3o9c_k20_lig_tt_docked_0.sdf"
+ ],
+ "28": [
+  "NGAL_HUMAN_15_198_0/3by0_C_rec.pdb",
+  "NGAL_HUMAN_15_198_0/3by0_C_rec_3k3l_dbs_lig_tt_docked_2.sdf"
+ ],
+ "29": [
+  "PDE10_HUMAN_439_773_0/4mse_A_rec.pdb",
+  "PDE10_HUMAN_439_773_0/4mse_A_rec_3wym_3k9_lig_tt_docked_5.sdf"
+ ],
+ "30": [
+  "MAP1_ECOLI_2_264_0/3d27_A_rec.pdb",
+  "MAP1_ECOLI_2_264_0/3d27_A_rec_1c24_mpj_lig_tt_min_0.sdf"
+ ],
+ "31": [
+  "CDK2_HUMAN_1_298_0/5iev_A_rec.pdb",
+  "CDK2_HUMAN_1_298_0/5iev_A_rec_2uzl_c94_lig_tt_min_0.sdf"
+ ],
+ "32": [
+  "VDR_HUMAN_119_426_0/3w0g_A_rec.pdb",
+  "VDR_HUMAN_119_426_0/3w0g_A_rec_2o4r_vd5_lig_tt_min_0.sdf"
+ ],
+ "33": [
+  "HSP7C_HUMAN_1_384_0/2qwm_A_rec.pdb",
+  "HSP7C_HUMAN_1_384_0/2qwm_A_rec_1ngj_anp_lig_tt_min_0.sdf"
+ ],
+ "34": [
+  "MMP13_HUMAN_104_271_0/1xur_A_rec.pdb",
+  "MMP13_HUMAN_104_271_0/1xur_A_rec_3kej_3ej_lig_tt_docked_0.sdf"
+ ],
+ "35": [
+  "AK1C3_HUMAN_1_323_0/4zfc_A_rec.pdb",
+  "AK1C3_HUMAN_1_323_0/4zfc_A_rec_1xf0_asd_lig_tt_min_0.sdf"
+ ],
+ "36": [
+  "MET_HUMAN_1048_1351_0/3ce3_A_rec.pdb",
+  "MET_HUMAN_1048_1351_0/3ce3_A_rec_3vw8_df6_lig_tt_docked_0.sdf"
+ ],
+ "37": [
+  "PPIA_HUMAN_1_165_0/4n1n_A_rec.pdb",
+  "PPIA_HUMAN_1_165_0/4n1n_A_rec_4n1o_lsa_lig_tt_min_0.sdf"
+ ],
+ "38": [
+  "MAPK2_HUMAN_42_364_0/3m42_A_rec.pdb",
+  "MAPK2_HUMAN_42_364_0/3m42_A_rec_3m42_hgf_lig_tt_min_0.sdf"
+ ],
+ "39": [
+  "GRIA2_HUMAN_410_796_0/4u1o_A_rec.pdb",
+  "GRIA2_HUMAN_410_796_0/4u1o_A_rec_3pd8_ha7_lig_tt_docked_6.sdf"
+ ],
+ "40": [
+  "KSYK_HUMAN_354_635_0/4wnm_A_rec.pdb",
+  "KSYK_HUMAN_354_635_0/4wnm_A_rec_5c26_50h_lig_tt_min_0.sdf"
+ ],
+ "41": [
+  "VDR_HUMAN_119_426_0/2ham_A_rec.pdb",
+  "VDR_HUMAN_119_426_0/2ham_A_rec_2ham_c33_lig_tt_min_0.sdf"
+ ],
+ "42": [
+  "HS90A_HUMAN_7_233_0/4bqj_A_rec.pdb",
+  "HS90A_HUMAN_7_233_0/4bqj_A_rec_2vci_2gj_lig_tt_min_0.sdf"
+ ],
+ "43": [
+  "POL_HV1B1_501_599_0/5ivr_A_rec.pdb",
+  "POL_HV1B1_501_599_0/5ivr_A_rec_4mc9_23l_lig_tt_docked_3.sdf"
+ ],
+ "44": [
+  "HS90A_HUMAN_7_233_0/1uyd_A_rec.pdb",
+  "HS90A_HUMAN_7_233_0/1uyd_A_rec_5t21_74e_lig_tt_min_0.sdf"
+ ],
+ "45": [
+  "DAPK1_HUMAN_1_289_0/3zxt_D_rec.pdb",
+  "DAPK1_HUMAN_1_289_0/3zxt_D_rec_4ypd_dkg_lig_tt_min_0.sdf"
+ ],
+ "46": [
+  "POL_HV1B1_501_599_0/2qi4_A_rec.pdb",
+  "POL_HV1B1_501_599_0/2qi4_A_rec_3sa7_55a_lig_tt_docked_1.sdf"
+ ],
+ "47": [
+  "DPOLB_HUMAN_142_335_0/4rt3_A_rec.pdb",
+  "DPOLB_HUMAN_142_335_0/4rt3_A_rec_4do9_gfh_lig_tt_docked_0.sdf"
+ ],
+ "48": [
+  "TTK_HUMAN_516_808_0/4c4e_A_rec.pdb",
+  "TTK_HUMAN_516_808_0/4c4e_A_rec_3gfw_7pe_lig_tt_docked_0.sdf"
+ ],
+ "49": [
+  "RADA_PYRFU_107_349_0/4b2l_A_rec.pdb",
+  "RADA_PYRFU_107_349_0/4b2l_A_rec_4b3d_5mi_lig_tt_min_0.sdf"
+ ],
+ "50": [
+  "PDE4B_HUMAN_324_663_0/1xmy_B_rec.pdb",
+  "PDE4B_HUMAN_324_663_0/1xmy_B_rec_1y2h_6de_lig_tt_min_0.sdf"
+ ],
+ "51": [
+  "PGK1_HUMAN_2_417_0/2wzd_A_rec.pdb",
+  "PGK1_HUMAN_2_417_0/2wzd_A_rec_2x15_x15_lig_tt_min_0.sdf"
+ ],
+ "52": [
+  "NTRK1_HUMAN_487_794_0/4pmm_A_rec.pdb",
+  "NTRK1_HUMAN_487_794_0/4pmm_A_rec_4pmm_31v_lig_tt_docked_0.sdf"
+ ]
+}

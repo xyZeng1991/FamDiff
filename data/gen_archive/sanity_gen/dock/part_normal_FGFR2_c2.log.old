@@ -1,0 +1,29 @@
+[seq normal/FGFR2 c2] box ctr=[21.55, 38.4, 18.25] size=[17.5, 20.9, 13.8]
+[seq normal/FGFR2 c2] total_mine=337 docked=24 todo=313 stuck_blacklist=0
+[seq normal/FGFR2 c2] box ctr=[21.55, 38.4, 18.25] size=[17.5, 20.9, 13.8]
+[seq normal/FGFR2 c2] total_mine=350 docked=31 todo=319 stuck_blacklist=0
+[seq normal/FGFR2 c2] 10/319 elapsed=181s rate=0.06/s
+[seq normal/FGFR2 c2] box ctr=[21.55, 38.4, 18.25] size=[17.5, 20.9, 13.8]
+[seq normal/FGFR2 c2] total_mine=350 docked=47 todo=303 stuck_blacklist=0
+[seq normal/FGFR2 c2] 10/303 elapsed=105s rate=0.10/s
+[seq normal/FGFR2 c2] 20/303 elapsed=165s rate=0.12/s
+[seq normal/FGFR2 c2] 30/303 elapsed=262s rate=0.11/s
+[seq normal/FGFR2 c2] box ctr=[21.55, 38.4, 18.25] size=[17.5, 20.9, 13.8]
+[seq normal/FGFR2 c2] total_mine=369 docked=79 todo=290 stuck_blacklist=0
+[seq normal/FGFR2 c2] 10/290 elapsed=92s rate=0.11/s
+[seq normal/FGFR2 c2] 20/290 elapsed=140s rate=0.14/s
+[seq normal/FGFR2 c2] 30/290 elapsed=263s rate=0.11/s
+[seq normal/FGFR2 c2] box ctr=[21.55, 38.4, 18.25] size=[17.5, 20.9, 13.8]
+[seq normal/FGFR2 c2] total_mine=379 docked=111 todo=268 stuck_blacklist=0
+[seq normal/FGFR2 c2] box ctr=[21.55, 38.4, 18.25] size=[17.5, 20.9, 13.8]
+[seq normal/FGFR2 c2] total_mine=379 docked=114 todo=265 stuck_blacklist=0
+[seq normal/FGFR2 c2] box ctr=[21.55, 38.4, 18.25] size=[17.5, 20.9, 13.8]
+[seq normal/FGFR2 c2] total_mine=396 docked=115 todo=281 stuck_blacklist=0
+[seq normal/FGFR2 c2] box ctr=[21.55, 38.4, 18.25] size=[17.5, 20.9, 13.8]
+[seq normal/FGFR2 c2] total_mine=413 docked=119 todo=294 stuck_blacklist=0
+[seq normal/FGFR2 c2] box ctr=[21.55, 38.4, 18.25] size=[17.5, 20.9, 13.8]
+[seq normal/FGFR2 c2] total_mine=413 docked=119 todo=294 stuck_blacklist=1
+[seq normal/FGFR2 c2] box ctr=[21.55, 38.4, 18.25] size=[17.5, 20.9, 13.8]
+[seq normal/FGFR2 c2] total_mine=432 docked=124 todo=308 stuck_blacklist=0
+[seq normal/FGFR2 c2] 10/308 elapsed=87s rate=0.11/s
+[seq normal/FGFR2 c2] 20/308 elapsed=342s rate=0.06/s

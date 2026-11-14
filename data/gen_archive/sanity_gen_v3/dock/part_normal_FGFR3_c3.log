@@ -1,0 +1,32 @@
+[seq normal/FGFR3 c3] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c3] total_mine=269 docked=0 todo=269 stuck_blacklist=0
+[seq normal/FGFR3 c3] 10/269 elapsed=232s rate=0.04/s
+[seq normal/FGFR3 c3] 20/269 elapsed=439s rate=0.05/s
+[seq normal/FGFR3 c3] 30/269 elapsed=588s rate=0.05/s
+[seq normal/FGFR3 c3] 40/269 elapsed=671s rate=0.06/s
+[seq normal/FGFR3 c3] 50/269 elapsed=765s rate=0.07/s
+[seq normal/FGFR3 c3] 60/269 elapsed=864s rate=0.07/s
+[seq normal/FGFR3 c3] 70/269 elapsed=1217s rate=0.06/s
+[seq normal/FGFR3 c3] 80/269 elapsed=1467s rate=0.05/s
+[seq normal/FGFR3 c3] 90/269 elapsed=1583s rate=0.06/s
+[seq normal/FGFR3 c3] 100/269 elapsed=1783s rate=0.06/s
+[seq normal/FGFR3 c3] 110/269 elapsed=1954s rate=0.06/s
+[seq normal/FGFR3 c3] 120/269 elapsed=2054s rate=0.06/s
+[seq normal/FGFR3 c3] 130/269 elapsed=2105s rate=0.06/s
+[seq normal/FGFR3 c3] 140/269 elapsed=2198s rate=0.06/s
+[seq normal/FGFR3 c3] 150/269 elapsed=2503s rate=0.06/s
+[seq normal/FGFR3 c3] 160/269 elapsed=2776s rate=0.06/s
+[seq normal/FGFR3 c3] 170/269 elapsed=2941s rate=0.06/s
+[seq normal/FGFR3 c3] 180/269 elapsed=3114s rate=0.06/s
+[seq normal/FGFR3 c3] 190/269 elapsed=3319s rate=0.06/s
+[seq normal/FGFR3 c3] 200/269 elapsed=3411s rate=0.06/s
+[seq normal/FGFR3 c3] 210/269 elapsed=3481s rate=0.06/s
+[seq normal/FGFR3 c3] 220/269 elapsed=3657s rate=0.06/s
+[seq normal/FGFR3 c3] 230/269 elapsed=3792s rate=0.06/s
+[seq normal/FGFR3 c3] 240/269 elapsed=3912s rate=0.06/s
+[seq normal/FGFR3 c3] 250/269 elapsed=4030s rate=0.06/s
+[seq normal/FGFR3 c3] 260/269 elapsed=4228s rate=0.06/s
+[seq normal/FGFR3 c3] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR3 c3] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+[seq normal/FGFR3 c3] total_mine=269 docked=269 todo=0 stuck_blacklist=0
+=== SEQ_DONE normal/FGFR3 c3 ===

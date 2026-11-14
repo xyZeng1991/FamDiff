@@ -1,0 +1,16 @@
+ligand,receptor,dock_e,score,minimize
+lirafugratinib,FGFR4,-7.870,-7.870,-7.842
+futibatinib,FGFR4,-7.481,-7.481,-7.447
+pemigatinib,FGFR4,-7.446,-7.447,-7.349
+erdafitinib,FGFR4,-7.164,-7.166,-7.124
+infigratinib,FGFR4,-6.764,-6.763,-6.741
+AZD4547,FGFR4,-7.342,-7.343,-7.322
+rogaratinib,FGFR4,-7.163,-7.162,-7.155
+dovitinib,FGFR4,-8.104,-8.104,-8.024
+fisogatinib,FGFR4,-6.990,-6.991,-6.991
+ponatinib,FGFR4,-8.029,-8.029,-8.008
+LY2874455,FGFR4,-7.819,-7.818,-7.723
+Debio 1347,FGFR4,-7.916,-7.917,-7.827
+ASP5878,FGFR4,-6.386,-6.386,-6.354
+H3B-6527,FGFR4,-7.049,-7.047,-7.044
+PD173074,FGFR4,-7.022,-7.020,-6.986

@@ -1,0 +1,299 @@
+{
+ "n_pockets": 32,
+ "n_records": 1573,
+ "n_sanitized": 1573,
+ "n_sanitize_fail": 0,
+ "centroid_offset_max_a": 4.6,
+ "min_prot_lig_dist_a": 1.05,
+ "pockets": [
+  {
+   "pocket_idx": 0,
+   "source_pdb": "2pvf",
+   "subset_pos": 2636,
+   "n_records": 49,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 2.58,
+   "min_prot_lig_dist_a": 2.2
+  },
+  {
+   "pocket_idx": 1,
+   "source_pdb": "5eg3",
+   "subset_pos": 2639,
+   "n_records": 50,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 3.29,
+   "min_prot_lig_dist_a": 2.38
+  },
+  {
+   "pocket_idx": 2,
+   "source_pdb": "5ugl",
+   "subset_pos": 2640,
+   "n_records": 50,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 2.67,
+   "min_prot_lig_dist_a": 2.37
+  },
+  {
+   "pocket_idx": 3,
+   "source_pdb": "5ui0",
+   "subset_pos": 2641,
+   "n_records": 50,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 3.33,
+   "min_prot_lig_dist_a": 2.52
+  },
+  {
+   "pocket_idx": 4,
+   "source_pdb": "4j99",
+   "subset_pos": 2643,
+   "n_records": 50,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 2.95,
+   "min_prot_lig_dist_a": 2.48
+  },
+  {
+   "pocket_idx": 5,
+   "source_pdb": "4j96",
+   "subset_pos": 2651,
+   "n_records": 49,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 3.58,
+   "min_prot_lig_dist_a": 1.98
+  },
+  {
+   "pocket_idx": 6,
+   "source_pdb": "5ugx",
+   "subset_pos": 2653,
+   "n_records": 50,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 2.45,
+   "min_prot_lig_dist_a": 2.34
+  },
+  {
+   "pocket_idx": 7,
+   "source_pdb": "2pwl",
+   "subset_pos": 2654,
+   "n_records": 49,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 2.56,
+   "min_prot_lig_dist_a": 2.5
+  },
+  {
+   "pocket_idx": 8,
+   "source_pdb": "3ri1",
+   "subset_pos": 2658,
+   "n_records": 50,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 3.21,
+   "min_prot_lig_dist_a": 2.37
+  },
+  {
+   "pocket_idx": 9,
+   "source_pdb": "2q0b",
+   "subset_pos": 2662,
+   "n_records": 48,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 3.36,
+   "min_prot_lig_dist_a": 1.6
+  },
+  {
+   "pocket_idx": 10,
+   "source_pdb": "1oec",
+   "subset_pos": 2663,
+   "n_records": 50,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 4.6,
+   "min_prot_lig_dist_a": 2.06
+  },
+  {
+   "pocket_idx": 11,
+   "source_pdb": "2pz5",
+   "subset_pos": 2673,
+   "n_records": 49,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 3.18,
+   "min_prot_lig_dist_a": 2.42
+  },
+  {
+   "pocket_idx": 12,
+   "source_pdb": "4j97",
+   "subset_pos": 2674,
+   "n_records": 50,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 3.02,
+   "min_prot_lig_dist_a": 1.78
+  },
+  {
+   "pocket_idx": 13,
+   "source_pdb": "2psq",
+   "subset_pos": 2712,
+   "n_records": 50,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 4.08,
+   "min_prot_lig_dist_a": 2.62
+  },
+  {
+   "pocket_idx": 14,
+   "source_pdb": "3b2t",
+   "subset_pos": 2728,
+   "n_records": 48,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 2.73,
+   "min_prot_lig_dist_a": 2.41
+  },
+  {
+   "pocket_idx": 15,
+   "source_pdb": "2py3",
+   "subset_pos": 2894,
+   "n_records": 49,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 3.9,
+   "min_prot_lig_dist_a": 2.18
+  },
+  {
+   "pocket_idx": 16,
+   "source_pdb": "5ui0",
+   "subset_pos": 2652,
+   "n_records": 50,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 2.82,
+   "min_prot_lig_dist_a": 2.32
+  },
+  {
+   "pocket_idx": 17,
+   "source_pdb": "5ugl",
+   "subset_pos": 2655,
+   "n_records": 50,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 4.07,
+   "min_prot_lig_dist_a": 1.05
+  },
+  {
+   "pocket_idx": 18,
+   "source_pdb": "5eg3",
+   "subset_pos": 2656,
+   "n_records": 45,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 2.54,
+   "min_prot_lig_dist_a": 2.46
+  },
+  {
+   "pocket_idx": 19,
+   "source_pdb": "5ugx",
+   "subset_pos": 2657,
+   "n_records": 50,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 2.46,
+   "min_prot_lig_dist_a": 2.32
+  },
+  {
+   "pocket_idx": 20,
+   "source_pdb": "4j99",
+   "subset_pos": 2659,
+   "n_records": 50,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 3.8,
+   "min_prot_lig_dist_a": 2.47
+  },
+  {
+   "pocket_idx": 21,
+   "source_pdb": "5ugl",
+   "subset_pos": 2660,
+   "n_records": 49,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 2.79,
+   "min_prot_lig_dist_a": 2.13
+  },
+  {
+   "pocket_idx": 22,
+   "source_pdb": "2pvf",
+   "subset_pos": 2661,
+   "n_records": 46,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 2.74,
+   "min_prot_lig_dist_a": 2.37
+  },
+  {
+   "pocket_idx": 23,
+   "source_pdb": "5ui0",
+   "subset_pos": 2664,
+   "n_records": 50,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 3.88,
+   "min_prot_lig_dist_a": 2.02
+  },
+  {
+   "pocket_idx": 24,
+   "source_pdb": "5ugl",
+   "subset_pos": 2665,
+   "n_records": 50,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 2.67,
+   "min_prot_lig_dist_a": 2.34
+  },
+  {
+   "pocket_idx": 25,
+   "source_pdb": "5eg3",
+   "subset_pos": 2666,
+   "n_records": 49,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 2.6,
+   "min_prot_lig_dist_a": 1.82
+  },
+  {
+   "pocket_idx": 26,
+   "source_pdb": "5ugl",
+   "subset_pos": 2667,
+   "n_records": 50,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 2.28,
+   "min_prot_lig_dist_a": 2.32
+  },
+  {
+   "pocket_idx": 27,
+   "source_pdb": "5ugl",
+   "subset_pos": 2668,
+   "n_records": 47,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 2.84,
+   "min_prot_lig_dist_a": 1.56
+  },
+  {
+   "pocket_idx": 28,
+   "source_pdb": "2q0b",
+   "subset_pos": 2669,
+   "n_records": 50,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 2.86,
+   "min_prot_lig_dist_a": 2.37
+  },
+  {
+   "pocket_idx": 29,
+   "source_pdb": "2q0b",
+   "subset_pos": 2675,
+   "n_records": 50,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 4.16,
+   "min_prot_lig_dist_a": 1.95
+  },
+  {
+   "pocket_idx": 30,
+   "source_pdb": "5ugx",
+   "subset_pos": 2676,
+   "n_records": 48,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 2.56,
+   "min_prot_lig_dist_a": 2.05
+  },
+  {
+   "pocket_idx": 31,
+   "source_pdb": "5ugl",
+   "subset_pos": 2677,
+   "n_records": 48,
+   "n_sanitize_fail": 0,
+   "centroid_offset_max_a": 2.59,
+   "min_prot_lig_dist_a": 2.13
+  }
+ ],
+ "verdict": "PASS"
+}

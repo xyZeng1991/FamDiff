@@ -1,0 +1,53 @@
+[shard normal/FGFR1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[shard normal/FGFR1] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard normal/FGFR1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[shard normal/FGFR1] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard normal/FGFR1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[shard normal/FGFR1] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard normal/FGFR1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[shard normal/FGFR1] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard normal/FGFR1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[shard normal/FGFR1] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard normal/FGFR1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[shard normal/FGFR1] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard normal/FGFR1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[shard normal/FGFR1] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard normal/FGFR1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[shard normal/FGFR1] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard normal/FGFR1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[shard normal/FGFR1] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard normal/FGFR1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[shard normal/FGFR1] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard normal/FGFR1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[shard normal/FGFR1] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard normal/FGFR1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[shard normal/FGFR1] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard normal/FGFR1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[shard normal/FGFR1] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard normal/FGFR1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[shard normal/FGFR1] total=0 already_docked=0 todo=0 unreadable_sdf_records=0
+=== NOTHING_TO_DO ===
+[shard normal/FGFR1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[shard normal/FGFR1] total=50 already_docked=0 todo=50 unreadable_sdf_records=0
+[shard normal/FGFR1] 20/50 elapsed=183s rate=0.11/s eta=275s
+[shard normal/FGFR1] 40/50 elapsed=359s rate=0.11/s eta=90s
+[shard normal/FGFR1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[shard normal/FGFR1] total=593 already_docked=46 todo=547 unreadable_sdf_records=0
+[shard normal/FGFR1] watchdog: no result for 1500s (5/6 in slice), restarting pool
+[shard normal/FGFR1] 20/547 elapsed=1772s rate=0.01/s restarts=1
+[shard normal/FGFR1] watchdog: no result for 1500s (4/6 in slice), restarting pool
+/dev/shm/envs/dock/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 18 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

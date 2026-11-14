@@ -1,0 +1,2070 @@
+{
+  "meta": {
+    "generated_at": "2026-09-22 12:03:59",
+    "runtime_seconds": 858.1,
+    "versions": {
+      "python": "3.12.3",
+      "numpy": "2.4.6",
+      "scikit-learn": "1.9.1",
+      "matplotlib": "3.11.2"
+    },
+    "config_path": "data/G5/probe/config.json",
+    "config_sha256": "b6043abb2247d4dfd5e4a36ca80dde86d7207d925b4880d09f48228ffd507739",
+    "data_dir": "data/g5",
+    "resolved_paths": {
+      "vectors": "data/g5/vectors/vectors_main.npy",
+      "sidecar": "data/g5/vectors/sidecar.csv",
+      "descriptors": "data/g5/vectors/descriptors.csv",
+      "split_dir": "data/g5/anno",
+      "anno_csv": "data/g5/anno/anno_master.csv"
+    },
+    "sidecar_annotation": {
+      "annotation_injected": true,
+      "annotation_from": "data/g5/anno/anno_master.csv",
+      "injected_cols": [
+        "cluster_id",
+        "family_label",
+        "uniprot"
+      ],
+      "remaining_empty_labels": {
+        "uniprot": 280,
+        "family_label": 835,
+        "cluster_id": 870
+      }
+    },
+    "input_files": {
+      "vectors.npy": {
+        "path": "data/g5/vectors/vectors_main.npy",
+        "sha256": "db2814543ba96b5d7f67312f56e640aae0b5480638be8cd571b58508af10a9ef",
+        "bytes": 170496128
+      },
+      "sidecar": {
+        "path": "data/g5/vectors/sidecar.csv",
+        "sha256": "6380fed1df224787ef711b74ec85dda014a4d3beeab8783eb6648e21d14a6c5c",
+        "bytes": 15689805
+      },
+      "descriptors.csv": {
+        "path": "data/g5/vectors/descriptors.csv",
+        "sha256": "20e3a9bf531125aacdcaffc91ffd1b8079f82bfb084d5a9d49885cee29e860b8",
+        "bytes": 7299842
+      },
+      "split_20260921.csv": {
+        "path": "data/g5/anno/split_20260921.csv",
+        "sha256": "c221d9682065330c7e2fd5b4aeffeb57c5043440fbdbbfaa7d21e734f302b2d9",
+        "bytes": 17923862
+      },
+      "split_20260922.csv": {
+        "path": "data/g5/anno/split_20260922.csv",
+        "sha256": "2ec275f679e364aa0be5e9402ab6ae44cb12b1462ed70a9fa663865cd57f9697",
+        "bytes": 17926701
+      },
+      "split_20260923.csv": {
+        "path": "data/g5/anno/split_20260923.csv",
+        "sha256": "e570db445a925e36caab11eccd616b03126811b844a29f55a6bdf5ec2b2e9187",
+        "bytes": 17929343
+      },
+      "t2_labels.csv": {
+        "path": "data/g5/anno/t2_labels.csv",
+        "sha256": "6e5871bdc404a0dc5ff2195831fff2de451c0fe01d5bd89af2028e3bbc517df2",
+        "bytes": 22058173
+      },
+      "vectors_t4.npy": {
+        "path": "data/g5/vectors/vectors_t4.npy",
+        "sha256": "a3fce20765d0de4d6b2068cee911260c76c66c13e5dcb517da60f2de80b23bf5",
+        "bytes": 170496128
+      },
+      "anno_master.csv": {
+        "path": "data/g5/anno/anno_master.csv",
+        "sha256": "3d3d2297d1cd65305f1cdd4f6125dbd055e1a9d153420c4d145802327e799324",
+        "bytes": 23693020
+      }
+    },
+    "seeds": [
+      20260921,
+      20260922,
+      20260923
+    ],
+    "B": 10000,
+    "tasks_run": [
+      "T1p",
+      "T2pb",
+      "T3pb",
+      "T4"
+    ],
+    "models_run": [
+      "logistic",
+      "mlp"
+    ],
+    "caliber_notes": [
+      "balanced accuracy = macro recall, 仅计 test 侧有支持的类(bootstrap 重采样丢类时同样剔除)",
+      "95%CI = cluster 级 bootstrap(B=10000, test cluster 有放回, percentile)",
+      "Δ CI 口径: T1p/T2pb 各自 test 集独立 bootstrap, 非配对(冻结文档 §D3)",
+      "3 种子 CI 汇总口径: CI 端点取 3 种子均值, 同时报告 min/max 包络(results.json)",
+      "MLP weight_decay=L2 并入梯度(torch optim.Adam 语义); MLP 无类权重(规格未规定, 实现层注记)",
+      "bootstrap 随机性: 每个读数的种子由 (split种子,任务,模型,用途) 确定性派生, 完全可复现",
+      "D4 触发: 任一种子某 FGFR 亚型 test 口袋支持 < 10 即对该任务跑 1v1 补充(门槛不变)",
+      "T2'' 门槛=修订6 R6-2(第二轮定稿裁定, 先于真实运行预注册): 盲区 CI上界<0.55 / 可分 CI下界>0.65, 随机水位 0.5; 标签表 t2_labels.csv 中 EXCLUDED 实例按冻结口径排除"
+    ]
+  },
+  "exclusions": {
+    "T1p": {
+      "20260921": {
+        "pockets_not_in_split": 870,
+        "ambiguous_or_unmapped": 654,
+        "fgfr_structurally_excluded_R5_4": 654
+      },
+      "20260922": {
+        "pockets_not_in_split": 870,
+        "ambiguous_or_unmapped": 654,
+        "fgfr_structurally_excluded_R5_4": 654
+      },
+      "20260923": {
+        "pockets_not_in_split": 870,
+        "ambiguous_or_unmapped": 654,
+        "fgfr_structurally_excluded_R5_4": 654
+      }
+    },
+    "T2pb": {
+      "20260921": {
+        "pockets_not_in_split": 870,
+        "t2_excluded_not_in_two_sets_R6_1": 137969
+      },
+      "20260922": {
+        "pockets_not_in_split": 870,
+        "t2_excluded_not_in_two_sets_R6_1": 137969
+      },
+      "20260923": {
+        "pockets_not_in_split": 870,
+        "t2_excluded_not_in_two_sets_R6_1": 137969
+      }
+    },
+    "T3pb": {
+      "20260921": {
+        "pockets_not_in_split": 870,
+        "t2_excluded_not_in_two_sets_R6_1": 137969
+      },
+      "20260922": {
+        "pockets_not_in_split": 870,
+        "t2_excluded_not_in_two_sets_R6_1": 137969
+      },
+      "20260923": {
+        "pockets_not_in_split": 870,
+        "t2_excluded_not_in_two_sets_R6_1": 137969
+      }
+    },
+    "T4": {
+      "20260921": {
+        "pockets_not_in_split": 870,
+        "ambiguous_or_unmapped": 654,
+        "fgfr_structurally_excluded_R5_4": 654
+      },
+      "20260922": {
+        "pockets_not_in_split": 870,
+        "ambiguous_or_unmapped": 654,
+        "fgfr_structurally_excluded_R5_4": 654
+      },
+      "20260923": {
+        "pockets_not_in_split": 870,
+        "ambiguous_or_unmapped": 654,
+        "fgfr_structurally_excluded_R5_4": 654
+      }
+    }
+  },
+  "supports": {
+    "T1p": {
+      "20260921": {
+        "train": {
+          "total": {
+            "pockets": 131586,
+            "clusters": 1201,
+            "uniprots": 2038
+          },
+          "per_class": {
+            "other_rtk": {
+              "pockets": 1930,
+              "clusters": 11,
+              "uniprots": 25
+            },
+            "non_rtk_kinase": {
+              "pockets": 20958,
+              "clusters": 96,
+              "uniprots": 173
+            },
+            "non_kinase": {
+              "pockets": 108698,
+              "clusters": 1094,
+              "uniprots": 1840
+            }
+          }
+        },
+        "test": {
+          "total": {
+            "pockets": 33390,
+            "clusters": 300,
+            "uniprots": 528
+          },
+          "per_class": {
+            "other_rtk": {
+              "pockets": 1029,
+              "clusters": 3,
+              "uniprots": 8
+            },
+            "non_rtk_kinase": {
+              "pockets": 3090,
+              "clusters": 24,
+              "uniprots": 43
+            },
+            "non_kinase": {
+              "pockets": 29271,
+              "clusters": 274,
+              "uniprots": 477
+            }
+          }
+        }
+      },
+      "20260922": {
+        "train": {
+          "total": {
+            "pockets": 134425,
+            "clusters": 1201,
+            "uniprots": 2006
+          },
+          "per_class": {
+            "other_rtk": {
+              "pockets": 2526,
+              "clusters": 11,
+              "uniprots": 27
+            },
+            "non_rtk_kinase": {
+              "pockets": 21320,
+              "clusters": 96,
+              "uniprots": 164
+            },
+            "non_kinase": {
+              "pockets": 110579,
+              "clusters": 1095,
+              "uniprots": 1815
+            }
+          }
+        },
+        "test": {
+          "total": {
+            "pockets": 30551,
+            "clusters": 300,
+            "uniprots": 560
+          },
+          "per_class": {
+            "other_rtk": {
+              "pockets": 433,
+              "clusters": 3,
+              "uniprots": 6
+            },
+            "non_rtk_kinase": {
+              "pockets": 2728,
+              "clusters": 24,
+              "uniprots": 52
+            },
+            "non_kinase": {
+              "pockets": 27390,
+              "clusters": 273,
+              "uniprots": 502
+            }
+          }
+        }
+      },
+      "20260923": {
+        "train": {
+          "total": {
+            "pockets": 137067,
+            "clusters": 1201,
+            "uniprots": 2093
+          },
+          "per_class": {
+            "other_rtk": {
+              "pockets": 2044,
+              "clusters": 11,
+              "uniprots": 27
+            },
+            "non_rtk_kinase": {
+              "pockets": 19040,
+              "clusters": 96,
+              "uniprots": 177
+            },
+            "non_kinase": {
+              "pockets": 115983,
+              "clusters": 1095,
+              "uniprots": 1889
+            }
+          }
+        },
+        "test": {
+          "total": {
+            "pockets": 27909,
+            "clusters": 300,
+            "uniprots": 473
+          },
+          "per_class": {
+            "other_rtk": {
+              "pockets": 915,
+              "clusters": 3,
+              "uniprots": 6
+            },
+            "non_rtk_kinase": {
+              "pockets": 5008,
+              "clusters": 24,
+              "uniprots": 39
+            },
+            "non_kinase": {
+              "pockets": 21986,
+              "clusters": 273,
+              "uniprots": 428
+            }
+          }
+        }
+      }
+    },
+    "T2pb": {
+      "20260921": {
+        "train": {
+          "total": {
+            "pockets": 23542,
+            "clusters": 108,
+            "uniprots": 201
+          },
+          "per_class": {
+            "TK": {
+              "pockets": 7183,
+              "clusters": 29,
+              "uniprots": 68
+            },
+            "ST_KINASE": {
+              "pockets": 16359,
+              "clusters": 80,
+              "uniprots": 133
+            }
+          }
+        },
+        "test": {
+          "total": {
+            "pockets": 4119,
+            "clusters": 27,
+            "uniprots": 51
+          },
+          "per_class": {
+            "TK": {
+              "pockets": 1736,
+              "clusters": 9,
+              "uniprots": 16
+            },
+            "ST_KINASE": {
+              "pockets": 2383,
+              "clusters": 18,
+              "uniprots": 35
+            }
+          }
+        }
+      },
+      "20260922": {
+        "train": {
+          "total": {
+            "pockets": 24500,
+            "clusters": 108,
+            "uniprots": 194
+          },
+          "per_class": {
+            "TK": {
+              "pockets": 7007,
+              "clusters": 29,
+              "uniprots": 56
+            },
+            "ST_KINASE": {
+              "pockets": 17493,
+              "clusters": 79,
+              "uniprots": 138
+            }
+          }
+        },
+        "test": {
+          "total": {
+            "pockets": 3161,
+            "clusters": 27,
+            "uniprots": 58
+          },
+          "per_class": {
+            "TK": {
+              "pockets": 1912,
+              "clusters": 9,
+              "uniprots": 28
+            },
+            "ST_KINASE": {
+              "pockets": 1249,
+              "clusters": 19,
+              "uniprots": 30
+            }
+          }
+        }
+      },
+      "20260923": {
+        "train": {
+          "total": {
+            "pockets": 21738,
+            "clusters": 108,
+            "uniprots": 207
+          },
+          "per_class": {
+            "TK": {
+              "pockets": 6577,
+              "clusters": 30,
+              "uniprots": 70
+            },
+            "ST_KINASE": {
+              "pockets": 15161,
+              "clusters": 78,
+              "uniprots": 137
+            }
+          }
+        },
+        "test": {
+          "total": {
+            "pockets": 5923,
+            "clusters": 27,
+            "uniprots": 45
+          },
+          "per_class": {
+            "TK": {
+              "pockets": 2342,
+              "clusters": 8,
+              "uniprots": 14
+            },
+            "ST_KINASE": {
+              "pockets": 3581,
+              "clusters": 20,
+              "uniprots": 31
+            }
+          }
+        }
+      }
+    },
+    "T3pb": {
+      "20260921": {
+        "train": {
+          "total": {
+            "pockets": 23542,
+            "clusters": 108,
+            "uniprots": 201
+          },
+          "per_class": {
+            "TK": {
+              "pockets": 7183,
+              "clusters": 29,
+              "uniprots": 68
+            },
+            "ST_KINASE": {
+              "pockets": 16359,
+              "clusters": 80,
+              "uniprots": 133
+            }
+          }
+        },
+        "test": {
+          "total": {
+            "pockets": 4119,
+            "clusters": 27,
+            "uniprots": 51
+          },
+          "per_class": {
+            "TK": {
+              "pockets": 1736,
+              "clusters": 9,
+              "uniprots": 16
+            },
+            "ST_KINASE": {
+              "pockets": 2383,
+              "clusters": 18,
+              "uniprots": 35
+            }
+          }
+        }
+      },
+      "20260922": {
+        "train": {
+          "total": {
+            "pockets": 24500,
+            "clusters": 108,
+            "uniprots": 194
+          },
+          "per_class": {
+            "TK": {
+              "pockets": 7007,
+              "clusters": 29,
+              "uniprots": 56
+            },
+            "ST_KINASE": {
+              "pockets": 17493,
+              "clusters": 79,
+              "uniprots": 138
+            }
+          }
+        },
+        "test": {
+          "total": {
+            "pockets": 3161,
+            "clusters": 27,
+            "uniprots": 58
+          },
+          "per_class": {
+            "TK": {
+              "pockets": 1912,
+              "clusters": 9,
+              "uniprots": 28
+            },
+            "ST_KINASE": {
+              "pockets": 1249,
+              "clusters": 19,
+              "uniprots": 30
+            }
+          }
+        }
+      },
+      "20260923": {
+        "train": {
+          "total": {
+            "pockets": 21738,
+            "clusters": 108,
+            "uniprots": 207
+          },
+          "per_class": {
+            "TK": {
+              "pockets": 6577,
+              "clusters": 30,
+              "uniprots": 70
+            },
+            "ST_KINASE": {
+              "pockets": 15161,
+              "clusters": 78,
+              "uniprots": 137
+            }
+          }
+        },
+        "test": {
+          "total": {
+            "pockets": 5923,
+            "clusters": 27,
+            "uniprots": 45
+          },
+          "per_class": {
+            "TK": {
+              "pockets": 2342,
+              "clusters": 8,
+              "uniprots": 14
+            },
+            "ST_KINASE": {
+              "pockets": 3581,
+              "clusters": 20,
+              "uniprots": 31
+            }
+          }
+        }
+      }
+    },
+    "T4": {
+      "20260921": {
+        "train": {
+          "total": {
+            "pockets": 131586,
+            "clusters": 1201,
+            "uniprots": 2038
+          },
+          "per_class": {
+            "other_rtk": {
+              "pockets": 1930,
+              "clusters": 11,
+              "uniprots": 25
+            },
+            "non_rtk_kinase": {
+              "pockets": 20958,
+              "clusters": 96,
+              "uniprots": 173
+            },
+            "non_kinase": {
+              "pockets": 108698,
+              "clusters": 1094,
+              "uniprots": 1840
+            }
+          }
+        },
+        "test": {
+          "total": {
+            "pockets": 33390,
+            "clusters": 300,
+            "uniprots": 528
+          },
+          "per_class": {
+            "other_rtk": {
+              "pockets": 1029,
+              "clusters": 3,
+              "uniprots": 8
+            },
+            "non_rtk_kinase": {
+              "pockets": 3090,
+              "clusters": 24,
+              "uniprots": 43
+            },
+            "non_kinase": {
+              "pockets": 29271,
+              "clusters": 274,
+              "uniprots": 477
+            }
+          }
+        }
+      },
+      "20260922": {
+        "train": {
+          "total": {
+            "pockets": 134425,
+            "clusters": 1201,
+            "uniprots": 2006
+          },
+          "per_class": {
+            "other_rtk": {
+              "pockets": 2526,
+              "clusters": 11,
+              "uniprots": 27
+            },
+            "non_rtk_kinase": {
+              "pockets": 21320,
+              "clusters": 96,
+              "uniprots": 164
+            },
+            "non_kinase": {
+              "pockets": 110579,
+              "clusters": 1095,
+              "uniprots": 1815
+            }
+          }
+        },
+        "test": {
+          "total": {
+            "pockets": 30551,
+            "clusters": 300,
+            "uniprots": 560
+          },
+          "per_class": {
+            "other_rtk": {
+              "pockets": 433,
+              "clusters": 3,
+              "uniprots": 6
+            },
+            "non_rtk_kinase": {
+              "pockets": 2728,
+              "clusters": 24,
+              "uniprots": 52
+            },
+            "non_kinase": {
+              "pockets": 27390,
+              "clusters": 273,
+              "uniprots": 502
+            }
+          }
+        }
+      },
+      "20260923": {
+        "train": {
+          "total": {
+            "pockets": 137067,
+            "clusters": 1201,
+            "uniprots": 2093
+          },
+          "per_class": {
+            "other_rtk": {
+              "pockets": 2044,
+              "clusters": 11,
+              "uniprots": 27
+            },
+            "non_rtk_kinase": {
+              "pockets": 19040,
+              "clusters": 96,
+              "uniprots": 177
+            },
+            "non_kinase": {
+              "pockets": 115983,
+              "clusters": 1095,
+              "uniprots": 1889
+            }
+          }
+        },
+        "test": {
+          "total": {
+            "pockets": 27909,
+            "clusters": 300,
+            "uniprots": 473
+          },
+          "per_class": {
+            "other_rtk": {
+              "pockets": 915,
+              "clusters": 3,
+              "uniprots": 6
+            },
+            "non_rtk_kinase": {
+              "pockets": 5008,
+              "clusters": 24,
+              "uniprots": 39
+            },
+            "non_kinase": {
+              "pockets": 21986,
+              "clusters": 273,
+              "uniprots": 428
+            }
+          }
+        }
+      }
+    }
+  },
+  "min_test_support_pockets": {
+    "T1p": 433,
+    "T2pb": 1249,
+    "T3pb": 1249,
+    "T4": 433
+  },
+  "tasks": {
+    "T1p": {
+      "logistic": {
+        "acc_mean": 0.7549800584510536,
+        "acc_std": 0.033957686076092605,
+        "ci_low_mean": 0.6543924579985466,
+        "ci_high_mean": 0.9353937779676113,
+        "ci_low_min": 0.6079174202147012,
+        "ci_high_max": 0.9474460239416005,
+        "n_seeds": 3,
+        "per_seed": [
+          {
+            "task": "T1p",
+            "model": "logistic",
+            "seed": 20260921,
+            "labels": [
+              "other_rtk",
+              "non_rtk_kinase",
+              "non_kinase"
+            ],
+            "n_train_pockets": 131586,
+            "n_test_pockets": 33390,
+            "n_test_clusters": 300,
+            "n_test_uniprots": 528,
+            "acc": 0.747203057681896,
+            "ci_low": 0.7074433922749833,
+            "ci_high": 0.9398114342049362,
+            "recalls_test": {
+              "other_rtk": 0.35374149659863946,
+              "non_rtk_kinase": 0.9074433656957929,
+              "non_kinase": 0.9804243107512555
+            },
+            "confusion_test": [
+              [
+                364,
+                305,
+                360
+              ],
+              [
+                252,
+                2804,
+                34
+              ],
+              [
+                61,
+                512,
+                28698
+              ]
+            ],
+            "fit_seconds": 18.868
+          },
+          {
+            "task": "T1p",
+            "model": "logistic",
+            "seed": 20260922,
+            "labels": [
+              "other_rtk",
+              "non_rtk_kinase",
+              "non_kinase"
+            ],
+            "n_train_pockets": 134425,
+            "n_test_pockets": 30551,
+            "n_test_clusters": 300,
+            "n_test_uniprots": 560,
+            "acc": 0.7178280257038484,
+            "ci_low": 0.6079174202147012,
+            "ci_high": 0.918923875756297,
+            "recalls_test": {
+              "other_rtk": 0.4110854503464203,
+              "non_rtk_kinase": 0.7936217008797654,
+              "non_kinase": 0.9487769258853597
+            },
+            "confusion_test": [
+              [
+                178,
+                255,
+                0
+              ],
+              [
+                343,
+                2165,
+                220
+              ],
+              [
+                229,
+                1174,
+                25987
+              ]
+            ],
+            "fit_seconds": 19.225
+          },
+          {
+            "task": "T1p",
+            "model": "logistic",
+            "seed": 20260923,
+            "labels": [
+              "other_rtk",
+              "non_rtk_kinase",
+              "non_kinase"
+            ],
+            "n_train_pockets": 137067,
+            "n_test_pockets": 27909,
+            "n_test_clusters": 300,
+            "n_test_uniprots": 473,
+            "acc": 0.7999090919674167,
+            "ci_low": 0.6478165615059553,
+            "ci_high": 0.9474460239416005,
+            "recalls_test": {
+              "other_rtk": 0.5060109289617486,
+              "non_rtk_kinase": 0.9177316293929713,
+              "non_kinase": 0.9759847175475302
+            },
+            "confusion_test": [
+              [
+                463,
+                450,
+                2
+              ],
+              [
+                309,
+                4596,
+                103
+              ],
+              [
+                192,
+                336,
+                21458
+              ]
+            ],
+            "fit_seconds": 25.312
+          }
+        ],
+        "confusion_avg": {
+          "counts_mean": [
+            [
+              335.0,
+              336.6666666666667,
+              120.66666666666667
+            ],
+            [
+              301.3333333333333,
+              3188.3333333333335,
+              119.0
+            ],
+            [
+              160.66666666666666,
+              674.0,
+              25381.0
+            ]
+          ],
+          "rownormalized_mean": [
+            [
+              0.4228018510727808,
+              0.4249053428691628,
+              0.15229280605805637
+            ],
+            [
+              0.08350267873637537,
+              0.8835211527803436,
+              0.032976168483280985
+            ],
+            [
+              0.006128650806769488,
+              0.02570981728482968,
+              0.9681615319084008
+            ]
+          ]
+        }
+      },
+      "mlp": {
+        "acc_mean": 0.7284521435392483,
+        "acc_std": 0.08214816856634968,
+        "ci_low_mean": 0.632643985028448,
+        "ci_high_mean": 0.9491454862481206,
+        "ci_low_min": 0.5868369914268664,
+        "ci_high_max": 0.9805361798065133,
+        "n_seeds": 3,
+        "per_seed": [
+          {
+            "task": "T1p",
+            "model": "mlp",
+            "seed": 20260921,
+            "labels": [
+              "other_rtk",
+              "non_rtk_kinase",
+              "non_kinase"
+            ],
+            "n_train_pockets": 131586,
+            "n_test_pockets": 33390,
+            "n_test_clusters": 300,
+            "n_test_uniprots": 528,
+            "acc": 0.8186655977644363,
+            "ci_low": 0.6879848603894826,
+            "ci_high": 0.9805361798065133,
+            "recalls_test": {
+              "other_rtk": 0.4936831875607386,
+              "non_rtk_kinase": 0.9656957928802589,
+              "non_kinase": 0.9966178128523112
+            },
+            "confusion_test": [
+              [
+                508,
+                210,
+                311
+              ],
+              [
+                36,
+                2984,
+                70
+              ],
+              [
+                20,
+                79,
+                29172
+              ]
+            ],
+            "fit_seconds": 93.352
+          },
+          {
+            "task": "T1p",
+            "model": "mlp",
+            "seed": 20260922,
+            "labels": [
+              "other_rtk",
+              "non_rtk_kinase",
+              "non_kinase"
+            ],
+            "n_train_pockets": 134425,
+            "n_test_pockets": 30551,
+            "n_test_clusters": 300,
+            "n_test_uniprots": 560,
+            "acc": 0.6199527362042655,
+            "ci_low": 0.5868369914268664,
+            "ci_high": 0.9167865556801059,
+            "recalls_test": {
+              "other_rtk": 0.03233256351039261,
+              "non_rtk_kinase": 0.8720674486803519,
+              "non_kinase": 0.9554581964220519
+            },
+            "confusion_test": [
+              [
+                14,
+                419,
+                0
+              ],
+              [
+                176,
+                2379,
+                173
+              ],
+              [
+                1,
+                1219,
+                26170
+              ]
+            ],
+            "fit_seconds": 95.801
+          },
+          {
+            "task": "T1p",
+            "model": "mlp",
+            "seed": 20260923,
+            "labels": [
+              "other_rtk",
+              "non_rtk_kinase",
+              "non_kinase"
+            ],
+            "n_train_pockets": 137067,
+            "n_test_pockets": 27909,
+            "n_test_clusters": 300,
+            "n_test_uniprots": 473,
+            "acc": 0.7467380966490428,
+            "ci_low": 0.6231101032689951,
+            "ci_high": 0.9501137232577428,
+            "recalls_test": {
+              "other_rtk": 0.3442622950819672,
+              "non_rtk_kinase": 0.8983626198083067,
+              "non_kinase": 0.9975893750568544
+            },
+            "confusion_test": [
+              [
+                315,
+                598,
+                2
+              ],
+              [
+                217,
+                4499,
+                292
+              ],
+              [
+                0,
+                53,
+                21933
+              ]
+            ],
+            "fit_seconds": 104.04
+          }
+        ],
+        "confusion_avg": {
+          "counts_mean": [
+            [
+              279.0,
+              409.0,
+              104.33333333333333
+            ],
+            [
+              143.0,
+              3287.3333333333335,
+              178.33333333333334
+            ],
+            [
+              7.0,
+              450.3333333333333,
+              25758.333333333332
+            ]
+          ],
+          "rownormalized_mean": [
+            [
+              0.3521245267143458,
+              0.5161968868321414,
+              0.13167858645351282
+            ],
+            [
+              0.039626824311841856,
+              0.9109551080731572,
+              0.04941806761500092
+            ],
+            [
+              0.00026701590651900266,
+              0.01717802331938917,
+              0.9825549607740919
+            ]
+          ]
+        }
+      }
+    },
+    "T2pb": {
+      "logistic": {
+        "acc_mean": 0.6271308689526557,
+        "acc_std": 0.023876750605762106,
+        "ci_low_mean": 0.45034234077937246,
+        "ci_high_mean": 0.8337757235085146,
+        "ci_low_min": 0.35075558384689715,
+        "ci_high_max": 0.8646040030003478,
+        "n_seeds": 3,
+        "per_seed": [
+          {
+            "task": "T2pb",
+            "model": "logistic",
+            "seed": 20260921,
+            "labels": [
+              "TK",
+              "ST_KINASE"
+            ],
+            "n_train_pockets": 23542,
+            "n_test_pockets": 4119,
+            "n_test_clusters": 27,
+            "n_test_uniprots": 51,
+            "acc": 0.6256267996619681,
+            "ci_low": 0.4584038548265348,
+            "ci_high": 0.8646040030003478,
+            "recalls_test": {
+              "TK": 0.815668202764977,
+              "ST_KINASE": 0.4355853965589593
+            },
+            "confusion_test": [
+              [
+                1416,
+                320
+              ],
+              [
+                1345,
+                1038
+              ]
+            ],
+            "fit_seconds": 0.008
+          },
+          {
+            "task": "T2pb",
+            "model": "logistic",
+            "seed": 20260922,
+            "labels": [
+              "TK",
+              "ST_KINASE"
+            ],
+            "n_train_pockets": 24500,
+            "n_test_pockets": 3161,
+            "n_test_clusters": 27,
+            "n_test_uniprots": 58,
+            "acc": 0.6570968071528352,
+            "ci_low": 0.5418675836646853,
+            "ci_high": 0.8315457797379935,
+            "recalls_test": {
+              "TK": 0.7625523012552301,
+              "ST_KINASE": 0.5516413130504404
+            },
+            "confusion_test": [
+              [
+                1458,
+                454
+              ],
+              [
+                560,
+                689
+              ]
+            ],
+            "fit_seconds": 0.008
+          },
+          {
+            "task": "T2pb",
+            "model": "logistic",
+            "seed": 20260923,
+            "labels": [
+              "TK",
+              "ST_KINASE"
+            ],
+            "n_train_pockets": 21738,
+            "n_test_pockets": 5923,
+            "n_test_clusters": 27,
+            "n_test_uniprots": 45,
+            "acc": 0.5986690000431636,
+            "ci_low": 0.35075558384689715,
+            "ci_high": 0.8051773877872025,
+            "recalls_test": {
+              "TK": 0.4436379163108454,
+              "ST_KINASE": 0.7537000837754817
+            },
+            "confusion_test": [
+              [
+                1039,
+                1303
+              ],
+              [
+                882,
+                2699
+              ]
+            ],
+            "fit_seconds": 0.007
+          }
+        ],
+        "confusion_avg": {
+          "counts_mean": [
+            [
+              1304.3333333333333,
+              692.3333333333334
+            ],
+            [
+              929.0,
+              1475.3333333333333
+            ]
+          ],
+          "rownormalized_mean": [
+            [
+              0.6532554257095159,
+              0.34674457429048416
+            ],
+            [
+              0.38638569249965343,
+              0.6136143075003466
+            ]
+          ]
+        }
+      },
+      "mlp": {
+        "acc_mean": 0.5560366484159854,
+        "acc_std": 0.05317796567380371,
+        "ci_low_mean": 0.4482739185082949,
+        "ci_high_mean": 0.6656186142974,
+        "ci_low_min": 0.366628974878955,
+        "ci_high_max": 0.7046799299678226,
+        "n_seeds": 3,
+        "per_seed": [
+          {
+            "task": "T2pb",
+            "model": "mlp",
+            "seed": 20260921,
+            "labels": [
+              "TK",
+              "ST_KINASE"
+            ],
+            "n_train_pockets": 23542,
+            "n_test_pockets": 4119,
+            "n_test_clusters": 27,
+            "n_test_uniprots": 51,
+            "acc": 0.6309564097456832,
+            "ci_low": 0.5076548899749699,
+            "ci_high": 0.7046799299678226,
+            "recalls_test": {
+              "TK": 0.46543778801843316,
+              "ST_KINASE": 0.7964750314729333
+            },
+            "confusion_test": [
+              [
+                808,
+                928
+              ],
+              [
+                485,
+                1898
+              ]
+            ],
+            "fit_seconds": 2.972
+          },
+          {
+            "task": "T2pb",
+            "model": "mlp",
+            "seed": 20260922,
+            "labels": [
+              "TK",
+              "ST_KINASE"
+            ],
+            "n_train_pockets": 24500,
+            "n_test_pockets": 3161,
+            "n_test_clusters": 27,
+            "n_test_uniprots": 58,
+            "acc": 0.5242438720851158,
+            "ci_low": 0.47053789067095986,
+            "ci_high": 0.6536120437613419,
+            "recalls_test": {
+              "TK": 0.1469665271966527,
+              "ST_KINASE": 0.9015212169735789
+            },
+            "confusion_test": [
+              [
+                281,
+                1631
+              ],
+              [
+                123,
+                1126
+              ]
+            ],
+            "fit_seconds": 3.069
+          },
+          {
+            "task": "T2pb",
+            "model": "mlp",
+            "seed": 20260923,
+            "labels": [
+              "TK",
+              "ST_KINASE"
+            ],
+            "n_train_pockets": 21738,
+            "n_test_pockets": 5923,
+            "n_test_clusters": 27,
+            "n_test_uniprots": 45,
+            "acc": 0.5129096634171573,
+            "ci_low": 0.366628974878955,
+            "ci_high": 0.6385638691630358,
+            "recalls_test": {
+              "TK": 0.14645602049530315,
+              "ST_KINASE": 0.8793633063390115
+            },
+            "confusion_test": [
+              [
+                343,
+                1999
+              ],
+              [
+                432,
+                3149
+              ]
+            ],
+            "fit_seconds": 2.759
+          }
+        ],
+        "confusion_avg": {
+          "counts_mean": [
+            [
+              477.3333333333333,
+              1519.3333333333333
+            ],
+            [
+              346.6666666666667,
+              2057.6666666666665
+            ]
+          ],
+          "rownormalized_mean": [
+            [
+              0.23906510851419033,
+              0.7609348914858097
+            ],
+            [
+              0.14418411201996398,
+              0.855815887980036
+            ]
+          ]
+        }
+      }
+    },
+    "T3pb": {
+      "logistic": {
+        "acc_mean": 0.6271308689526557,
+        "acc_std": 0.023876750605762106,
+        "ci_low_mean": 0.4480492525412986,
+        "ci_high_mean": 0.833357777675193,
+        "ci_low_min": 0.3466870833263422,
+        "ci_high_max": 0.8611144138138258,
+        "n_seeds": 3,
+        "per_seed": [
+          {
+            "task": "T3pb",
+            "model": "logistic",
+            "seed": 20260921,
+            "labels": [
+              "TK",
+              "ST_KINASE"
+            ],
+            "n_train_pockets": 23542,
+            "n_test_pockets": 4119,
+            "n_test_clusters": 27,
+            "n_test_uniprots": 51,
+            "acc": 0.6256267996619681,
+            "ci_low": 0.4592306480118805,
+            "ci_high": 0.8611144138138258,
+            "recalls_test": {
+              "TK": 0.815668202764977,
+              "ST_KINASE": 0.4355853965589593
+            },
+            "confusion_test": [
+              [
+                1416,
+                320
+              ],
+              [
+                1345,
+                1038
+              ]
+            ],
+            "fit_seconds": 0.007
+          },
+          {
+            "task": "T3pb",
+            "model": "logistic",
+            "seed": 20260922,
+            "labels": [
+              "TK",
+              "ST_KINASE"
+            ],
+            "n_train_pockets": 24500,
+            "n_test_pockets": 3161,
+            "n_test_clusters": 27,
+            "n_test_uniprots": 58,
+            "acc": 0.6570968071528352,
+            "ci_low": 0.5382300262856732,
+            "ci_high": 0.8352541283787613,
+            "recalls_test": {
+              "TK": 0.7625523012552301,
+              "ST_KINASE": 0.5516413130504404
+            },
+            "confusion_test": [
+              [
+                1458,
+                454
+              ],
+              [
+                560,
+                689
+              ]
+            ],
+            "fit_seconds": 0.007
+          },
+          {
+            "task": "T3pb",
+            "model": "logistic",
+            "seed": 20260923,
+            "labels": [
+              "TK",
+              "ST_KINASE"
+            ],
+            "n_train_pockets": 21738,
+            "n_test_pockets": 5923,
+            "n_test_clusters": 27,
+            "n_test_uniprots": 45,
+            "acc": 0.5986690000431636,
+            "ci_low": 0.3466870833263422,
+            "ci_high": 0.8037047908329918,
+            "recalls_test": {
+              "TK": 0.4436379163108454,
+              "ST_KINASE": 0.7537000837754817
+            },
+            "confusion_test": [
+              [
+                1039,
+                1303
+              ],
+              [
+                882,
+                2699
+              ]
+            ],
+            "fit_seconds": 0.008
+          }
+        ],
+        "confusion_avg": {
+          "counts_mean": [
+            [
+              1304.3333333333333,
+              692.3333333333334
+            ],
+            [
+              929.0,
+              1475.3333333333333
+            ]
+          ],
+          "rownormalized_mean": [
+            [
+              0.6532554257095159,
+              0.34674457429048416
+            ],
+            [
+              0.38638569249965343,
+              0.6136143075003466
+            ]
+          ]
+        }
+      },
+      "mlp": {
+        "acc_mean": 0.5560366484159854,
+        "acc_std": 0.05317796567380371,
+        "ci_low_mean": 0.4475383215316062,
+        "ci_high_mean": 0.6648411901987581,
+        "ci_low_min": 0.36462823568930625,
+        "ci_high_max": 0.7058591326537808,
+        "n_seeds": 3,
+        "per_seed": [
+          {
+            "task": "T3pb",
+            "model": "mlp",
+            "seed": 20260921,
+            "labels": [
+              "TK",
+              "ST_KINASE"
+            ],
+            "n_train_pockets": 23542,
+            "n_test_pockets": 4119,
+            "n_test_clusters": 27,
+            "n_test_uniprots": 51,
+            "acc": 0.6309564097456832,
+            "ci_low": 0.5060246974795938,
+            "ci_high": 0.7058591326537808,
+            "recalls_test": {
+              "TK": 0.46543778801843316,
+              "ST_KINASE": 0.7964750314729333
+            },
+            "confusion_test": [
+              [
+                808,
+                928
+              ],
+              [
+                485,
+                1898
+              ]
+            ],
+            "fit_seconds": 2.925
+          },
+          {
+            "task": "T3pb",
+            "model": "mlp",
+            "seed": 20260922,
+            "labels": [
+              "TK",
+              "ST_KINASE"
+            ],
+            "n_train_pockets": 24500,
+            "n_test_pockets": 3161,
+            "n_test_clusters": 27,
+            "n_test_uniprots": 58,
+            "acc": 0.5242438720851158,
+            "ci_low": 0.4719620314259186,
+            "ci_high": 0.6516165450549326,
+            "recalls_test": {
+              "TK": 0.1469665271966527,
+              "ST_KINASE": 0.9015212169735789
+            },
+            "confusion_test": [
+              [
+                281,
+                1631
+              ],
+              [
+                123,
+                1126
+              ]
+            ],
+            "fit_seconds": 3.073
+          },
+          {
+            "task": "T3pb",
+            "model": "mlp",
+            "seed": 20260923,
+            "labels": [
+              "TK",
+              "ST_KINASE"
+            ],
+            "n_train_pockets": 21738,
+            "n_test_pockets": 5923,
+            "n_test_clusters": 27,
+            "n_test_uniprots": 45,
+            "acc": 0.5129096634171573,
+            "ci_low": 0.36462823568930625,
+            "ci_high": 0.6370478928875608,
+            "recalls_test": {
+              "TK": 0.14645602049530315,
+              "ST_KINASE": 0.8793633063390115
+            },
+            "confusion_test": [
+              [
+                343,
+                1999
+              ],
+              [
+                432,
+                3149
+              ]
+            ],
+            "fit_seconds": 2.739
+          }
+        ],
+        "confusion_avg": {
+          "counts_mean": [
+            [
+              477.3333333333333,
+              1519.3333333333333
+            ],
+            [
+              346.6666666666667,
+              2057.6666666666665
+            ]
+          ],
+          "rownormalized_mean": [
+            [
+              0.23906510851419033,
+              0.7609348914858097
+            ],
+            [
+              0.14418411201996398,
+              0.855815887980036
+            ]
+          ]
+        }
+      }
+    },
+    "T4": {
+      "logistic": {
+        "acc_mean": 0.7649624631872268,
+        "acc_std": 0.06801131240226742,
+        "ci_low_mean": 0.6645990791657924,
+        "ci_high_mean": 0.9347673359546258,
+        "ci_low_min": 0.6140418729972009,
+        "ci_high_max": 0.952904163478289,
+        "n_seeds": 3,
+        "per_seed": [
+          {
+            "task": "T4",
+            "model": "logistic",
+            "seed": 20260921,
+            "labels": [
+              "other_rtk",
+              "non_rtk_kinase",
+              "non_kinase"
+            ],
+            "n_train_pockets": 131586,
+            "n_test_pockets": 33390,
+            "n_test_clusters": 300,
+            "n_test_uniprots": 528,
+            "acc": 0.777786232735549,
+            "ci_low": 0.7424242288839475,
+            "ci_high": 0.952904163478289,
+            "recalls_test": {
+              "other_rtk": 0.43731778425655976,
+              "non_rtk_kinase": 0.916504854368932,
+              "non_kinase": 0.9795360595811554
+            },
+            "confusion_test": [
+              [
+                450,
+                226,
+                353
+              ],
+              [
+                230,
+                2832,
+                28
+              ],
+              [
+                33,
+                566,
+                28672
+              ]
+            ],
+            "fit_seconds": 19.751
+          },
+          {
+            "task": "T4",
+            "model": "logistic",
+            "seed": 20260922,
+            "labels": [
+              "other_rtk",
+              "non_rtk_kinase",
+              "non_kinase"
+            ],
+            "n_train_pockets": 134425,
+            "n_test_pockets": 30551,
+            "n_test_clusters": 300,
+            "n_test_uniprots": 560,
+            "acc": 0.6759977400430444,
+            "ci_low": 0.6140418729972009,
+            "ci_high": 0.921342912799198,
+            "recalls_test": {
+              "other_rtk": 0.24942263279445728,
+              "non_rtk_kinase": 0.8277126099706745,
+              "non_kinase": 0.9508579773640015
+            },
+            "confusion_test": [
+              [
+                108,
+                325,
+                0
+              ],
+              [
+                282,
+                2258,
+                188
+              ],
+              [
+                246,
+                1100,
+                26044
+              ]
+            ],
+            "fit_seconds": 19.89
+          },
+          {
+            "task": "T4",
+            "model": "logistic",
+            "seed": 20260923,
+            "labels": [
+              "other_rtk",
+              "non_rtk_kinase",
+              "non_kinase"
+            ],
+            "n_train_pockets": 137067,
+            "n_test_pockets": 27909,
+            "n_test_clusters": 300,
+            "n_test_uniprots": 473,
+            "acc": 0.841103416783087,
+            "ci_low": 0.6373311356162286,
+            "ci_high": 0.9300549315863906,
+            "recalls_test": {
+              "other_rtk": 0.6612021857923497,
+              "non_rtk_kinase": 0.8839856230031949,
+              "non_kinase": 0.978122441553716
+            },
+            "confusion_test": [
+              [
+                605,
+                310,
+                0
+              ],
+              [
+                480,
+                4427,
+                101
+              ],
+              [
+                172,
+                309,
+                21505
+              ]
+            ],
+            "fit_seconds": 20.094
+          }
+        ],
+        "confusion_avg": {
+          "counts_mean": [
+            [
+              387.6666666666667,
+              287.0,
+              117.66666666666667
+            ],
+            [
+              330.6666666666667,
+              3172.3333333333335,
+              105.66666666666667
+            ],
+            [
+              150.33333333333334,
+              658.3333333333334,
+              25407.0
+            ]
+          ],
+          "rownormalized_mean": [
+            [
+              0.48927219183845183,
+              0.3622212873369794,
+              0.14850652082456878
+            ],
+            [
+              0.09163125808239425,
+              0.8790873822279698,
+              0.029281359689636063
+            ],
+            [
+              0.005734484468574771,
+              0.02511221025595382,
+              0.9691533052754714
+            ]
+          ]
+        }
+      },
+      "mlp": {
+        "acc_mean": 0.7314208352258116,
+        "acc_std": 0.08977183807898885,
+        "ci_low_mean": 0.6260554919839191,
+        "ci_high_mean": 0.9456046648291011,
+        "ci_low_min": 0.5851763445858577,
+        "ci_high_max": 0.9808182753362323,
+        "n_seeds": 3,
+        "per_seed": [
+          {
+            "task": "T4",
+            "model": "mlp",
+            "seed": 20260921,
+            "labels": [
+              "other_rtk",
+              "non_rtk_kinase",
+              "non_kinase"
+            ],
+            "n_train_pockets": 131586,
+            "n_test_pockets": 33390,
+            "n_test_clusters": 300,
+            "n_test_uniprots": 528,
+            "acc": 0.8414852305309516,
+            "ci_low": 0.6876597769722637,
+            "ci_high": 0.9808182753362323,
+            "recalls_test": {
+              "other_rtk": 0.5617103984450923,
+              "non_rtk_kinase": 0.9640776699029127,
+              "non_kinase": 0.9986676232448498
+            },
+            "confusion_test": [
+              [
+                578,
+                218,
+                233
+              ],
+              [
+                34,
+                2979,
+                77
+              ],
+              [
+                0,
+                39,
+                29232
+              ]
+            ],
+            "fit_seconds": 90.206
+          },
+          {
+            "task": "T4",
+            "model": "mlp",
+            "seed": 20260922,
+            "labels": [
+              "other_rtk",
+              "non_rtk_kinase",
+              "non_kinase"
+            ],
+            "n_train_pockets": 134425,
+            "n_test_pockets": 30551,
+            "n_test_clusters": 300,
+            "n_test_uniprots": 560,
+            "acc": 0.6215904073764031,
+            "ci_low": 0.5851763445858577,
+            "ci_high": 0.9168515624934891,
+            "recalls_test": {
+              "other_rtk": 0.03926096997690531,
+              "non_rtk_kinase": 0.8702346041055719,
+              "non_kinase": 0.9552756480467324
+            },
+            "confusion_test": [
+              [
+                17,
+                416,
+                0
+              ],
+              [
+                188,
+                2374,
+                166
+              ],
+              [
+                7,
+                1218,
+                26165
+              ]
+            ],
+            "fit_seconds": 103.646
+          },
+          {
+            "task": "T4",
+            "model": "mlp",
+            "seed": 20260923,
+            "labels": [
+              "other_rtk",
+              "non_rtk_kinase",
+              "non_kinase"
+            ],
+            "n_train_pockets": 137067,
+            "n_test_pockets": 27909,
+            "n_test_clusters": 300,
+            "n_test_uniprots": 473,
+            "acc": 0.7311868677700798,
+            "ci_low": 0.6053303543936359,
+            "ci_high": 0.9391441566575821,
+            "recalls_test": {
+              "other_rtk": 0.31693989071038253,
+              "non_rtk_kinase": 0.8783945686900958,
+              "non_kinase": 0.9982261439097607
+            },
+            "confusion_test": [
+              [
+                290,
+                624,
+                1
+              ],
+              [
+                291,
+                4399,
+                318
+              ],
+              [
+                0,
+                39,
+                21947
+              ]
+            ],
+            "fit_seconds": 119.894
+          }
+        ],
+        "confusion_avg": {
+          "counts_mean": [
+            [
+              295.0,
+              419.3333333333333,
+              78.0
+            ],
+            [
+              171.0,
+              3250.6666666666665,
+              187.0
+            ],
+            [
+              2.3333333333333335,
+              432.0,
+              25781.333333333332
+            ]
+          ],
+          "rownormalized_mean": [
+            [
+              0.372318047959613,
+              0.5292385359697097,
+              0.09844341607067733
+            ],
+            [
+              0.047385922778496216,
+              0.9007943838906337,
+              0.05181969333087013
+            ],
+            [
+              8.900530217300089e-05,
+              0.016478695945172737,
+              0.9834322987526543
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "delta": {
+    "logistic": {
+      "delta_mean": 0.12784918949839805,
+      "delta_std": 0.05753374734973366,
+      "ci_low_mean": -0.09927366182024384,
+      "ci_high_mean": 0.3825420682450795,
+      "per_seed": [
+        {
+          "seed": 20260921,
+          "delta_point": 0.12157625801992789
+        },
+        {
+          "seed": 20260922,
+          "delta_point": 0.060731218551013155
+        },
+        {
+          "seed": 20260923,
+          "delta_point": 0.20124009192425307
+        }
+      ],
+      "per_seed_ci": [
+        {
+          "point": 0.12157625801992789,
+          "ci_low": -0.11264815919631258,
+          "ci_high": 0.3879089294538952
+        },
+        {
+          "point": 0.060731218551013155,
+          "ci_low": -0.1426214959976153,
+          "ci_high": 0.29689223772407747
+        },
+        {
+          "point": 0.20124009192425307,
+          "ci_low": -0.042551330266803696,
+          "ci_high": 0.4628250375572659
+        }
+      ],
+      "expected_pp": 40.0,
+      "caliber_note": "T1/T2 各自 test 集独立 bootstrap, 非配对(冻结文档 §D3 口径注记)"
+    },
+    "mlp": {
+      "delta_mean": 0.17241549512326274,
+      "delta_std": 0.05741472879995242,
+      "ci_low_mean": 0.015106994060944812,
+      "ci_high_mean": 0.4007739474728642,
+      "per_seed": [
+        {
+          "seed": 20260921,
+          "delta_point": 0.18770918801875303
+        },
+        {
+          "seed": 20260922,
+          "delta_point": 0.0957088641191497
+        },
+        {
+          "seed": 20260923,
+          "delta_point": 0.2338284332318855
+        }
+      ],
+      "per_seed_ci": [
+        {
+          "point": 0.18770918801875303,
+          "ci_low": 0.019980710892324918,
+          "ci_high": 0.35037039947331683
+        },
+        {
+          "point": 0.0957088641191497,
+          "ci_low": -0.01874537592265317,
+          "ci_high": 0.39001935460556647
+        },
+        {
+          "point": 0.2338284332318855,
+          "ci_low": 0.04408564721316269,
+          "ci_high": 0.46193208833970945
+        }
+      ],
+      "expected_pp": 40.0,
+      "caliber_note": "T1/T2 各自 test 集独立 bootstrap, 非配对(冻结文档 §D3 口径注记)"
+    }
+  },
+  "delta_t4": {
+    "logistic": {
+      "delta_mean": 0.009982404736173104,
+      "delta_std": 0.03689232340607592,
+      "ci_low_mean": -0.19488501175270068,
+      "ci_high_mean": 0.2151494180022645,
+      "per_seed": [
+        {
+          "seed": 20260921,
+          "delta_point": 0.030583175053653044
+        },
+        {
+          "seed": 20260922,
+          "delta_point": -0.041830285660804045
+        },
+        {
+          "seed": 20260923,
+          "delta_point": 0.04119432481567031
+        }
+      ],
+      "per_seed_ci": [
+        {
+          "point": 0.030583175053653044,
+          "ci_low": -0.1595318102872253,
+          "ci_high": 0.20893345982790648
+        },
+        {
+          "point": -0.041830285660804045,
+          "ci_low": -0.2555149908054922,
+          "ci_high": 0.2265359889294972
+        },
+        {
+          "point": 0.04119432481567031,
+          "ci_low": -0.16960823416538448,
+          "ci_high": 0.20997880524938983
+        }
+      ],
+      "note": "Δt4 = acc(全原子 T4) − acc(512 截断); 负值 = 截断信息损失; T1/T2 各自独立 bootstrap 非配对(口径同 Δ, 修订6 R6-4 挂 T1' 类)"
+    },
+    "mlp": {
+      "delta_mean": 0.0029686916865633295,
+      "delta_std": 0.015693086961280675,
+      "ci_low_mean": -0.2174934343545389,
+      "ci_high_mean": 0.22349834698207768,
+      "per_seed": [
+        {
+          "seed": 20260921,
+          "delta_point": 0.02281963276651533
+        },
+        {
+          "seed": 20260922,
+          "delta_point": 0.0016376711721376447
+        },
+        {
+          "seed": 20260923,
+          "delta_point": -0.015551228878962986
+        }
+      ],
+      "per_seed_ci": [
+        {
+          "point": 0.02281963276651533,
+          "ci_low": -0.14678834348072234,
+          "ci_high": 0.17444970566756157
+        },
+        {
+          "point": 0.0016376711721376447,
+          "ci_low": -0.28066744158858703,
+          "ci_high": 0.28551336519087483
+        },
+        {
+          "point": -0.015551228878962986,
+          "ci_low": -0.2250245179943073,
+          "ci_high": 0.21053197008779664
+        }
+      ],
+      "note": "Δt4 = acc(全原子 T4) − acc(512 截断); 负值 = 截断信息损失; T1/T2 各自独立 bootstrap 非配对(口径同 Δ, 修订6 R6-4 挂 T1' 类)"
+    }
+  },
+  "d4_pairwise_supplement": null
+}

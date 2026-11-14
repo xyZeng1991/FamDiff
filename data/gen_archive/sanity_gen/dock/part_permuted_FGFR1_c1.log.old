@@ -1,0 +1,28 @@
+[seq permuted/FGFR1 c1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c1] total_mine=349 docked=30 todo=319 stuck_blacklist=0
+[seq permuted/FGFR1 c1] 10/319 elapsed=104s rate=0.10/s
+[seq permuted/FGFR1 c1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c1] total_mine=349 docked=47 todo=302 stuck_blacklist=0
+[seq permuted/FGFR1 c1] 10/302 elapsed=121s rate=0.08/s
+[seq permuted/FGFR1 c1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c1] total_mine=369 docked=66 todo=303 stuck_blacklist=0
+[seq permuted/FGFR1 c1] 10/303 elapsed=98s rate=0.10/s
+[seq permuted/FGFR1 c1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c1] total_mine=369 docked=85 todo=284 stuck_blacklist=0
+[seq permuted/FGFR1 c1] 10/284 elapsed=176s rate=0.06/s
+[seq permuted/FGFR1 c1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c1] total_mine=386 docked=101 todo=285 stuck_blacklist=0
+[seq permuted/FGFR1 c1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c1] total_mine=386 docked=104 todo=282 stuck_blacklist=0
+[seq permuted/FGFR1 c1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c1] total_mine=408 docked=107 todo=301 stuck_blacklist=0
+[seq permuted/FGFR1 c1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c1] total_mine=408 docked=107 todo=301 stuck_blacklist=1
+[seq permuted/FGFR1 c1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c1] total_mine=425 docked=116 todo=309 stuck_blacklist=0
+[seq permuted/FGFR1 c1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c1] total_mine=441 docked=117 todo=324 stuck_blacklist=0
+[seq permuted/FGFR1 c1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c1] total_mine=441 docked=119 todo=322 stuck_blacklist=0
+[seq permuted/FGFR1 c1] box ctr=[85.51, 1.53, 9.81] size=[16.1, 12.0, 16.7]
+[seq permuted/FGFR1 c1] total_mine=452 docked=120 todo=332 stuck_blacklist=0

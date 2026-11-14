@@ -1,0 +1,363 @@
+{
+ "ckpt": "logs_contrastive/train_contrastive_v2_s2021_2026_09_05__18_50_47_formal_v2_s2021/checkpoints/latest.pt",
+ "num_pockets": 16,
+ "num_mols": 50,
+ "seed": 2021,
+ "conditions": [
+  "permuted"
+ ],
+ "entries": [
+  {
+   "pocket_id": 0,
+   "condition": "permuted",
+   "neg_family": "FGFR3",
+   "neg_pool_idx": 990,
+   "ligand_prefix": "p000",
+   "n_generated": 50,
+   "n_reconstructed": 49,
+   "n_recon_fail": 1,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_000/mols.sdf"
+  },
+  {
+   "pocket_id": 1,
+   "condition": "permuted",
+   "neg_family": "FGFR1",
+   "neg_pool_idx": 0,
+   "ligand_prefix": "p001",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_001/mols.sdf"
+  },
+  {
+   "pocket_id": 2,
+   "condition": "permuted",
+   "neg_family": "FGFR1",
+   "neg_pool_idx": 0,
+   "ligand_prefix": "p002",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_002/mols.sdf"
+  },
+  {
+   "pocket_id": 3,
+   "condition": "permuted",
+   "neg_family": "FGFR4",
+   "neg_pool_idx": 981,
+   "ligand_prefix": "p003",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_003/mols.sdf"
+  },
+  {
+   "pocket_id": 4,
+   "condition": "permuted",
+   "neg_family": "FGFR1",
+   "neg_pool_idx": 0,
+   "ligand_prefix": "p004",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_004/mols.sdf"
+  },
+  {
+   "pocket_id": 5,
+   "condition": "permuted",
+   "neg_family": "FGFR1",
+   "neg_pool_idx": 0,
+   "ligand_prefix": "p005",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_005/mols.sdf"
+  },
+  {
+   "pocket_id": 6,
+   "condition": "permuted",
+   "neg_family": "FGFR4",
+   "neg_pool_idx": 981,
+   "ligand_prefix": "p006",
+   "n_generated": 50,
+   "n_reconstructed": 48,
+   "n_recon_fail": 2,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_006/mols.sdf"
+  },
+  {
+   "pocket_id": 7,
+   "condition": "permuted",
+   "neg_family": "FGFR1",
+   "neg_pool_idx": 0,
+   "ligand_prefix": "p007",
+   "n_generated": 50,
+   "n_reconstructed": 47,
+   "n_recon_fail": 3,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_007/mols.sdf"
+  },
+  {
+   "pocket_id": 8,
+   "condition": "permuted",
+   "neg_family": "FGFR3",
+   "neg_pool_idx": 990,
+   "ligand_prefix": "p008",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_008/mols.sdf"
+  },
+  {
+   "pocket_id": 9,
+   "condition": "permuted",
+   "neg_family": "FGFR4",
+   "neg_pool_idx": 981,
+   "ligand_prefix": "p009",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_009/mols.sdf"
+  },
+  {
+   "pocket_id": 10,
+   "condition": "permuted",
+   "neg_family": "FGFR4",
+   "neg_pool_idx": 981,
+   "ligand_prefix": "p010",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_010/mols.sdf"
+  },
+  {
+   "pocket_id": 11,
+   "condition": "permuted",
+   "neg_family": "FGFR3",
+   "neg_pool_idx": 990,
+   "ligand_prefix": "p011",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_011/mols.sdf"
+  },
+  {
+   "pocket_id": 12,
+   "condition": "permuted",
+   "neg_family": "FGFR3",
+   "neg_pool_idx": 990,
+   "ligand_prefix": "p012",
+   "n_generated": 50,
+   "n_reconstructed": 48,
+   "n_recon_fail": 2,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_012/mols.sdf"
+  },
+  {
+   "pocket_id": 13,
+   "condition": "permuted",
+   "neg_family": "FGFR4",
+   "neg_pool_idx": 981,
+   "ligand_prefix": "p013",
+   "n_generated": 50,
+   "n_reconstructed": 47,
+   "n_recon_fail": 3,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_013/mols.sdf"
+  },
+  {
+   "pocket_id": 14,
+   "condition": "permuted",
+   "neg_family": "FGFR1",
+   "neg_pool_idx": 0,
+   "ligand_prefix": "p014",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_014/mols.sdf"
+  },
+  {
+   "pocket_id": 15,
+   "condition": "permuted",
+   "neg_family": "FGFR3",
+   "neg_pool_idx": 990,
+   "ligand_prefix": "p015",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_015/mols.sdf"
+  },
+  {
+   "pocket_id": 16,
+   "condition": "permuted",
+   "neg_family": "FGFR3",
+   "neg_pool_idx": 990,
+   "ligand_prefix": "p016",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_016/mols.sdf"
+  },
+  {
+   "pocket_id": 17,
+   "condition": "permuted",
+   "neg_family": "FGFR1",
+   "neg_pool_idx": 0,
+   "ligand_prefix": "p017",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_017/mols.sdf"
+  },
+  {
+   "pocket_id": 18,
+   "condition": "permuted",
+   "neg_family": "FGFR1",
+   "neg_pool_idx": 0,
+   "ligand_prefix": "p018",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_018/mols.sdf"
+  },
+  {
+   "pocket_id": 19,
+   "condition": "permuted",
+   "neg_family": "FGFR4",
+   "neg_pool_idx": 981,
+   "ligand_prefix": "p019",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_019/mols.sdf"
+  },
+  {
+   "pocket_id": 20,
+   "condition": "permuted",
+   "neg_family": "FGFR1",
+   "neg_pool_idx": 0,
+   "ligand_prefix": "p020",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_020/mols.sdf"
+  },
+  {
+   "pocket_id": 21,
+   "condition": "permuted",
+   "neg_family": "FGFR1",
+   "neg_pool_idx": 0,
+   "ligand_prefix": "p021",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_021/mols.sdf"
+  },
+  {
+   "pocket_id": 22,
+   "condition": "permuted",
+   "neg_family": "FGFR4",
+   "neg_pool_idx": 981,
+   "ligand_prefix": "p022",
+   "n_generated": 50,
+   "n_reconstructed": 48,
+   "n_recon_fail": 2,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_022/mols.sdf"
+  },
+  {
+   "pocket_id": 23,
+   "condition": "permuted",
+   "neg_family": "FGFR1",
+   "neg_pool_idx": 0,
+   "ligand_prefix": "p023",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_023/mols.sdf"
+  },
+  {
+   "pocket_id": 24,
+   "condition": "permuted",
+   "neg_family": "FGFR3",
+   "neg_pool_idx": 990,
+   "ligand_prefix": "p024",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_024/mols.sdf"
+  },
+  {
+   "pocket_id": 25,
+   "condition": "permuted",
+   "neg_family": "FGFR4",
+   "neg_pool_idx": 981,
+   "ligand_prefix": "p025",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_025/mols.sdf"
+  },
+  {
+   "pocket_id": 26,
+   "condition": "permuted",
+   "neg_family": "FGFR4",
+   "neg_pool_idx": 981,
+   "ligand_prefix": "p026",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_026/mols.sdf"
+  },
+  {
+   "pocket_id": 27,
+   "condition": "permuted",
+   "neg_family": "FGFR3",
+   "neg_pool_idx": 990,
+   "ligand_prefix": "p027",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_027/mols.sdf"
+  },
+  {
+   "pocket_id": 28,
+   "condition": "permuted",
+   "neg_family": "FGFR3",
+   "neg_pool_idx": 990,
+   "ligand_prefix": "p028",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_028/mols.sdf"
+  },
+  {
+   "pocket_id": 29,
+   "condition": "permuted",
+   "neg_family": "FGFR4",
+   "neg_pool_idx": 981,
+   "ligand_prefix": "p029",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_029/mols.sdf"
+  },
+  {
+   "pocket_id": 30,
+   "condition": "permuted",
+   "neg_family": "FGFR1",
+   "neg_pool_idx": 0,
+   "ligand_prefix": "p030",
+   "n_generated": 50,
+   "n_reconstructed": 50,
+   "n_recon_fail": 0,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_030/mols.sdf"
+  },
+  {
+   "pocket_id": 31,
+   "condition": "permuted",
+   "neg_family": "FGFR3",
+   "neg_pool_idx": 990,
+   "ligand_prefix": "p031",
+   "n_generated": 50,
+   "n_reconstructed": 49,
+   "n_recon_fail": 1,
+   "sdf": "data/sanity_gen_v2/permuted/pocket_031/mols.sdf"
+  }
+ ]
+}

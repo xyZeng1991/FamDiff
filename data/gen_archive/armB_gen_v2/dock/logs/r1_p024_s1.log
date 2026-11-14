@@ -1,0 +1,37 @@
+[dock-panel] r1 p024 FGFR1 s1/5: 20 todo (20 mine)
+Traceback (most recent call last):
+  File "/data/run01/$USER/fgfr2_model/guided_sampling.py", line 1019, in <module>
+    main()
+  File "/data/run01/$USER/fgfr2_model/guided_sampling.py", line 1014, in main
+    rc = args.func(args)
+         ^^^^^^^^^^^^^^^
+  File "/data/run01/$USER/fgfr2_model/guided_sampling.py", line 448, in cmd_dock_panel
+    v.set_receptor(rigid_pdbqt_filename=rec_pdbqt)
+  File "/dev/shm/envs/dock/lib/python3.11/site-packages/vina/vina.py", line 157, in set_receptor
+    self._vina.set_receptor(rigid_pdbqt_filename)
+  File "/dev/shm/envs/dock/lib/python3.11/site-packages/vina/vina_wrapper.py", line 704, in set_receptor
+    return _vina_wrapper.Vina_set_receptor(self, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 
+
+PDBQT parsing error: Coordinate "
+Additional information:
+Wrong number or type of arguments for overloaded function 'Vina_set_receptor'.
+  Possible C/C++ prototypes are:
+    Vina::set_receptor(std::string const &,std::string const &)
+    Vina::set_receptor(std::string const &)
+    Vina::set_receptor()
+
+[dock-panel] r1 p024 FGFR1 s1/5: 20 todo (20 mine)
+[dock-panel] r1 p024 FGFR1 s1 10/20 elapsed=70s rate=0.144/s
+[dock-panel] r1 p024 FGFR1 s1 20/20 elapsed=126s rate=0.158/s
+[dock-panel] r1 p024 FGFR2 s1/5: 20 todo (20 mine)
+[dock-panel] r1 p024 FGFR2 s1 10/20 elapsed=69s rate=0.144/s
+[dock-panel] r1 p024 FGFR2 s1 20/20 elapsed=119s rate=0.168/s
+[dock-panel] r1 p024 FGFR3 s1/5: 20 todo (20 mine)
+[dock-panel] r1 p024 FGFR3 s1 10/20 elapsed=60s rate=0.166/s
+[dock-panel] r1 p024 FGFR3 s1 20/20 elapsed=115s rate=0.174/s
+[dock-panel] r1 p024 FGFR4 s1/5: 20 todo (20 mine)
+[dock-panel] r1 p024 FGFR4 s1 10/20 elapsed=65s rate=0.155/s
+[dock-panel] r1 p024 FGFR4 s1 20/20 elapsed=117s rate=0.171/s
+[dock-panel] DONE r1 p024 s1

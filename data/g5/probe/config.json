@@ -1,0 +1,235 @@
+{
+ "name": "G5_representation_probe_pipeline",
+ "version": "1.0.0",
+ "frozen_constants": true,
+ "provenance": {
+  "criteria_source": "预注册文档/G5_表示判别探针实验方案_2026-09-21.md §1(判据)/§4(红线)/§5(任务), 预注册冻结",
+  "implementation_spec": "预注册文档/G5_协议补充冻结_2026-09-22.md §C(聚类与split)/§D(探针协议)",
+  "revision": "预注册文档/G5_协议补充修订1_2026-09-22.md(唯一修订: §D2 MLP 改 numpy 手写等价实现; 附带澄清: §A7 加挂 .npy 镜像, T3 描述子随提取落盘)",
+  "revision2": "预注册文档/G5_协议补充修订2_2026-09-22.md(§B2 FGFR4 accession P22445→P22455 笔误更正; 判据常量与探针实现不受影响)",
+  "revision3": "预注册文档/G5_协议补充修订3_2026-09-22.md(R3-1: RTK 集=KW-0675∧KW-0829∧reviewed, 仅影响标注粒度, T1 已合并 other_kinase 故不偏置判定; R3-2: PDB 清单源头改 LMDB 全量枚举, 属 D1 阶段; 探针侧零代码影响)",
+  "revision4": "预注册文档/G5_协议补充修订4_2026-09-22.md(R4-1: 非RTK激酶判据=IPR000719∧reviewed, 消除 SRC/ABL1 等酪氨酸激酶被错判非激酶从而威胁 H1 公正读数的偏置; R4-2: 分类集快照冻结四元组制度; 标注侧, 探针零代码影响)",
+  "revision5": "预注册文档/G5_协议补充修订5_2026-09-22.md(定稿裁定选项A: R5-1 T1'=三分类{other_rtk, non_rtk_kinase, non_kinase}替代 T1; R5-2 T2'=非FGFR RTK 四家族判别+机械入选规则, 严格口径执行后 0/4 HALT 等方案层裁定; R5-3 T3'描述子随 T2'; R5-4 FGFR 结构性发现=结论记录独立条目; R5-5 模型/种子/bootstrap/统计口径原样, 判定门槛零改动)",
+  "revision6": "预注册文档/G5_协议补充修订6_2026-09-22.md(第二轮定稿裁定选项A': R6-1 T2''二分类 TK=PF07714快照 与 IPR000719快照 交集, ST_KINASE=IPR000719快照 去除 TK, 两集之外不进, 随机水位50%; R6-2 门槛预注册: 盲区=CI上界<0.55, 充分可分=CI下界>0.65, 55-65%中间态, 跨槛无法判定; R6-3 T3''=同任务3维理化描述子, pid 列不用; R6-4 T4 挂 T1' 类; R6-5 三层坍缩=数据层结论, 不作表示层结论引用)",
+  "doc_sha256": {
+   "G5_表示判别探针实验方案_2026-09-21.md": "92ac00429575984afb049acbbdfa61c70efe306641471ac77905feb8b04bb08a",
+   "G5_协议补充冻结_2026-09-22.md": "d61f90eda15306921e0249fd0ade6e9abd1d632c9f5863315e0cefd62828a6e7",
+   "G5_协议补充修订1_2026-09-22.md": "9ec6838182b00e3413f7fb71ff7df9aa8ef9f0ba14ab1b3ab827d00cb221c43e",
+   "G5_协议补充修订2_2026-09-22.md": "aedc3966793e7198e732d69c34aafe4d87c03a705f079e7550f49e81ceef7832",
+   "G5_协议补充修订3_2026-09-22.md": "e01732e7c3e366913cbb0c52523546b9aeebbf09e5e257c640cff0c67cefabe6",
+   "G5_协议补充修订4_2026-09-22.md": "de8b2036c26a69873f6435fed0e68fb26a71c6aee4adc01b8e0d7446068b2534",
+   "G5_协议补充修订5_2026-09-22.md": "c1b8884831ad1d8df0e2be2f435bef71474eb6889b4b8c6a07257c21bdf7ecb2",
+   "G5_协议补充修订6_2026-09-22.md": "1836300aa49330c4c1a8f5250a193c4d426c3210460c16187976b7f210cc5a90"
+  }
+ },
+ "seeds": [
+  20260921,
+  20260922,
+  20260923
+ ],
+ "criteria": {
+  "source": "方案 §1 假设与判定门槛(H1/H2/H3/H2'), 常量零改动",
+  "t1_pass_min_balanced_acc": 0.8,
+  "t2_blind_ci_upper_lt": 0.35,
+  "t2_case_b_ci_lower_gt": 0.6,
+  "t2_intermediate_band": [
+   0.35,
+   0.6
+  ],
+  "delta_expected_pp": 40.0,
+  "random_level": {
+   "T1": 0.3333,
+   "T2": 0.25,
+   "T3": 0.25,
+   "pairwise_1v1": 0.5,
+   "T2pb": 0.5
+  },
+  "t2p": {
+   "source": "修订6 R6-2(第二轮定稿裁定, 先于任何真实探针运行预注册)",
+   "blind_ci_upper_lt": 0.55,
+   "case_b_ci_lower_gt": 0.65,
+   "intermediate_band": [
+    0.55,
+    0.65
+   ],
+   "semantics": "与方案 §1 同构: 近随机=盲区, 远随机=可分, 带内=中间态, 跨槛=无法判定(D5)",
+   "applies_to": [
+    "T2pb",
+    "T3pb"
+   ]
+  },
+  "verdict_rule_order": [
+   "1. T2 95%CI 上界 < 0.35 -> 盲区成立(H2, 情形A候选)",
+   "2. else T2 95%CI 下界 > 0.60 -> 情形B(H2')",
+   "3. else CI 端点均落在 [0.35, 0.60] -> 中间态(H3, 情形C候选)",
+   "4. else CI 跨门槛 -> 无法判定(D5 纪律)",
+   "前置: T1 mean < 0.80 -> 管线问题(方案 §1 H1), T2/T3 判定不适用, 先修管线"
+  ]
+ },
+ "tasks": {
+  "T1": {
+   "n_classes_max": 3,
+   "class_grouping": "FGFR | other_kinase | non_kinase",
+   "features": "vector256",
+   "subset": "all_non_ambiguous"
+  },
+  "T2": {
+   "n_classes_max": 4,
+   "class_grouping": "FGFR1 | FGFR2 | FGFR3 | FGFR4",
+   "features": "vector256",
+   "subset": "FGFR_only"
+  },
+  "T3": {
+   "n_classes_max": 4,
+   "class_grouping": "FGFR1 | FGFR2 | FGFR3 | FGFR4",
+   "features": "descriptors7",
+   "subset": "FGFR_only"
+  }
+ },
+ "tasks_r5": {
+  "note": "修订5(定稿裁定)任务替代口径; 判据常量/随机水位/模型/统计零改动(R5-5)",
+  "T1p": {
+   "source": "R5-1",
+   "n_classes": 3,
+   "class_labels": [
+    "other_rtk",
+    "non_rtk_kinase",
+    "non_kinase"
+   ],
+   "features": "vector256",
+   "random_level": 0.3333,
+   "gate": "H1 balanced acc >= 0.80 原样适用",
+   "fgfr_handling": "FGFR* 结构性退出(R5-4: 654 实例单 cluster, FGFR3 零实例, FGFR4 n=7), 排除计数在 results.exclusions 上报",
+   "status": "数据侧就绪: 标签在冻结 anno_master/family_table, 三种子 split 可用; 向量待 D2 提取产出"
+  },
+  "T2p": {
+   "source": "R5-2",
+   "n_classes": 4,
+   "class_labels": "四个入选非 FGFR RTK 家族(候选顺序冻结, 机械入选规则见修订5)",
+   "features": "vector256",
+   "random_level": 0.25,
+   "gates": "H2/H3/H2' 门槛(0.35/0.60)原样适用",
+   "status": "BLOCKED: R5-2 严格口径达标家族 0/4(HALT), 等方案层裁定; 证据=D0_D1_freeze_addendum.md + family2_table.halt_evidence.json"
+  },
+  "T3p": {
+   "source": "R5-3",
+   "features": "3 维理化描述子 + 4 维序列 identity(vs 入选四家族实例数最多成员 UniProt 的 pident)",
+   "status": "BLOCKED: 随 T2'; desc_pid.csv 未生成(依赖四家族入选)"
+  },
+  "delta_prime": "Δ' = T1p_acc − T2p_acc(配对逻辑同 Δ, 待 T2p 解锁后产出)"
+ },
+ "tasks_r6": {
+  "note": "修订6(第二轮定稿裁定选项A Prime)替代任务口径; 模型/种子/bootstrap/统计零改动",
+  "T2pb": {
+   "source": "R6-1",
+   "n_classes": 2,
+   "class_labels": [
+    "TK",
+    "ST_KINASE"
+   ],
+   "features": "vector256",
+   "random_level": 0.5,
+   "gate": "R6-2: 盲区 CI上界<0.55 / 可分 CI下界>0.65",
+   "label_source": "数据侧 t2_labels.csv 已冻结(TK 8919 / ST_KINASE 18742 / EXCLUDED 138839); EXCLUDED 按冻结口径排除并计数",
+   "status": "标签已交付可消费; 运行待 data/g5/vectors/ + 复核指令"
+  },
+  "T3pb": {
+   "source": "R6-3",
+   "n_classes": 2,
+   "class_labels": [
+    "TK",
+    "ST_KINASE"
+   ],
+   "features": "descriptors 3 维理化列(volume_A3, hydrophobic_sasa_A2, net_charge); pid 列不用",
+   "status": "同 T2pb; descriptors.csv 由 D2 提取产出"
+  },
+  "T4": {
+   "source": "R6-4(沿 R5-5 T4 原样, 对比类别改挂 T1 Prime)",
+   "definition": "全原子 vs 512 截断, 类别=T1p 三分类; Δt4 = acc(全原子) 减 acc(截断)",
+   "features": "vectors_t4.npy(D2 产出)",
+   "status": "待 D2 产出 vectors_t4.npy"
+  }
+ },
+ "features": {
+  "vector_dim": 256,
+  "t3_descriptor_order": [
+   "volume_A3",
+   "hydrophobic_sasa_A2",
+   "net_charge",
+   "pid_FGFR1",
+   "pid_FGFR2",
+   "pid_FGFR3",
+   "pid_FGFR4"
+  ],
+  "standardize": {
+   "fit_on": "train_only",
+   "ddof": 0,
+   "zero_std_policy": "set_scale_to_1"
+  }
+ },
+ "models": {
+  "logistic": {
+   "impl": "sklearn.linear_model.LogisticRegression",
+   "C": 1.0,
+   "class_weight": "balanced",
+   "max_iter": 1000,
+   "solver": "lbfgs",
+   "spec": "冻结文档 §D2"
+  },
+  "mlp": {
+   "impl": "numpy 手写前向+反向(修订1)",
+   "hidden_units": 64,
+   "activation": "relu",
+   "optimizer": "adam",
+   "lr": 0.001,
+   "weight_decay": 0.0001,
+   "weight_decay_semantics": "L2 并入梯度(torch optim.Adam 语义), 实现层注记",
+   "batch_size": 256,
+   "epochs": 300,
+   "early_stopping": false,
+   "init": "He-normal, 随机性全部来自冻结种子(np.random.Generator(PCG64))",
+   "class_weight": null,
+   "spec": "冻结文档 §D2 + 修订1(单隐层64/ReLU/Adam lr=1e-3/wd=1e-4/batch256/固定300epoch/标准化fit于train侧)"
+  }
+ },
+ "metrics": {
+  "point_estimate": "balanced accuracy(macro recall, 仅计 test 侧有支持的类)",
+  "bootstrap": {
+   "B": 10000,
+   "level": 0.95,
+   "unit": "cluster(test cluster 有放回)",
+   "method": "percentile"
+  },
+  "delta": {
+   "definition": "Delta = T1_acc - T2_acc",
+   "caliber_note": "T1/T2 各自 test 集独立 bootstrap, 非配对(冻结文档 §D3 口径注记)"
+  },
+  "confusion": "test 逐对家族混淆矩阵, 计数与行归一化, 取 3 种子平均"
+ },
+ "leakage_redlines": [
+  "禁止随机 split: 仅允许冻结的 cluster 级 split(方案 §4.1)",
+  "同一 UniProt 全部口袋必须同侧(方案 §4.2, loader 硬断言)",
+  "同一 cluster 全部口袋同侧(冻结文档 §C2)",
+  "弱容量红线: 禁深模型/禁特征选择/禁调参搜索(方案 §4.3)",
+  "标准化仅 fit 于 train 侧(冻结文档 §D2)"
+ ],
+ "d4_power_fallback": {
+  "min_test_support_pockets": 10,
+  "trigger": "任一种子下某 FGFR 亚型 test 侧口袋支持 < 10",
+  "action": "追加 FGFR 1v1 逐对二分类(同探针协议), 门槛常量不变, 仅作补充证据",
+  "spec": "冻结文档 §D4"
+ },
+ "ambiguity_exclusion": {
+  "rule": "ambiguous_mapping / 无映射的口袋不进 T1/T2/T3, 数量如实报告",
+  "spec": "冻结文档 §B3"
+ },
+ "input_contract": {
+  "note": "2026-09-22 按冻结产物实测 schema 泛化(原假设契约保留兼容)",
+  "vectors_npy": "float32 (N,256), 行序 = 旁列 csv 的 idx 升序; 实际产出 data/g5/vectors/vectors_main.npy(D2 提取, 只读)",
+  "sidecar_csv": "核心必含列: idx, protein_filename, uniprot, family_label, cluster_id; §A7 其余列(source_pdb/src_pdb, rec_chain, n_atoms_*)存在即透传, 缺失不阻断; 实际冻结旁列=anno_master.csv / D2 sidecar.csv",
+  "descriptors_csv": "T3 原口径 7 列: idx, volume_A3, hydrophobic_sasa_A2, net_charge, pid_FGFR1..4; T3p 的 desc_pid.csv 列待方案层裁定后扩展",
+  "split_csv": "split_<seed>.csv, 主键 = protein_filename(实测冻结 schema)或 pocket_idx; 必含列: 主键, cluster_id, family_label, split/side(∈{train,test}); 实际冻结位置=data/g5/anno/",
+  "t2_labels_csv": "修订6 R6-1: t2_class 列(权威名)属于 {TK,ST_KINASE,EXCLUDED}; join 键 protein_filename(兼容 pocket_idx/idx); 实际冻结位置=data/g5/anno/t2_labels.csv",
+  "vectors_t4_npy": "全原子向量 float32 (N,256), 行序同 vectors; D2 产出 data/g5/vectors/vectors_t4.npy(R6-4 T4 用)"
+ }
+}

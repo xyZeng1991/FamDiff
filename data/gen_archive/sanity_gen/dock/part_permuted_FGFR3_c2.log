@@ -1,0 +1,23 @@
+[seq permuted/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq permuted/FGFR3 c2] total_mine=237 docked=82 todo=155 stuck_blacklist=0
+[seq permuted/FGFR3 c2] 10/155 elapsed=152s rate=0.07/s
+[seq permuted/FGFR3 c2] 20/155 elapsed=236s rate=0.08/s
+[seq permuted/FGFR3 c2] 30/155 elapsed=326s rate=0.09/s
+[seq permuted/FGFR3 c2] 40/155 elapsed=546s rate=0.07/s
+[seq permuted/FGFR3 c2] 50/155 elapsed=750s rate=0.07/s
+[seq permuted/FGFR3 c2] 60/155 elapsed=1085s rate=0.06/s
+[seq permuted/FGFR3 c2] 70/155 elapsed=1208s rate=0.06/s
+[seq permuted/FGFR3 c2] 80/155 elapsed=1354s rate=0.06/s
+[seq permuted/FGFR3 c2] 90/155 elapsed=1674s rate=0.05/s
+[seq permuted/FGFR3 c2] 100/155 elapsed=2053s rate=0.05/s
+[seq permuted/FGFR3 c2] 110/155 elapsed=2166s rate=0.05/s
+[seq permuted/FGFR3 c2] 120/155 elapsed=2260s rate=0.05/s
+[seq permuted/FGFR3 c2] 130/155 elapsed=2468s rate=0.05/s
+[seq permuted/FGFR3 c2] 140/155 elapsed=2529s rate=0.06/s
+[seq permuted/FGFR3 c2] 150/155 elapsed=2746s rate=0.05/s
+[seq permuted/FGFR3 c2] total_mine=237 docked=237 todo=0 stuck_blacklist=0
+[seq permuted/FGFR3 c2] total_mine=237 docked=237 todo=0 stuck_blacklist=0
+[seq permuted/FGFR3 c2] total_mine=237 docked=237 todo=0 stuck_blacklist=0
+=== SEQ_DONE permuted/FGFR3 c2 ===
+[seq permuted/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq permuted/FGFR3 c2] total_mine=237 docked=237 todo=0 stuck_blacklist=0

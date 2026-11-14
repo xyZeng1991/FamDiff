@@ -1,0 +1,28 @@
+[seq normal/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c2] total_mine=337 docked=99 todo=238 stuck_blacklist=0
+[seq normal/FGFR3 c2] 10/238 elapsed=125s rate=0.08/s
+[seq normal/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c2] total_mine=350 docked=114 todo=236 stuck_blacklist=0
+[seq normal/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c2] total_mine=350 docked=114 todo=236 stuck_blacklist=1
+[seq normal/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c2] total_mine=350 docked=115 todo=235 stuck_blacklist=0
+[seq normal/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c2] total_mine=369 docked=115 todo=254 stuck_blacklist=1
+[seq normal/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c2] total_mine=379 docked=119 todo=260 stuck_blacklist=0
+[seq normal/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c2] total_mine=379 docked=119 todo=260 stuck_blacklist=1
+[seq normal/FGFR3 c2] 10/259 elapsed=149s rate=0.07/s
+[seq normal/FGFR3 c2] 20/259 elapsed=289s rate=0.07/s
+[seq normal/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c2] total_mine=396 docked=142 todo=254 stuck_blacklist=0
+[seq normal/FGFR3 c2] 10/254 elapsed=213s rate=0.05/s
+[seq normal/FGFR3 c2] 20/254 elapsed=341s rate=0.06/s
+[seq normal/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c2] total_mine=413 docked=162 todo=251 stuck_blacklist=0
+[seq normal/FGFR3 c2] 10/251 elapsed=288s rate=0.03/s
+[seq normal/FGFR3 c2] box ctr=[27.55, 3.62, 35.82] size=[15.8, 19.0, 23.4]
+[seq normal/FGFR3 c2] total_mine=432 docked=173 todo=259 stuck_blacklist=0
+[seq normal/FGFR3 c2] 10/259 elapsed=181s rate=0.06/s
+[seq normal/FGFR3 c2] 20/259 elapsed=368s rate=0.05/s

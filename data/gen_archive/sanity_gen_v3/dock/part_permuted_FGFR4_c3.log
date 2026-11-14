@@ -1,0 +1,32 @@
+[seq permuted/FGFR4 c3] box ctr=[18.32, -18.88, 9.64] size=[17.4, 21.6, 12.2]
+[seq permuted/FGFR4 c3] total_mine=268 docked=0 todo=268 stuck_blacklist=0
+[seq permuted/FGFR4 c3] 10/268 elapsed=259s rate=0.04/s
+[seq permuted/FGFR4 c3] 20/268 elapsed=469s rate=0.04/s
+[seq permuted/FGFR4 c3] 30/268 elapsed=747s rate=0.04/s
+[seq permuted/FGFR4 c3] 40/268 elapsed=817s rate=0.05/s
+[seq permuted/FGFR4 c3] 50/268 elapsed=932s rate=0.05/s
+[seq permuted/FGFR4 c3] 60/268 elapsed=1067s rate=0.06/s
+[seq permuted/FGFR4 c3] 70/268 elapsed=1481s rate=0.05/s
+[seq permuted/FGFR4 c3] 80/268 elapsed=1736s rate=0.05/s
+[seq permuted/FGFR4 c3] 90/268 elapsed=1882s rate=0.05/s
+[seq permuted/FGFR4 c3] 100/268 elapsed=2325s rate=0.04/s
+[seq permuted/FGFR4 c3] 110/268 elapsed=2521s rate=0.04/s
+[seq permuted/FGFR4 c3] 120/268 elapsed=2621s rate=0.05/s
+[seq permuted/FGFR4 c3] 130/268 elapsed=2684s rate=0.05/s
+[seq permuted/FGFR4 c3] 140/268 elapsed=2816s rate=0.05/s
+[seq permuted/FGFR4 c3] 150/268 elapsed=3020s rate=0.05/s
+[seq permuted/FGFR4 c3] 160/268 elapsed=3231s rate=0.05/s
+[seq permuted/FGFR4 c3] 170/268 elapsed=3449s rate=0.05/s
+[seq permuted/FGFR4 c3] 180/268 elapsed=3610s rate=0.05/s
+[seq permuted/FGFR4 c3] 190/268 elapsed=3799s rate=0.05/s
+[seq permuted/FGFR4 c3] 200/268 elapsed=3949s rate=0.05/s
+[seq permuted/FGFR4 c3] 210/268 elapsed=4027s rate=0.05/s
+[seq permuted/FGFR4 c3] 220/268 elapsed=4344s rate=0.05/s
+[seq permuted/FGFR4 c3] 230/268 elapsed=4488s rate=0.05/s
+[seq permuted/FGFR4 c3] 240/268 elapsed=4693s rate=0.05/s
+[seq permuted/FGFR4 c3] 250/268 elapsed=4819s rate=0.05/s
+[seq permuted/FGFR4 c3] 260/268 elapsed=4955s rate=0.05/s
+[seq permuted/FGFR4 c3] total_mine=268 docked=268 todo=0 stuck_blacklist=0
+[seq permuted/FGFR4 c3] total_mine=268 docked=268 todo=0 stuck_blacklist=0
+[seq permuted/FGFR4 c3] total_mine=268 docked=268 todo=0 stuck_blacklist=0
+=== SEQ_DONE permuted/FGFR4 c3 ===

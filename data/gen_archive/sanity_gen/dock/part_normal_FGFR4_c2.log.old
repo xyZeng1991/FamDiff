@@ -1,0 +1,32 @@
+[seq normal/FGFR4 c2] box ctr=[18.32, -18.88, 9.64] size=[17.4, 21.6, 12.2]
+[seq normal/FGFR4 c2] total_mine=337 docked=30 todo=307 stuck_blacklist=0
+[seq normal/FGFR4 c2] box ctr=[18.32, -18.88, 9.64] size=[17.4, 21.6, 12.2]
+[seq normal/FGFR4 c2] total_mine=350 docked=32 todo=318 stuck_blacklist=0
+[seq normal/FGFR4 c2] box ctr=[18.32, -18.88, 9.64] size=[17.4, 21.6, 12.2]
+[seq normal/FGFR4 c2] total_mine=350 docked=36 todo=314 stuck_blacklist=0
+[seq normal/FGFR4 c2] box ctr=[18.32, -18.88, 9.64] size=[17.4, 21.6, 12.2]
+[seq normal/FGFR4 c2] total_mine=350 docked=43 todo=307 stuck_blacklist=0
+[seq normal/FGFR4 c2] box ctr=[18.32, -18.88, 9.64] size=[17.4, 21.6, 12.2]
+[seq normal/FGFR4 c2] total_mine=369 docked=49 todo=320 stuck_blacklist=0
+[seq normal/FGFR4 c2] 10/320 elapsed=50s rate=0.20/s
+[seq normal/FGFR4 c2] 20/320 elapsed=127s rate=0.16/s
+[seq normal/FGFR4 c2] 30/320 elapsed=221s rate=0.14/s
+[seq normal/FGFR4 c2] 40/320 elapsed=298s rate=0.13/s
+[seq normal/FGFR4 c2] box ctr=[18.32, -18.88, 9.64] size=[17.4, 21.6, 12.2]
+[seq normal/FGFR4 c2] total_mine=379 docked=92 todo=287 stuck_blacklist=0
+[seq normal/FGFR4 c2] 10/287 elapsed=69s rate=0.15/s
+[seq normal/FGFR4 c2] 20/287 elapsed=218s rate=0.09/s
+[seq normal/FGFR4 c2] box ctr=[18.32, -18.88, 9.64] size=[17.4, 21.6, 12.2]
+[seq normal/FGFR4 c2] total_mine=379 docked=114 todo=265 stuck_blacklist=0
+[seq normal/FGFR4 c2] box ctr=[18.32, -18.88, 9.64] size=[17.4, 21.6, 12.2]
+[seq normal/FGFR4 c2] total_mine=396 docked=115 todo=281 stuck_blacklist=0
+[seq normal/FGFR4 c2] box ctr=[18.32, -18.88, 9.64] size=[17.4, 21.6, 12.2]
+[seq normal/FGFR4 c2] total_mine=396 docked=116 todo=280 stuck_blacklist=0
+[seq normal/FGFR4 c2] box ctr=[18.32, -18.88, 9.64] size=[17.4, 21.6, 12.2]
+[seq normal/FGFR4 c2] total_mine=413 docked=119 todo=294 stuck_blacklist=0
+[seq normal/FGFR4 c2] box ctr=[18.32, -18.88, 9.64] size=[17.4, 21.6, 12.2]
+[seq normal/FGFR4 c2] total_mine=413 docked=120 todo=293 stuck_blacklist=0
+[seq normal/FGFR4 c2] 10/293 elapsed=149s rate=0.07/s
+[seq normal/FGFR4 c2] box ctr=[18.32, -18.88, 9.64] size=[17.4, 21.6, 12.2]
+[seq normal/FGFR4 c2] total_mine=432 docked=137 todo=295 stuck_blacklist=0
+[seq normal/FGFR4 c2] 10/295 elapsed=249s rate=0.04/s
