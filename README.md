@@ -2,8 +2,7 @@
 
 Code and pre-registrations accompanying the manuscript
 *FamDiff: Family-Conditioned Structure-Based Generation in the FGFR Kinase
-Family: What Conditioning Delivers and What It Does Not* (submitted to the
-Journal of Chemical Information and Modeling).
+Family: What Conditioning Delivers and What It Does Not*.
 
 ## Repository layout
 
